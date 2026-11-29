@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T19:58:07.998Z",
- "itemCount": 74,
+ "generated": "2026-11-29T07:20:31.116Z",
+ "itemCount": 73,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 9
   },
   {
    "id": "arxiv-agents",
@@ -580,23 +580,6 @@
     "a-managed"
    ],
    "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "hzvm6i",
-   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
-   "summary": "",
-   "url": "https://github.com/charlesabarnes/gangway",
-   "discussion": "https://news.ycombinator.com/item?id=49892708",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "1 pts",
-   "date": "2026-09-29T13:14:52Z",
-   "nodes": [
-    "f-artifacts"
-   ],
-   "relevance": 5,
    "application": true
   },
   {
@@ -1382,9 +1365,6 @@
    "85bq9m",
    "1qu4p7p"
   ],
-  "f-artifacts": [
-   "hzvm6i"
-  ],
   "f-docs": [
    "zz3we2"
   ],
@@ -1513,14 +1493,6 @@
    "discipline": "agents",
    "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
    "url": "https://vibivibi.com/"
-  },
-  {
-   "id": "hzvm6i",
-   "node": "f-artifacts",
-   "nodeTitle": "Artifacts",
-   "discipline": "craft",
-   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
-   "url": "https://github.com/charlesabarnes/gangway"
   },
   {
    "id": "hzhlbu",
