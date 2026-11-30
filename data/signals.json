@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T20:28:02.053Z",
- "itemCount": 73,
+ "generated": "2026-11-30T08:12:18.990Z",
+ "itemCount": 72,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -56,17 +56,97 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 10
+   "kept": 7
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 6
+   "kept": 7
   }
  ],
  "items": [
+  {
+   "id": "16m83st",
+   "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+   "summary": "Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters. Existing methods either consolidate this experience into a single shared Skill or maintain a library of Skills, each revised with feedback from the tasks tha…",
+   "url": "http://arxiv.org/abs/2611.37670v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T16:06:37Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "41bv88",
+   "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+   "summary": "Modern Large Language Models (LLMs) support ever-larger context windows and output budgets. Under autoregressive decoding, the cost of generating a response grows faster than its length, yet the cost that ultra-long responses impose on LLM inference services remains underexplored. We present SnowballCost, a framework…",
+   "url": "http://arxiv.org/abs/2611.37527v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T14:29:12Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "ylm9zv",
+   "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+   "summary": "Robot manipulation policies, from vision-language-action models (VLAs) and world-action models (WAMs) to, most recently, large language model (LLM) agents, now improve within months. However, each benchmark separates them only over a narrow range: older benchmarks saturate, while on newer ones most policies score in t…",
+   "url": "http://arxiv.org/abs/2611.37509v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T14:18:47Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1ny4uc6",
+   "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+   "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share…",
+   "url": "http://arxiv.org/abs/2611.37400v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T13:02:40Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 5,
+   "application": false
+  },
+  {
+   "id": "185ssvs",
+   "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+   "summary": "Safety proposals such as debate, LLM juries and agent ensembles use several large language model (LLM) agents as independent checks, and LLM agent societies stand in for diverse publics. Both uses assume that agents keep distinct views as they interact. We ask how much diversity a group loses beyond what the same agen…",
+   "url": "http://arxiv.org/abs/2611.37216v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T10:31:43Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "10vad12",
    "title": "Ask HN: Is Claude Code nerfing AI and agent-harness projects?",
@@ -85,15 +165,65 @@
    "application": false
   },
   {
-   "id": "1u98lc8",
-   "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
-   "summary": "Large language model (LLM) agents are evolving from passive chatbots into autonomous systems that operate continuously in dynamic environments. Such agents need not only solve current tasks but also learn from past interactions to improve future performance. However, existing streaming benchmarks often rely on short t…",
-   "url": "http://arxiv.org/abs/2611.34400v1",
+   "id": "1nar9wp",
+   "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+   "summary": "Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their…",
+   "url": "http://arxiv.org/abs/2611.37071v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-11-25T14:00:22Z",
+   "date": "2026-11-27T08:32:44Z",
+   "nodes": [
+    "a-tools",
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "r7c0l4",
+   "title": "AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks",
+   "summary": "Personal assistant agents increasingly perform long-horizon tasks that require planning and tool use across multiple stages. Personalization is essential for understanding user needs and providing continued assistance. Existing memory systems primarily support the storage, retrieval, and updating of historical informa…",
+   "url": "http://arxiv.org/abs/2611.36908v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T05:11:58Z",
+   "nodes": [
+    "c-retrieval",
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "6j6492",
+   "title": "ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks",
+   "summary": "Retrieval-augmented generation (RAG) improves the factuality of language models by grounding their responses in external knowledge, but it also exposes them to corpus poisoning attacks. Existing defenses are mainly designed for individual poisoning methods. Because these defenses rely heavily on the initially retrieve…",
+   "url": "http://arxiv.org/abs/2611.36773v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-27T01:24:26Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "vaovk",
+   "title": "Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages",
+   "summary": "Across benchmarks, large language models have demonstrated impressive summarization capabilities for high-resource languages. In contrast, summarization benchmarks are largely unavailable for low-resource languages. This scarcity poses a challenge for both evaluating LLM summarization capabilities and measuring the ef…",
+   "url": "http://arxiv.org/abs/2611.35264v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-11-25T22:07:56Z",
    "nodes": [
     "s-models"
    ],
@@ -101,17 +231,17 @@
    "application": false
   },
   {
-   "id": "s4r7z4",
-   "title": "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents",
-   "summary": "Large language model (LLM) agents increasingly use skills to access domain knowledge and complete real-world tasks. We observe that even when a skill specifies the rules and procedures needed for a task, agents may fail to apply them effectively during autonomous execution, a phenomenon we call skill Enable But Underu…",
-   "url": "http://arxiv.org/abs/2611.34250v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "id": "5zvk71",
+   "title": "Capturing Design Intent Before The Code",
+   "summary": "Generative AI is transforming software development, but its impact on early stage engineering practices remains limited. This contributes to a growing disconnect between architectural intent and implementation. To this end, this research introduces Sdlicit as a knowledge-grounded multi-agent framework designed to enfo…",
+   "url": "http://arxiv.org/abs/2611.35056v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-11-25T12:13:27Z",
+   "date": "2026-11-25T15:41:52Z",
    "nodes": [
-    "k-skills"
+    "a-teams"
    ],
    "relevance": 3,
    "application": false
@@ -121,8 +251,8 @@
    "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance",
    "summary": "Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizin…",
    "url": "http://arxiv.org/abs/2611.34188v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
    "date": "2026-11-25T11:16:43Z",
@@ -131,87 +261,6 @@
     "s-guardrails"
    ],
    "relevance": 5,
-   "application": false
-  },
-  {
-   "id": "1fnsbuw",
-   "title": "Unstable Action Boundaries in Lethal Drone Agents",
-   "summary": "Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military settings, where autonomous weapons raise the possibility of delegating force decisions to software agents. In t…",
-   "url": "http://arxiv.org/abs/2611.34121v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T10:23:38Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1l2zty4",
-   "title": "Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing",
-   "summary": "Few-shot adaptation transfers pretrained Vision-Language Models (VLMs) to new domains using a small set of labeled images. Most methods fit prompts, representations, or classifiers within an adaptation procedure specified in advance. Yet the visual distinctions needed for recognition can differ substantially across do…",
-   "url": "http://arxiv.org/abs/2611.34036v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T09:18:22Z",
-   "nodes": [
-    "r-examples"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "fwad68",
-   "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
-   "summary": "Medical reasoning agents combine foundation models with specialized tools to interpret medical images, yet reusing their historical experience remains challenging. A correct final answer can conceal flawed reasoning or tool use, synthesized advice may lack source support, and superficially similar cases may require di…",
-   "url": "http://arxiv.org/abs/2611.33909v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T07:28:21Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "ld439h",
-   "title": "Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation",
-   "summary": "Federated retrieval-augmented generation retrieves evidence from distributed corpora. However, broadcasting queries to all clients increases the retrieval burden and query exposure. We present Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation (PACS-FedRAG), an online selector that ta…",
-   "url": "http://arxiv.org/abs/2611.33890v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T07:05:49Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1sfafpy",
-   "title": "FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal",
-   "summary": "When a guardrail rejects an LLM agent's action, its message reaches any attacker observing the trajectory: a fixed refusal leaves benign users unable to recover, whereas an explanation can tell the attacker what to try next. We study this as safe disclosure: explaining rejections so that authorized tasks recover witho…",
-   "url": "http://arxiv.org/abs/2611.33879v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T06:57:56Z",
-   "nodes": [
-    "k-skills",
-    "s-guardrails"
-   ],
-   "relevance": 3,
    "application": false
   },
   {
@@ -226,38 +275,6 @@
    "date": "2026-11-25T05:14:05Z",
    "nodes": [
     "c-files"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "hu7g9w",
-   "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-   "summary": "Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by humans or formal verification tools. To evaluate the underlying, protocol-agnostic abilit…",
-   "url": "http://arxiv.org/abs/2611.33676v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T02:42:59Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "ly4kx1",
-   "title": "PRIOR: Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL",
-   "summary": "Tool use learned during supervised fine-tuning (SFT) is not always retained during reinforcement learning (RL). We study how properties of SFT data may affect this retention by constructing Low, Medium, and High SFT datasets with approximately matched token budgets but different tool-call depths. Under the same RL rec…",
-   "url": "http://arxiv.org/abs/2611.33648v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-25T02:14:13Z",
-   "nodes": [
-    "a-tools"
    ],
    "relevance": 3,
    "application": false
@@ -290,38 +307,6 @@
    "date": "2026-11-24T09:37:55Z",
    "nodes": [
     "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1l9huae",
-   "title": "VistaTree: Question Answering over Long Multimodal Documents with Image-Derived Summary Trees",
-   "summary": "Answering questions over long multimodal documents requires locating relevant evidence across pages containing text, tables, and figures. When the document exceeds the model's context window, selective retrieval becomes necessary. We introduce VistaTree, a document question-answering agent that builds a summary tree d…",
-   "url": "http://arxiv.org/abs/2611.29419v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-22T11:55:45Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1xoxg2h",
-   "title": "EcomWriteBench: A Real-World Benchmark for E-commerce Writing Tasks",
-   "summary": "Large language models (LLMs) are increasingly used throughout e-commerce workflows to generate content that informs purchasing decisions and supports customer interactions. Evaluating these systems requires accounting for user needs, product evidence, structural constraints, and business requirements that are not full…",
-   "url": "http://arxiv.org/abs/2611.27349v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-20T09:22:20Z",
-   "nodes": [
-    "s-models"
    ],
    "relevance": 3,
    "application": false
@@ -1269,6 +1254,36 @@
   }
  ],
  "byNode": {
+  "k-skills": [
+   "16m83st",
+   "1iqa1zj"
+  ],
+  "c-longctx": [
+   "41bv88",
+   "11ic24i"
+  ],
+  "s-models": [
+   "ylm9zv",
+   "vaovk",
+   "l5f9wm",
+   "1969w4",
+   "x33h3e"
+  ],
+  "c-retrieval": [
+   "1ny4uc6",
+   "r7c0l4",
+   "6j6492",
+   "1fft2uq",
+   "80oxio",
+   "1s1dlbz",
+   "18q993h",
+   "hvyvr2",
+   "6u8370"
+  ],
+  "a-teams": [
+   "185ssvs",
+   "5zvk71"
+  ],
   "k-cli": [
    "10vad12",
    "1azp3ne",
@@ -1287,49 +1302,19 @@
    "1a26jo",
    "cf8qgr"
   ],
-  "s-models": [
-   "1u98lc8",
-   "1xoxg2h",
-   "l5f9wm",
-   "1969w4",
-   "x33h3e"
-  ],
-  "k-skills": [
-   "s4r7z4",
-   "1sfafpy",
-   "1iqa1zj"
-  ],
-  "c-retrieval": [
-   "1fft2uq",
-   "ld439h",
-   "hu7g9w",
-   "80oxio",
-   "1s1dlbz",
-   "18q993h",
-   "hvyvr2",
-   "6u8370"
-  ],
-  "s-guardrails": [
-   "1fft2uq",
-   "1fnsbuw",
-   "1sfafpy",
-   "wxdzqb"
-  ],
-  "r-examples": [
-   "1l2zty4"
-  ],
   "a-tools": [
-   "fwad68",
-   "ly4kx1",
+   "1nar9wp",
+   "r7c0l4",
    "1hlgbjc",
    "76q8kv"
   ],
+  "s-guardrails": [
+   "1nar9wp",
+   "1fft2uq",
+   "wxdzqb"
+  ],
   "c-files": [
    "hj9aeu"
-  ],
-  "c-longctx": [
-   "11ic24i",
-   "1l9huae"
   ],
   "a-managed": [
    "1u1z3v2",
