@@ -1,27 +1,27 @@
 {
- "generated": "2026-11-30T08:12:18.990Z",
+ "generated": "2026-12-01T01:55:38.912Z",
  "itemCount": 72,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1380,
-   "kept": 410
+   "fetched": 1509,
+   "kept": 426
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 67,
-   "kept": 11
+   "fetched": 52,
+   "kept": 9
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 60,
-   "kept": 9
+   "fetched": 44,
+   "kept": 8
   },
   {
    "id": "hn-mcp",
@@ -668,6 +668,22 @@
    "application": false
   },
   {
+   "id": "7v1mnp",
+   "title": "[VSCode] Fixed the MCP servers dialog missing claude.ai connectors when opened right as Claude starts, and taking the keyboard from the editor after a slow load",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 21,
+   "application": false
+  },
+  {
    "id": "1969w4",
    "title": "Changed the sonnet model alias on Google Cloud's Agent Platform and Microsoft Foundry to Sonnet 5.5, and Foundry's opus alias to Opus 5.5; sonnet on Amazon Bedrock stays at Sonnet 4.5",
    "summary": "",
@@ -699,6 +715,184 @@
    ],
    "relevance": 21,
    "application": false
+  },
+  {
+   "id": "1dqlc04",
+   "title": "Added read-only $.state values for mods under plugin: \"engine\": the permission mode and rules, MCP servers and terminal focus",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-permissions"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "5zcxbn",
+   "title": "Fixed tool calls to HTTP MCP servers that offer no GET stream hanging for up to 5 minutes after the server or a proxy closed the response stream without an answer",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "brkxqt",
+   "title": "Fixed a subagent's own MCP server getting the tool descriptions of another MCP server with the same name",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "a-subagents"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "hd6eg1",
+   "title": "Fixed plugin marketplace adds and updates failing, removing the marketplace or leaving it incomplete when two sessions download it at once",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "4h76sp",
+   "title": "Fixed memory growing without bound while a hook in claude -p, an MCP server or a language server keeps printing large output or notifications without pause",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "wsaf0g",
+   "title": "Fixed cloud sessions warning that a plugin marketplace couldn't be fetched when no plugin you have enabled from it is missing",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1j3lzc1",
+   "title": "Fixed /reload-plugins, plugin marketplace add and most background updates installing only one of a plugin's optional dependencies in the first session on a new machine",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "xw4iv2",
+   "title": "Windows: Improved adding and updating git plugin marketplaces: they now retry when another program is using the freshly downloaded files",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1ugsiq1",
+   "title": "[VSCode] Added a notice when an MCP server asks for input that the panel cannot show, which was declined silently",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "g5k6yy",
+   "title": "[VSCode] Fixed the MCP servers dialog staying on \"Connecting…\" until reopened when a server connected or failed within about a minute",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "6959zp",
+   "title": "[VSCode] Fixed a repeat click replacing or removing something: a second plugin uninstalled, an MCP server disabled, a code rewind or removal confirmed, or a style file replaced",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.333",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": true
   },
   {
    "id": "1iqa1zj",
@@ -834,201 +1028,6 @@
    "application": true
   },
   {
-   "id": "19vway4",
-   "title": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.331",
-   "date": null,
-   "nodes": [
-    "s-deploy"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1vbawbr",
-   "title": "Fixed a Workflow agent's background shells and MCP servers sometimes being left running after it handed back its report",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.331",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1ou0s7h",
-   "title": "Changed in a future release, on or after November 30, 2026: plugin marketplaces in managed extraKnownMarketplaces will auto-update by default. To opt one out, set \"autoUpdate\": false on its entry",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.331",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "bueyyo",
-   "title": "[VSCode] Fixed wide tables and long paths cut off, long errors hiding their close button, errors out of view in the Add MCP server form and Chrome dialog, and plugin pictures ignoring the editor theme",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.331",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1ly75yi",
-   "title": "[VSCode] Fixed Electron apps and extension tests failing to start from Claude, a hook or an MCP server; a wrapper, hook or server that runs VS Code as Node must now set ELECTRON_RUN_AS_NODE=1",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.331",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "15deyvx",
-   "title": "Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can't be fetched because its repository isn't one of the session's",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.330",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1p0v6jt",
-   "title": "Fixed an MCP server that subagents declare being shut down when one of them finished, while other subagents or the session were still using it",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.330",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "a-subagents"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1v7hg88",
-   "title": "Fixed an \"MCP server blocked by enterprise policy: easel\" warning showing at every start when an MCP allowlist or denylist excludes the built-in chart tool, which stays blocked",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.330",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "o427qv",
-   "title": "[VSCode] Fixed holding Enter on /rewind restoring files, and a double click on Remove or Delete removing a memory, MCP server or plugin marketplace, without confirmation",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.330",
-   "date": null,
-   "nodes": [
-    "k-plugins",
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "nipaxh",
-   "title": "Added a \"Server message\" row to a server's page in /mcp that shows the JSON-RPC error message of a remote HTTP MCP server that refuses the connection",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.329",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "85bq9m",
-   "title": "Fixed an MCP server being signed in again after you cleared its authentication while a token refresh was running",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.329",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1qu4p7p",
-   "title": "Fixed background MCP tasks that stalled after a slow reconnect: Claude Code now reconnects most HTTP MCP servers by itself when one is left on an older protocol version",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.329",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1il4nu9",
    "title": "**api:** add an error code to Message Batches creation",
    "summary": "",
@@ -1074,6 +1073,22 @@
     "s-batch"
    ],
    "relevance": 8,
+   "application": false
+  },
+  {
+   "id": "1gmyv8v",
+   "title": "**client:** tighten argument checks in structured output helpers",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.15.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.14.0...v2.15.0)",
+   "date": null,
+   "nodes": [
+    "s-structured"
+   ],
+   "relevance": 6,
    "application": false
   },
   {
@@ -1136,22 +1151,6 @@
    "date": null,
    "nodes": [
     "s-deploy"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "1a26jo",
-   "title": "**api:** add Claude Code managed settings to the Admin API",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.11.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.10.0...v2.11.0)",
-   "date": null,
-   "nodes": [
-    "k-cli"
    ],
    "relevance": 6,
    "application": false
@@ -1298,8 +1297,6 @@
    "1ktme1w",
    "1wgt1b8",
    "hzhlbu",
-   "1qu4p7p",
-   "1a26jo",
    "cf8qgr"
   ],
   "a-tools": [
@@ -1322,10 +1319,11 @@
   ],
   "k-plugins": [
    "ouarcq",
-   "1qgjjle",
-   "1ou0s7h",
-   "15deyvx",
-   "o427qv"
+   "hd6eg1",
+   "wsaf0g",
+   "1j3lzc1",
+   "xw4iv2",
+   "1qgjjle"
   ],
   "a-mcp": [
    "1tlnnxf",
@@ -1333,22 +1331,21 @@
    "zz3we2",
    "1boo7oa",
    "1y48bvc",
+   "7v1mnp",
    "1qx6450",
+   "1dqlc04",
+   "5zcxbn",
+   "brkxqt",
+   "4h76sp",
+   "1ugsiq1",
+   "g5k6yy",
+   "6959zp",
    "1iqa1zj",
    "ix7ak8",
    "li10x3",
    "1fptota",
    "gdyyli",
-   "rg636s",
-   "1vbawbr",
-   "bueyyo",
-   "1ly75yi",
-   "1p0v6jt",
-   "1v7hg88",
-   "o427qv",
-   "nipaxh",
-   "85bq9m",
-   "1qu4p7p"
+   "rg636s"
   ],
   "f-docs": [
    "zz3we2"
@@ -1357,12 +1354,14 @@
    "1ayrfjf",
    "1969w4",
    "x33h3e",
-   "19vway4",
    "ofsgi"
   ],
   "a-subagents": [
    "1ayrfjf",
-   "1p0v6jt"
+   "brkxqt"
+  ],
+  "k-permissions": [
+   "1dqlc04"
   ],
   "k-remote": [
    "1fptota",
@@ -1376,7 +1375,8 @@
    "aj5cli"
   ],
   "s-structured": [
-   "9ejk2h"
+   "9ejk2h",
+   "1gmyv8v"
   ],
   "a-runner": [
    "99ut0u"
@@ -1494,6 +1494,14 @@
    "discipline": "agents",
    "title": "Show HN: Salestrics – An open MCP server and CRM for AI-native revenue teams",
    "url": "https://www.salestrics.com/"
+  },
+  {
+   "id": "6959zp",
+   "node": "a-mcp",
+   "nodeTitle": "MCP",
+   "discipline": "agents",
+   "title": "[VSCode] Fixed a repeat click replacing or removing something: a second plugin uninstalled, an MCP server disabled, a code rewind or removal confirmed, or a style file replaced",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
   },
   {
    "id": "rg636s",
