@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-03T07:09:08.589Z",
- "itemCount": 76,
+ "generated": "2026-12-04T07:53:15.729Z",
+ "itemCount": 58,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1377,
-   "kept": 432
+   "fetched": 1415,
+   "kept": 447
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 47,
-   "kept": 13
+   "fetched": 70,
+   "kept": 14
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 38,
-   "kept": 9
+   "fetched": 57,
+   "kept": 11
   },
   {
    "id": "hn-mcp",
@@ -54,182 +54,17 @@
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": true,
-   "fetched": 25,
-   "kept": 10
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
-   "ok": true,
-   "fetched": 20,
-   "kept": 11
+   "ok": false,
+   "error": "HTTP 429"
   }
  ],
  "items": [
-  {
-   "id": "1bimtyb",
-   "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
-   "summary": "Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation, data storage, and policy optimization as one tightly coupled job, making training at this scale both fragile and rigid…",
-   "url": "http://arxiv.org/abs/2612.04162v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T16:55:51Z",
-   "nodes": [
-    "c-retrieval",
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1whkm4r",
-   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-   "summary": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches str…",
-   "url": "http://arxiv.org/abs/2612.03679v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T11:51:15Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1crdhnn",
-   "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
-   "summary": "Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, recency and reliability. Retrieval-augmented generation (RAG) can fill table cells from the live web and link every val…",
-   "url": "http://arxiv.org/abs/2612.03623v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T11:09:41Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "11bj2js",
-   "title": "ENCORE: Private Retrieval Beyond Vector Similarity",
-   "summary": "Information retrieval (IR) is widely used to obtain information relevant to a query, and a query reveals what its user intends to do; in retrieval-augmented generation (RAG), every user prompt becomes such a query. Private retrieval (PR) hides the query from the IR server, but so far at a large cost in retrieval quali…",
-   "url": "http://arxiv.org/abs/2612.03596v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T10:51:57Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1e99a7p",
-   "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
-   "summary": "An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token issuance which tools a client may call and never sees the task the user asked for. We bind each call to that task. A t…",
-   "url": "http://arxiv.org/abs/2612.03586v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T10:41:49Z",
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "4adasf",
-   "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
-   "summary": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzin…",
-   "url": "http://arxiv.org/abs/2612.03410v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T08:41:55Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1pbnjw1",
-   "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
-   "summary": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long videos using retrieved segments. Existing studies largely focus on retrieval. Yet generation remains challenging even when the ground-truth evidence is retrieved, as visually similar distractors fro…",
-   "url": "http://arxiv.org/abs/2612.03246v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T06:25:53Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "6dg199",
-   "title": "On Tool Use and Selection Under Ambiguity",
-   "summary": "Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in…",
-   "url": "http://arxiv.org/abs/2612.03203v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T05:37:55Z",
-   "nodes": [
-    "a-tools",
-    "c-retrieval",
-    "s-models"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "1oncha",
-   "title": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation",
-   "summary": "Large language model (LLM) agents can enhance action planning by leveraging a world model (WM) to predict the resulting next state for each candidate action, which is then scored by an evaluator to guide action selection. However, this emerging paradigm introduces a new attack surface when WM training is outsourced to…",
-   "url": "http://arxiv.org/abs/2612.03051v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T03:07:21Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "9uvbh7",
-   "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-   "summary": "Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering and factual text generation has leveraged knowledge graphs (KG)' representation capabilities, but there have been limited…",
-   "url": "http://arxiv.org/abs/2612.02922v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-02T00:21:17Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
   {
    "id": "yu6vi1",
    "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
@@ -246,135 +81,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "zbj82m",
-   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-   "summary": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize…",
-   "url": "http://arxiv.org/abs/2612.02758v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T20:55:07Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "7u3vbg",
-   "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
-   "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility pres…",
-   "url": "http://arxiv.org/abs/2612.01883v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T14:20:23Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "c88q49",
-   "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
-   "summary": "As large language models (LLMs) scale to longer context windows, the quadratic complexity of self-attention creates a severe latency bottleneck during the inference prefill phase. Existing sparse attention methods often struggle to balance computational efficiency with inference accuracy. To address this, we propose D…",
-   "url": "http://arxiv.org/abs/2612.01823v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T13:51:32Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "6lqr1",
-   "title": "TraceFaith: Evaluating Behavioral Dependence on Multimodal Reasoning Traces",
-   "summary": "A vision-language model can explain a science answer by pointing to evidence in a diagram and stating how it supports the answer. The explanation may sound convincing, but reading it alone does not show how the model would respond if the stated reasoning changed. TraceFaith tests that response by separating visual and…",
-   "url": "http://arxiv.org/abs/2612.01762v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T13:10:02Z",
-   "nodes": [
-    "c-files"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "niuke3",
-   "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-   "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for…",
-   "url": "http://arxiv.org/abs/2612.01681v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T12:29:13Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "qbo83t",
-   "title": "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios",
-   "summary": "The growing adoption of eXtended Reality (XR) in the field of training has sparked interest in automating the creation of pedagogically grounded, semantically structured learning scenarios in order to overcome the technical limitations of users who do not have programming skills. As existing authoring tools often fall…",
-   "url": "http://arxiv.org/abs/2612.01304v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T08:59:34Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "h5f19n",
-   "title": "FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution",
-   "summary": "Large language models (LLMs) are used in code review to write review comments and to revise code accordingly. However, existing benchmarks cover only one of these tasks and do not manually trace each reference comment to its resolution commit. We present FineCR, a fine-grained benchmark that evaluates LLMs on both tas…",
-   "url": "http://arxiv.org/abs/2612.01019v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-01T05:40:59Z",
-   "nodes": [
-    "k-review",
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "g0lv64",
-   "title": "LFM3 Technical Report",
-   "summary": "We present LFM3, the third generation of Liquid Foundation Models: a family of natively multimodal models designed to run on phones, laptops, robots, and other edge devices. The first release contains six 2B-class models built on a single pre-trained backbone: models for local agents, vision, speech, joint audio-visua…",
-   "url": "http://arxiv.org/abs/2612.00514v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-11-30T23:07:05Z",
-   "nodes": [
-    "c-files"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "10vad12",
@@ -700,6 +406,22 @@
    "application": false
   },
   {
+   "id": "ubbfer",
+   "title": "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "s-deploy"
+   ],
+   "relevance": 21,
+   "application": false
+  },
+  {
    "id": "1du89qm",
    "title": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
    "summary": "",
@@ -762,6 +484,140 @@
     "a-mcp"
    ],
    "relevance": 21,
+   "application": false
+  },
+  {
+   "id": "sm9dr6",
+   "title": "Fixed a delay of up to 25 seconds before tools appear from HTTP MCP servers whose change-notification stream is never acknowledged (anthropics/claude-code#91414)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "11vsixy",
+   "title": "Fixed /plugin showing no error when a plugin's MCP servers file can't be loaded (for example, one saved with a byte-order mark) or one of its server entries is invalid",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1yi9hqb",
+   "title": "Improved memory use in resumed terminal sessions, sessions with many MCP servers or Remote Control on, longer claude -p and Agent SDK sessions, compacted conversations and /usage",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-remote",
+    "a-sdk"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "cv63fd",
+   "title": "Changed managed hooks, managed MCP servers and credential helpers to no longer get an ANTHROPIC_BASE_URL that an Enterprise Admin Console organization sets",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1sj8lup",
+   "title": "[VSCode] Fixed Manage plugins showing a newly added MCP server as not loaded after a plugin update",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "12ldc4x",
+   "title": "[VSCode] Fixed dialogs: text typed in /feedback comes back after Escape or the X, Export says that compacted turns are left out, and Status no longer counts the extension's own MCP server",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "ap8o3d",
+   "title": "[Claude Code on the web] Improved Outputs: a Show earlier files button looks for older files in long cloud and Remote Control sessions, and published artifacts appear above files",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "k-remote",
+    "f-artifacts",
+    "k-cli"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1azavdf",
+   "title": "[Claude Code on the web] Improved cloud and Remote Control sessions showing \"Some messages may be missing\": the page now usually keeps trying to load them without a click",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.336",
+   "date": null,
+   "nodes": [
+    "k-remote",
+    "k-cli"
+   ],
+   "relevance": 18,
    "application": false
   },
   {
@@ -944,150 +800,19 @@
    "application": false
   },
   {
-   "id": "pcms9e",
-   "title": "[VSCode] Changed the MCP servers dialog to offer Reconnect before Authenticate for a server that failed to connect",
+   "id": "1cv12u0",
+   "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.334",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.17.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.16.0...v2.17.0)",
    "date": null,
    "nodes": [
-    "a-mcp"
+    "s-structured"
    ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1118r94",
-   "title": "[Claude Code on the web] Fixed most cases of an open cloud or Remote Control session switching back to the model picked there after the model was changed on another device",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.334",
-   "date": null,
-   "nodes": [
-    "k-remote",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1dqlc04",
-   "title": "Added read-only $.state values for mods under plugin: \"engine\": the permission mode and rules, MCP servers and terminal focus",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-permissions"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "5zcxbn",
-   "title": "Fixed tool calls to HTTP MCP servers that offer no GET stream hanging for up to 5 minutes after the server or a proxy closed the response stream without an answer",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "brkxqt",
-   "title": "Fixed a subagent's own MCP server getting the tool descriptions of another MCP server with the same name",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "a-subagents"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "hd6eg1",
-   "title": "Fixed plugin marketplace adds and updates failing, removing the marketplace or leaving it incomplete when two sessions download it at once",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "4h76sp",
-   "title": "Fixed memory growing without bound while a hook in claude -p, an MCP server or a language server keeps printing large output or notifications without pause",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "wsaf0g",
-   "title": "Fixed cloud sessions warning that a plugin marketplace couldn't be fetched when no plugin you have enabled from it is missing",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1j3lzc1",
-   "title": "Fixed /reload-plugins, plugin marketplace add and most background updates installing only one of a plugin's optional dependencies in the first session on a new machine",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.333",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
+   "relevance": 14,
    "application": false
   },
   {
@@ -1123,17 +848,17 @@
    "application": false
   },
   {
-   "id": "9ejk2h",
-   "title": "**structured outputs:** build each call's output schema from a cached raw schema",
+   "id": "kctpgf",
+   "title": "**client:** read Message Batches results faster",
    "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[2.11.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.10.0...v2.11.0)",
+   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
    "date": null,
    "nodes": [
-    "s-structured"
+    "s-batch"
    ],
    "relevance": 8,
    "application": false
@@ -1152,6 +877,38 @@
     "s-batch"
    ],
    "relevance": 8,
+   "application": false
+  },
+  {
+   "id": "1gqdw5u",
+   "title": "**structured outputs:** stop building a message class for each thread and after garbage collection",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.17.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.16.0...v2.17.0)",
+   "date": null,
+   "nodes": [
+    "s-structured"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "1riye0w",
+   "title": "**api:** say to retry storage_not_ready in a minute",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.17.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.16.0...v2.17.0)",
+   "date": null,
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 6,
    "application": false
   },
   {
@@ -1188,33 +945,33 @@
    "application": false
   },
   {
-   "id": "xidinm",
-   "title": "**tools:** add max_concurrent_calls to the session tool runner and the environment worker",
+   "id": "1347fg8",
+   "title": "**deps:** keep standardwebhooks below 1.4.0",
    "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[2.16.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.15.0...v2.16.0)",
+   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
    "date": null,
    "nodes": [
-    "a-runner"
+    "k-hooks"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1l5j77",
-   "title": "**tools:** wait at most 150 seconds for a cancelled tool when the session tool runner stops",
+   "id": "7vpg4h",
+   "title": "**api:** say to retry storage_not_ready in a minute",
    "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[2.16.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.15.0...v2.16.0)",
+   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
    "date": null,
    "nodes": [
-    "a-runner"
+    "c-retrieval"
    ],
    "relevance": 6,
    "application": false
@@ -1267,109 +1024,9 @@
    ],
    "relevance": 6,
    "application": false
-  },
-  {
-   "id": "1hrj40u",
-   "title": "**tools:** wait at most 150 seconds for a cancelled tool when the session tool runner stops",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.16.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.15.0...sdk-v1.16.0)",
-   "date": null,
-   "nodes": [
-    "a-runner"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "76q8kv",
-   "title": "**docs:** name both causes of the tool use limit error",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.14.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.13.0...sdk-v1.14.0)",
-   "date": null,
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "hvyvr2",
-   "title": "**api:** add External Storage to the Admin API beta",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.13.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.12.0...sdk-v1.13.0)",
-   "date": null,
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 6,
-   "application": false
   }
  ],
  "byNode": {
-  "c-retrieval": [
-   "1bimtyb",
-   "1whkm4r",
-   "1crdhnn",
-   "11bj2js",
-   "4adasf",
-   "1pbnjw1",
-   "6dg199",
-   "1oncha",
-   "9uvbh7",
-   "1pofujb",
-   "1irljky",
-   "hvyvr2"
-  ],
-  "k-skills": [
-   "1bimtyb",
-   "qbo83t"
-  ],
-  "a-mcp": [
-   "1e99a7p",
-   "1tlnnxf",
-   "5envg7",
-   "zz3we2",
-   "1boo7oa",
-   "1du89qm",
-   "7v1mnp",
-   "1qx6450",
-   "rid31z",
-   "19691z0",
-   "1oy9cbc",
-   "17ydpqw",
-   "1mfu27s",
-   "1eumzh6",
-   "o9ovjm",
-   "pcms9e",
-   "1dqlc04",
-   "5zcxbn",
-   "brkxqt",
-   "4h76sp"
-  ],
-  "a-tools": [
-   "6dg199",
-   "76q8kv"
-  ],
-  "s-models": [
-   "6dg199",
-   "zbj82m",
-   "7u3vbg",
-   "h5f19n",
-   "l5f9wm",
-   "1969w4"
-  ],
   "k-cli": [
    "yu6vi1",
    "10vad12",
@@ -1384,20 +1041,14 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
+   "ap8o3d",
+   "1azavdf",
    "19691z0",
-   "o9ovjm",
-   "1118r94"
+   "o9ovjm"
   ],
-  "c-longctx": [
-   "c88q49",
-   "niuke3"
-  ],
-  "c-files": [
-   "6lqr1",
-   "g0lv64"
-  ],
-  "k-review": [
-   "h5f19n"
+  "s-models": [
+   "l5f9wm",
+   "1969w4"
   ],
   "a-managed": [
    "1u1z3v2",
@@ -1409,45 +1060,74 @@
    "ouarcq",
    "1dx5lrk",
    "1oy9cbc",
-   "1mb9ctw",
-   "hd6eg1",
-   "wsaf0g",
-   "1j3lzc1"
+   "1mb9ctw"
+  ],
+  "a-mcp": [
+   "1tlnnxf",
+   "5envg7",
+   "zz3we2",
+   "1boo7oa",
+   "1du89qm",
+   "7v1mnp",
+   "1qx6450",
+   "sm9dr6",
+   "11vsixy",
+   "1yi9hqb",
+   "cv63fd",
+   "1sj8lup",
+   "12ldc4x",
+   "rid31z",
+   "19691z0",
+   "1oy9cbc",
+   "17ydpqw",
+   "1mfu27s",
+   "1eumzh6",
+   "o9ovjm"
   ],
   "f-docs": [
    "zz3we2"
   ],
   "s-deploy": [
+   "ubbfer",
    "1969w4",
    "bfzzaa",
    "1s1eiid"
   ],
-  "k-hooks": [
-   "1mypva5",
-   "1z06ac"
-  ],
   "k-remote": [
-   "1118r94"
+   "1yi9hqb",
+   "ap8o3d",
+   "1azavdf"
   ],
-  "k-permissions": [
-   "1dqlc04"
+  "a-sdk": [
+   "1yi9hqb"
   ],
-  "a-subagents": [
-   "brkxqt"
+  "k-hooks": [
+   "cv63fd",
+   "1mypva5",
+   "1z06ac",
+   "1347fg8"
+  ],
+  "f-artifacts": [
+   "ap8o3d"
   ],
   "s-structured": [
+   "1cv12u0",
    "jkdhkx",
-   "9ejk2h"
+   "1gqdw5u"
   ],
   "s-batch": [
    "1il4nu9",
+   "kctpgf",
    "aj5cli"
   ],
+  "c-retrieval": [
+   "1riye0w",
+   "1pofujb",
+   "7vpg4h",
+   "1irljky"
+  ],
   "a-runner": [
-   "xidinm",
-   "1l5j77",
-   "1ff73d7",
-   "1hrj40u"
+   "1ff73d7"
   ]
  },
  "applications": [
@@ -1458,14 +1138,6 @@
    "discipline": "code",
    "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
    "url": "https://github.com/CeriumHQ/cerium"
-  },
-  {
-   "id": "qbo83t",
-   "node": "k-skills",
-   "nodeTitle": "Skills",
-   "discipline": "code",
-   "title": "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios",
-   "url": "http://arxiv.org/abs/2612.01304v1"
   },
   {
    "id": "1azp3ne",
