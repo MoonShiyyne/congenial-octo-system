@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T20:25:54.132Z",
- "itemCount": 74,
+ "generated": "2026-12-06T07:26:36.077Z",
+ "itemCount": 73,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -617,23 +617,6 @@
     "a-managed"
    ],
    "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "5envg7",
-   "title": "Show HN: Salestrics – An open MCP server and CRM for AI-native revenue teams",
-   "summary": "",
-   "url": "https://www.salestrics.com/",
-   "discussion": "https://news.ycombinator.com/item?id=49218097",
-   "source": "Hacker News · MCP & tooling",
-   "sourceId": "hn-mcp",
-   "category": "tooling",
-   "badge": "1 pts",
-   "date": "2026-08-08T01:32:41Z",
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 12,
    "application": true
   },
   {
@@ -1322,7 +1305,6 @@
   "a-mcp": [
    "r2hnbh",
    "1tlnnxf",
-   "5envg7",
    "1du89qm",
    "7v1mnp",
    "2s3m56",
@@ -1544,14 +1526,6 @@
    "discipline": "agents",
    "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
    "url": "https://vibivibi.com/"
-  },
-  {
-   "id": "5envg7",
-   "node": "a-mcp",
-   "nodeTitle": "MCP",
-   "discipline": "agents",
-   "title": "Show HN: Salestrics – An open MCP server and CRM for AI-native revenue teams",
-   "url": "https://www.salestrics.com/"
   },
   {
    "id": "ybnl3j",
