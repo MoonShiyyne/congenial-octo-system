@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T20:27:29.191Z",
- "itemCount": 73,
+ "generated": "2026-12-07T08:01:36.073Z",
+ "itemCount": 75,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -56,27 +56,108 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 8
+   "kept": 10
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 11
+   "kept": 10
   }
  ],
  "items": [
   {
-   "id": "ioej82",
-   "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
-   "summary": "Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name. That framing obscures what each mechanism actually inspects and leaves real-world failures outside the comparison. We systematize both guardrails and incidents on a shared grid derived from law: the duties an age…",
-   "url": "http://arxiv.org/abs/2612.06023v1",
+   "id": "jopo3d",
+   "title": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
+   "summary": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can…",
+   "url": "http://arxiv.org/abs/2612.07652v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-03T16:33:05Z",
+   "date": "2026-12-04T15:28:55Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "1dy9v36",
+   "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+   "summary": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift an…",
+   "url": "http://arxiv.org/abs/2612.07423v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T13:00:06Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 5,
+   "application": false
+  },
+  {
+   "id": "19jidkl",
+   "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
+   "summary": "How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality.…",
+   "url": "http://arxiv.org/abs/2612.07324v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T11:31:56Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1sfarlk",
+   "title": "CompactSkills: From Textual Skills to Latent Steering for LLM Agents",
+   "summary": "Natural language skills provide reusable procedural knowledge for large language model (LLM) agents that interact with external environments, but keeping full skill descriptions in the input context significantly increases processing costs across turns. Reducing this overhead requires compact representations that pres…",
+   "url": "http://arxiv.org/abs/2612.07134v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T09:23:59Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "13p9xpc",
+   "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+   "summary": "Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existing benchmarks evaluate urban reasoning in a passive setting, where all relevant information is pre-assembled into static prompts…",
+   "url": "http://arxiv.org/abs/2612.07105v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T08:57:29Z",
+   "nodes": [
+    "c-retrieval",
+    "s-observability"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1ek1t7q",
+   "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
+   "summary": "LLM agents performing tool-integrated reasoning must decide whether to answer directly or invoke one of several available tools at each step. We study action calibration in settings where multiple actions are locally plausible but differ in task utility across reasoning, factual, incomplete-intent, and refusal conditi…",
+   "url": "http://arxiv.org/abs/2612.06988v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T07:15:34Z",
    "nodes": [
     "s-guardrails"
    ],
@@ -84,32 +165,47 @@
    "application": false
   },
   {
-   "id": "489uq4",
-   "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-   "summary": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on mod…",
-   "url": "http://arxiv.org/abs/2612.06015v1",
+   "id": "1obirwk",
+   "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+   "summary": "General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users complete ordinary tasks. Existing agent evaluations focus mainly on task completion and tool use. We introduce Signals of…",
+   "url": "http://arxiv.org/abs/2612.06954v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-03T16:26:33Z",
+   "date": "2026-12-04T06:40:01Z",
    "nodes": [
-    "c-retrieval",
-    "s-models"
+    "a-tools"
    ],
    "relevance": 3,
-   "application": true
+   "application": false
   },
   {
-   "id": "1p3n25k",
-   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
-   "summary": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and repair. This survey r…",
-   "url": "http://arxiv.org/abs/2612.05702v1",
+   "id": "1y4cjl",
+   "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+   "summary": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cro…",
+   "url": "http://arxiv.org/abs/2612.06892v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-03T13:45:26Z",
+   "date": "2026-12-04T05:29:51Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "3byrza",
+   "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+   "summary": "Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information visibility and revision timing jointly shape their coordination. This work studies 1,817 organizations of 14 LLM agents (GPT-6 Luna and DeepSeek V4.1) performing threshold-pro…",
+   "url": "http://arxiv.org/abs/2612.06884v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-04T05:11:31Z",
    "nodes": [
     "a-teams"
    ],
@@ -117,82 +213,17 @@
    "application": false
   },
   {
-   "id": "r2hnbh",
-   "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
-   "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and author…",
-   "url": "http://arxiv.org/abs/2612.05686v1",
+   "id": "1bdhidp",
+   "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+   "summary": "Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A…",
+   "url": "http://arxiv.org/abs/2612.06726v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-03T13:37:15Z",
+   "date": "2026-12-04T02:31:21Z",
    "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "i961u8",
-   "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
-   "summary": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks,…",
-   "url": "http://arxiv.org/abs/2612.05645v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-03T13:07:41Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "i1ne9n",
-   "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
-   "summary": "Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented generation (RAG) framework for complex disease res…",
-   "url": "http://arxiv.org/abs/2612.05509v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-03T11:30:53Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "175st7f",
-   "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
-   "summary": "Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously…",
-   "url": "http://arxiv.org/abs/2612.05484v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-03T11:09:57Z",
-   "nodes": [
-    "c-retrieval",
-    "a-servertools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "18vz25t",
-   "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
-   "summary": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages…",
-   "url": "http://arxiv.org/abs/2612.05414v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-03T10:18:10Z",
-   "nodes": [
-    "c-retrieval"
+    "s-models"
    ],
    "relevance": 3,
    "application": false
@@ -1275,58 +1306,43 @@
   }
  ],
  "byNode": {
-  "s-guardrails": [
-   "ioej82",
-   "1y733dt"
+  "k-skills": [
+   "jopo3d",
+   "1sfarlk",
+   "ybnl3j"
   ],
   "c-retrieval": [
-   "489uq4",
-   "i961u8",
-   "i1ne9n",
-   "175st7f",
-   "18vz25t",
+   "1dy9v36",
+   "19jidkl",
+   "13p9xpc",
+   "1y4cjl",
    "1riye0w",
    "1pofujb",
    "7vpg4h",
    "1irljky"
   ],
+  "s-observability": [
+   "13p9xpc"
+  ],
+  "s-guardrails": [
+   "1ek1t7q",
+   "1y733dt"
+  ],
+  "a-tools": [
+   "1obirwk",
+   "vje1up"
+  ],
+  "a-teams": [
+   "3byrza"
+  ],
   "s-models": [
-   "489uq4",
+   "1bdhidp",
    "7f309i",
    "vje1up",
    "zbj82m",
    "7u3vbg",
    "l5f9wm",
    "1969w4"
-  ],
-  "a-teams": [
-   "1p3n25k"
-  ],
-  "a-mcp": [
-   "r2hnbh",
-   "1tlnnxf",
-   "1du89qm",
-   "7v1mnp",
-   "2s3m56",
-   "7zvmfs",
-   "1j57ih9",
-   "ybnl3j",
-   "97rgst",
-   "1ekhhkk",
-   "sm9dr6",
-   "11vsixy",
-   "1yi9hqb",
-   "cv63fd",
-   "1sj8lup",
-   "12ldc4x",
-   "rid31z",
-   "19691z0",
-   "1oy9cbc",
-   "17ydpqw",
-   "1mfu27s"
-  ],
-  "a-servertools": [
-   "175st7f"
   ],
   "c-longctx": [
    "1y733dt",
@@ -1336,9 +1352,6 @@
   ],
   "a-scheduled": [
    "1y733dt"
-  ],
-  "a-tools": [
-   "vje1up"
   ],
   "k-cli": [
    "yu6vi1",
@@ -1373,6 +1386,28 @@
    "1oy9cbc",
    "1mb9ctw"
   ],
+  "a-mcp": [
+   "1tlnnxf",
+   "1du89qm",
+   "7v1mnp",
+   "2s3m56",
+   "7zvmfs",
+   "1j57ih9",
+   "ybnl3j",
+   "97rgst",
+   "1ekhhkk",
+   "sm9dr6",
+   "11vsixy",
+   "1yi9hqb",
+   "cv63fd",
+   "1sj8lup",
+   "12ldc4x",
+   "rid31z",
+   "19691z0",
+   "1oy9cbc",
+   "17ydpqw",
+   "1mfu27s"
+  ],
   "s-deploy": [
    "ubbfer",
    "1969w4",
@@ -1390,9 +1425,6 @@
    "1yi9hqb",
    "ap8o3d",
    "1azavdf"
-  ],
-  "k-skills": [
-   "ybnl3j"
   ],
   "a-sdk": [
    "1yi9hqb"
@@ -1415,14 +1447,6 @@
   ]
  },
  "applications": [
-  {
-   "id": "489uq4",
-   "node": "c-retrieval",
-   "nodeTitle": "Retrieval vs. Context",
-   "discipline": "context",
-   "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-   "url": "http://arxiv.org/abs/2612.06015v1"
-  },
   {
    "id": "yu6vi1",
    "node": "k-cli",
