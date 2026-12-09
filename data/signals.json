@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-09T03:47:04.739Z",
- "itemCount": 75,
+ "generated": "2026-12-09T20:50:41.527Z",
+ "itemCount": 70,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1326,
-   "kept": 451
+   "fetched": 1266,
+   "kept": 436
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 103,
-   "kept": 18
+   "fetched": 125,
+   "kept": 22
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 81,
-   "kept": 14
+   "fetched": 107,
+   "kept": 21
   },
   {
    "id": "hn-mcp",
@@ -56,7 +56,7 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 10
+   "kept": 5
   },
   {
    "id": "arxiv-eval",
@@ -67,6 +67,71 @@
   }
  ],
  "items": [
+  {
+   "id": "84mb1",
+   "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+   "summary": "",
+   "url": "https://github.com/mroops0111/openapi-mcp-gateway",
+   "discussion": "https://news.ycombinator.com/item?id=50822436",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "2 pts",
+   "date": "2026-12-09T13:40:32Z",
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "mcqxh",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process…",
+   "url": "http://arxiv.org/abs/2612.13699v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T18:59:53Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "dyxnp2",
+   "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+   "summary": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substant…",
+   "url": "http://arxiv.org/abs/2612.13150v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T13:18:06Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1fmi4hy",
+   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+   "summary": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifa…",
+   "url": "http://arxiv.org/abs/2612.12986v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T11:39:00Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "y06x7y",
    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
@@ -100,54 +165,6 @@
    "application": false
   },
   {
-   "id": "19e1xiz",
-   "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
-   "summary": "In retrieval-augmented generation, cached answers and model-written notes can serve queries after source withdrawal. Large language model (LLM) memory writing changes which retrieved claims survive this withdrawal and what recovery must remove. We compare memory transformations and writer models on fixed input answers…",
-   "url": "http://arxiv.org/abs/2612.12564v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T06:38:15Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1fblsfl",
-   "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-   "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanill…",
-   "url": "http://arxiv.org/abs/2612.12533v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T06:11:56Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "gkabq8",
-   "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
-   "summary": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an…",
-   "url": "http://arxiv.org/abs/2612.12523v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T05:58:02Z",
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
    "id": "159bu81",
    "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
    "summary": "Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. We find that a file-system workspace offers a simple and effective way…",
@@ -168,8 +185,8 @@
    "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
    "summary": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented methods retain past messages in an extern…",
    "url": "http://arxiv.org/abs/2612.12493v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-08T05:21:06Z",
@@ -177,71 +194,6 @@
     "c-longctx"
    ],
    "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "10hl1sp",
-   "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-   "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method distills tool use and ev…",
-   "url": "http://arxiv.org/abs/2612.12443v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T04:09:50Z",
-   "nodes": [
-    "c-retrieval",
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "avefen",
-   "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
-   "summary": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, whic…",
-   "url": "http://arxiv.org/abs/2612.12436v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T03:56:07Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "wgrfc",
-   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
-   "summary": "Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing approaches primarily distill successful trajectories or analyze failures…",
-   "url": "http://arxiv.org/abs/2612.12383v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T03:20:27Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1uu7bz9",
-   "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-   "summary": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich…",
-   "url": "http://arxiv.org/abs/2612.11982v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T19:37:20Z",
-   "nodes": [
-    "c-memory"
-   ],
-   "relevance": 4,
    "application": false
   },
   {
@@ -337,22 +289,6 @@
    "date": "2026-12-07T04:33:57Z",
    "nodes": [
     "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "14fnkrh",
-   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
-   "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executab…",
-   "url": "http://arxiv.org/abs/2612.09708v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-06T13:17:17Z",
-   "nodes": [
-    "s-models"
    ],
    "relevance": 3,
    "application": false
@@ -631,23 +567,6 @@
    "application": true
   },
   {
-   "id": "1maeyx6",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "summary": "",
-   "url": "https://vibivibi.com/",
-   "discussion": "https://news.ycombinator.com/item?id=49965199",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "5 pts",
-   "date": "2026-10-05T14:16:09Z",
-   "nodes": [
-    "a-managed"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
    "id": "ubbfer",
    "title": "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
    "summary": "",
@@ -696,20 +615,35 @@
    "application": false
   },
   {
-   "id": "1969w4",
-   "title": "Changed the sonnet model alias on Google Cloud's Agent Platform and Microsoft Foundry to Sonnet 5.5, and Foundry's opus alias to Opus 5.5; sonnet on Amazon Bedrock stays at Sonnet 4.5",
+   "id": "1qdgjfs",
+   "title": "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost",
    "summary": "",
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
    "source": "Claude Code changelog",
    "sourceId": "claude-code-changelog",
    "category": "tooling",
-   "badge": "2.1.332",
+   "badge": "2.1.341",
    "date": null,
    "nodes": [
-    "s-models",
-    "s-deploy"
+    "a-mcp"
    ],
-   "relevance": 21,
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "148asm3",
+   "title": "Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a FileChanged hook watches",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.341",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
    "application": false
   },
   {
@@ -1060,22 +994,6 @@
    "application": false
   },
   {
-   "id": "1dx5lrk",
-   "title": "Fixed claude plugin marketplace add --claudeai refusing right after a first sign-in, until two sessions had been started",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.335",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1108,14 +1026,14 @@
    "application": false
   },
   {
-   "id": "1il4nu9",
-   "title": "**api:** add an error code to Message Batches creation",
+   "id": "1accpwi",
+   "title": "**client:** read large Message Batches results faster",
    "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[2.13.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.12.0...v2.13.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
     "s-batch"
@@ -1140,46 +1058,78 @@
    "application": false
   },
   {
-   "id": "aj5cli",
-   "title": "**api:** add an error code to Message Batches creation",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.13.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.12.0...sdk-v1.13.0)",
-   "date": null,
-   "nodes": [
-    "s-batch"
-   ],
-   "relevance": 8,
-   "application": false
-  },
-  {
-   "id": "lo52ep",
-   "title": "**api:** add plugin_id to organization skills analytics",
+   "id": "1uqlio2",
+   "title": "**api:** add async tools and Managed Agents custom tool policies",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.18.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.17.0...v2.18.0)",
+   "badge": "[2.19.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.18.0...v2.19.0)",
    "date": null,
    "nodes": [
-    "k-skills"
+    "a-managed"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1ht9bcv",
-   "title": "**api:** add storage_capacity_reached error code on workspaces",
+   "id": "120nyfy",
+   "title": "**api:** add cryptanalysis refusal category",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.18.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.17.0...v2.18.0)",
+   "badge": "[2.19.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.18.0...v2.19.0)",
+   "date": null,
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "iphunu",
+   "title": "**api:** name the compliance review case action refusal",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.19.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.18.0...v2.19.0)",
+   "date": null,
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "zlwsz7",
+   "title": "**docs:** say that Managed Agents keeps queued messages after an error",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.19.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.18.0...v2.19.0)",
+   "date": null,
+   "nodes": [
+    "a-managed"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "9dy9m3",
+   "title": "**api:** say what to check when storage_not_ready lasts",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.19.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.18.0...v2.19.0)",
    "date": null,
    "nodes": [
     "c-retrieval"
@@ -1188,142 +1138,94 @@
    "application": false
   },
   {
-   "id": "r1dafv",
-   "title": "**bedrock,vertex:** re-derive base_url when with_options changes region",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.18.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.17.0...v2.18.0)",
-   "date": null,
-   "nodes": [
-    "s-deploy"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "paq8vu",
-   "title": "**fallbacks:** fold compaction_delta into the replayed compaction block",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.18.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.17.0...v2.18.0)",
-   "date": null,
-   "nodes": [
-    "c-editing"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "fml0n0",
-   "title": "**api:** add plugin_id to organization skills analytics",
+   "id": "1n20tdh",
+   "title": "**api:** add async tools and Managed Agents custom tool policies",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
    "source": "Anthropic TypeScript SDK",
    "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[1.18.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.17.0...sdk-v1.18.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
-    "k-skills"
+    "a-managed"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1usr9c0",
-   "title": "**api:** add storage_capacity_reached error code on workspaces",
+   "id": "qthrlj",
+   "title": "**api:** add cryptanalysis refusal category",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
    "source": "Anthropic TypeScript SDK",
    "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[1.18.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.17.0...sdk-v1.18.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
-    "c-retrieval"
+    "s-guardrails"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "yngjmg",
-   "title": "**docs:** reword Claude Code managed settings descriptions",
+   "id": "1al1xkz",
+   "title": "**api:** name the compliance review case action refusal",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
    "source": "Anthropic TypeScript SDK",
    "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[1.18.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.17.0...sdk-v1.18.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
-    "k-cli"
+    "s-guardrails"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1347fg8",
-   "title": "**deps:** keep standardwebhooks below 1.4.0",
+   "id": "2ap5ej",
+   "title": "**types:** type the input of beta server tool use blocks as unknown",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
    "source": "Anthropic TypeScript SDK",
    "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
-    "k-hooks"
+    "a-tools"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "7vpg4h",
-   "title": "**api:** say to retry storage_not_ready in a minute",
+   "id": "aixx8",
+   "title": "**docs:** say that Managed Agents keeps queued messages after an error",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
    "source": "Anthropic TypeScript SDK",
    "sourceId": "typescript-sdk-changelog",
    "category": "model",
-   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
+   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
    "date": null,
    "nodes": [
-    "c-retrieval"
+    "a-managed"
    ],
    "relevance": 6,
    "application": false
   }
  ],
  "byNode": {
-  "s-models": [
-   "y06x7y",
-   "14fnkrh",
-   "l5f9wm",
-   "1969w4"
-  ],
-  "c-retrieval": [
-   "du555u",
-   "19e1xiz",
-   "10hl1sp",
-   "1ht9bcv",
-   "1usr9c0",
-   "7vpg4h"
-  ],
-  "a-tools": [
-   "1fblsfl",
-   "10hl1sp"
-  ],
   "a-mcp": [
-   "gkabq8",
+   "84mb1",
    "1tlnnxf",
    "1du89qm",
    "7v1mnp",
+   "1qdgjfs",
+   "148asm3",
    "1xkjai9",
    "14ldh8n",
    "1kr5fhx",
@@ -1342,6 +1244,17 @@
    "1sj8lup",
    "12ldc4x"
   ],
+  "s-models": [
+   "mcqxh",
+   "1fmi4hy",
+   "y06x7y",
+   "l5f9wm"
+  ],
+  "c-retrieval": [
+   "dyxnp2",
+   "du555u",
+   "9dy9m3"
+  ],
   "c-longctx": [
    "159bu81",
    "jfgv3x",
@@ -1351,21 +1264,15 @@
    "19qnzcp",
    "1snx2ng"
   ],
-  "s-guardrails": [
-   "avefen",
-   "1dxor1w"
-  ],
-  "k-skills": [
-   "wgrfc",
-   "ybnl3j",
-   "lo52ep",
-   "fml0n0"
-  ],
-  "c-memory": [
-   "1uu7bz9"
-  ],
   "a-teams": [
    "mnl8jh"
+  ],
+  "s-guardrails": [
+   "1dxor1w",
+   "120nyfy",
+   "iphunu",
+   "qthrlj",
+   "1al1xkz"
   ],
   "k-cli": [
    "yu6vi1",
@@ -1384,21 +1291,20 @@
    "1681x26",
    "9ihdb8",
    "ap8o3d",
-   "1azavdf",
-   "yngjmg"
+   "1azavdf"
   ],
   "a-managed": [
    "1u1z3v2",
-   "1maeyx6"
+   "1uqlio2",
+   "zlwsz7",
+   "1n20tdh",
+   "aixx8"
   ],
   "k-plugins": [
-   "ouarcq",
-   "1dx5lrk"
+   "ouarcq"
   ],
   "s-deploy": [
-   "ubbfer",
-   "1969w4",
-   "r1dafv"
+   "ubbfer"
   ],
   "k-remote": [
    "1681x26",
@@ -1410,8 +1316,10 @@
   ],
   "k-hooks": [
    "2s3m56",
-   "cv63fd",
-   "1347fg8"
+   "cv63fd"
+  ],
+  "k-skills": [
+   "ybnl3j"
   ],
   "a-sdk": [
    "1yi9hqb"
@@ -1424,15 +1332,22 @@
    "jkdhkx"
   ],
   "s-batch": [
-   "1il4nu9",
-   "kctpgf",
-   "aj5cli"
+   "1accpwi",
+   "kctpgf"
   ],
-  "c-editing": [
-   "paq8vu"
+  "a-tools": [
+   "2ap5ej"
   ]
  },
  "applications": [
+  {
+   "id": "84mb1",
+   "node": "a-mcp",
+   "nodeTitle": "MCP",
+   "discipline": "agents",
+   "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+   "url": "https://github.com/mroops0111/openapi-mcp-gateway"
+  },
   {
    "id": "yu6vi1",
    "node": "k-cli",
@@ -1528,14 +1443,6 @@
    "discipline": "agents",
    "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
    "url": "https://azurade.com/developers/"
-  },
-  {
-   "id": "1maeyx6",
-   "node": "a-managed",
-   "nodeTitle": "Managed Agents",
-   "discipline": "agents",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "url": "https://vibivibi.com/"
   },
   {
    "id": "ybnl3j",
