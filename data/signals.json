@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T18:16:24.133Z",
- "itemCount": 73,
+ "generated": "2026-12-09T03:47:04.739Z",
+ "itemCount": 75,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1386,
-   "kept": 442
+   "fetched": 1326,
+   "kept": 451
   },
   {
    "id": "python-sdk-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "kept": 7
   },
   {
@@ -56,31 +56,192 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 8
+   "kept": 10
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 11
+   "kept": 10
   }
  ],
  "items": [
   {
-   "id": "11no2xf",
-   "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
-   "summary": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive p…",
-   "url": "http://arxiv.org/abs/2612.11526v1",
+   "id": "y06x7y",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails…",
+   "url": "http://arxiv.org/abs/2612.12838v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-07T17:19:46Z",
+   "date": "2026-12-08T09:56:35Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "du555u",
+   "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
+   "summary": "Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as manipulated captions or text embedded in images, and reports aggreg…",
+   "url": "http://arxiv.org/abs/2612.12639v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T07:36:08Z",
    "nodes": [
     "c-retrieval"
    ],
    "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "19e1xiz",
+   "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+   "summary": "In retrieval-augmented generation, cached answers and model-written notes can serve queries after source withdrawal. Large language model (LLM) memory writing changes which retrieved claims survive this withdrawal and what recovery must remove. We compare memory transformations and writer models on fixed input answers…",
+   "url": "http://arxiv.org/abs/2612.12564v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T06:38:15Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1fblsfl",
+   "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+   "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanill…",
+   "url": "http://arxiv.org/abs/2612.12533v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T06:11:56Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "gkabq8",
+   "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+   "summary": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an…",
+   "url": "http://arxiv.org/abs/2612.12523v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T05:58:02Z",
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "159bu81",
+   "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+   "summary": "Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. We find that a file-system workspace offers a simple and effective way…",
+   "url": "http://arxiv.org/abs/2612.12509v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T05:37:24Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "jfgv3x",
+   "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+   "summary": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented methods retain past messages in an extern…",
+   "url": "http://arxiv.org/abs/2612.12493v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T05:21:06Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "10hl1sp",
+   "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+   "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method distills tool use and ev…",
+   "url": "http://arxiv.org/abs/2612.12443v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T04:09:50Z",
+   "nodes": [
+    "c-retrieval",
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "avefen",
+   "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+   "summary": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, whic…",
+   "url": "http://arxiv.org/abs/2612.12436v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T03:56:07Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "wgrfc",
+   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+   "summary": "Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing approaches primarily distill successful trajectories or analyze failures…",
+   "url": "http://arxiv.org/abs/2612.12383v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-08T03:20:27Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1uu7bz9",
+   "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+   "summary": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich…",
+   "url": "http://arxiv.org/abs/2612.11982v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-07T19:37:20Z",
+   "nodes": [
+    "c-memory"
+   ],
+   "relevance": 4,
    "application": false
   },
   {
@@ -121,8 +282,8 @@
    "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
    "summary": "Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReAct paradigm, where reasoning history, intermediate visual observations, and tool execution traces accumulate within a shared context window. As user queries become more complicated, this increasingly cluttered context degrad…",
    "url": "http://arxiv.org/abs/2612.11154v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-07T14:08:42Z",
@@ -165,103 +326,6 @@
    "application": false
   },
   {
-   "id": "ontbjr",
-   "title": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
-   "summary": "Effective persona assignment in multi-agent LLMs remains unclear, especially for creativity tasks. We study this question using a two-agent setting for the Divergent Association Task (DAT), in which two LLM agents interact over two rounds and the final response is scored. We search all 1,024 pairs of binary Big Five p…",
-   "url": "http://arxiv.org/abs/2612.11008v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T13:02:20Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "10pxjvg",
-   "title": "Proximal Actor-Critic",
-   "summary": "Credit assignment drives sample efficiency in reinforcement learning (RL), especially as large language model (LLM) RL shifts toward long-horizon, multi-turn tool use. Although actor-critic methods address credit assignment via a learned value model, critics are largely abandoned in LLM RL because they are difficult t…",
-   "url": "http://arxiv.org/abs/2612.10857v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T11:20:58Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1arvuh0",
-   "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
-   "summary": "Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach…",
-   "url": "http://arxiv.org/abs/2612.10794v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T10:32:32Z",
-   "nodes": [
-    "a-tools",
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "xylcpp",
-   "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
-   "summary": "Retrieval-Augmented Generation (RAG) improves language model generation by incorporating external documents, but most RAG systems rely on large language models (LLM) that are costly to deploy and difficult to fine-tune. Knowledge distillation provides a natural way to transfer the capability of a large teacher model t…",
-   "url": "http://arxiv.org/abs/2612.10638v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T08:56:31Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "qrrsfb",
-   "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
-   "summary": "Graph-based Retrieval-Augmented Generation (GraphRAG) supports Knowledge Graph Question Answering (KGQA) by retrieving relational evidence with a Graph Neural Network (GNN) for Large Language Model (LLM) reasoning. However, in most GraphRAG frameworks, retrievers and LLM reasoners often make key decisions at separate…",
-   "url": "http://arxiv.org/abs/2612.10481v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T07:15:50Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "9wn0nt",
-   "title": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
-   "summary": "Academic peer review rebuttal generation requires authors to strategically persuade reviewers by leveraging effective argumentation patterns while avoiding ineffective ones. Existing approaches for academic rebuttal generation largely treat rebuttals as undifferentiated text, resulting in generic and less targeted res…",
-   "url": "http://arxiv.org/abs/2612.10478v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T07:08:29Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
    "id": "1snx2ng",
    "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
    "summary": "Long-term memory enables language agents to retain information beyond a bounded context window. Existing systems typically transform interaction histories through consolidation, augmentation, or relational structuring, applying a fixed transformation across queries. We show that these transformations offer complementa…",
@@ -287,38 +351,6 @@
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-06T13:17:17Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "2ummt9",
-   "title": "EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency",
-   "summary": "Story visualization requires coherent image sequences that preserve main characters, supporting characters, recurring objects, and their scene-dependent presence. Existing methods remain limited by input rigidity, manual specification, and prompt constraint, making it difficult to directly model complete stories, auto…",
-   "url": "http://arxiv.org/abs/2612.08953v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-05T14:59:25Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "7f309i",
-   "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
-   "summary": "The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge…",
-   "url": "http://arxiv.org/abs/2612.05184v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-03T07:55:25Z",
    "nodes": [
     "s-models"
    ],
@@ -681,6 +713,55 @@
    "application": false
   },
   {
+   "id": "1xkjai9",
+   "title": "Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.340",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "14ldh8n",
+   "title": "Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.340",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1681x26",
+   "title": "[Claude Code on the web] Fixed /output-style being refused in cloud and Remote Control sessions",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.340",
+   "date": null,
+   "nodes": [
+    "k-remote",
+    "k-cli"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
    "id": "1kr5fhx",
    "title": "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in claude setup-token: pressed twice, they now cancel or exit",
    "summary": "",
@@ -995,55 +1076,6 @@
    "application": false
   },
   {
-   "id": "rid31z",
-   "title": "Fixed MCP servers with five-minute OAuth access tokens getting a token refresh before every request; short-lived tokens are now used for half their lifetime",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.335",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "19691z0",
-   "title": "Changed Claude Code in an organization managed in Anthropic's Enterprise Admin Console to stop local MCP servers when \"Allow local MCP servers\" is off, unless an admin's allowlist names them",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.335",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1mypva5",
-   "title": "Changed Read's PDF page images: hooks and scripts should read them while the call and the PostToolUse hooks it waits for run, not later",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.335",
-   "date": null,
-   "nodes": [
-    "k-hooks"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1269,40 +1301,71 @@
   }
  ],
  "byNode": {
+  "s-models": [
+   "y06x7y",
+   "14fnkrh",
+   "l5f9wm",
+   "1969w4"
+  ],
   "c-retrieval": [
-   "11no2xf",
-   "xylcpp",
-   "qrrsfb",
-   "9wn0nt",
+   "du555u",
+   "19e1xiz",
+   "10hl1sp",
    "1ht9bcv",
    "1usr9c0",
    "7vpg4h"
   ],
+  "a-tools": [
+   "1fblsfl",
+   "10hl1sp"
+  ],
+  "a-mcp": [
+   "gkabq8",
+   "1tlnnxf",
+   "1du89qm",
+   "7v1mnp",
+   "1xkjai9",
+   "14ldh8n",
+   "1kr5fhx",
+   "k0j3ud",
+   "19rip72",
+   "2s3m56",
+   "7zvmfs",
+   "1j57ih9",
+   "ybnl3j",
+   "97rgst",
+   "1ekhhkk",
+   "sm9dr6",
+   "11vsixy",
+   "1yi9hqb",
+   "cv63fd",
+   "1sj8lup",
+   "12ldc4x"
+  ],
   "c-longctx": [
+   "159bu81",
+   "jfgv3x",
    "r079gm",
    "mnl8jh",
    "1jl6jhk",
    "19qnzcp",
    "1snx2ng"
   ],
-  "a-teams": [
-   "mnl8jh",
-   "ontbjr",
-   "2ummt9"
-  ],
   "s-guardrails": [
+   "avefen",
    "1dxor1w"
   ],
-  "a-tools": [
-   "10pxjvg",
-   "1arvuh0"
+  "k-skills": [
+   "wgrfc",
+   "ybnl3j",
+   "lo52ep",
+   "fml0n0"
   ],
-  "s-models": [
-   "1arvuh0",
-   "14fnkrh",
-   "7f309i",
-   "l5f9wm",
-   "1969w4"
+  "c-memory": [
+   "1uu7bz9"
+  ],
+  "a-teams": [
+   "mnl8jh"
   ],
   "k-cli": [
    "yu6vi1",
@@ -1318,10 +1381,10 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
+   "1681x26",
    "9ihdb8",
    "ap8o3d",
    "1azavdf",
-   "19691z0",
    "yngjmg"
   ],
   "a-managed": [
@@ -1332,34 +1395,13 @@
    "ouarcq",
    "1dx5lrk"
   ],
-  "a-mcp": [
-   "1tlnnxf",
-   "1du89qm",
-   "7v1mnp",
-   "1kr5fhx",
-   "k0j3ud",
-   "19rip72",
-   "2s3m56",
-   "7zvmfs",
-   "1j57ih9",
-   "ybnl3j",
-   "97rgst",
-   "1ekhhkk",
-   "sm9dr6",
-   "11vsixy",
-   "1yi9hqb",
-   "cv63fd",
-   "1sj8lup",
-   "12ldc4x",
-   "rid31z",
-   "19691z0"
-  ],
   "s-deploy": [
    "ubbfer",
    "1969w4",
    "r1dafv"
   ],
   "k-remote": [
+   "1681x26",
    "9ihdb8",
    "7zvmfs",
    "1yi9hqb",
@@ -1369,13 +1411,7 @@
   "k-hooks": [
    "2s3m56",
    "cv63fd",
-   "1mypva5",
    "1347fg8"
-  ],
-  "k-skills": [
-   "ybnl3j",
-   "lo52ep",
-   "fml0n0"
   ],
   "a-sdk": [
    "1yi9hqb"
