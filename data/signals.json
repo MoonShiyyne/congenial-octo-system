@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T20:50:41.527Z",
- "itemCount": 70,
+ "generated": "2026-12-10T14:24:51.687Z",
+ "itemCount": 77,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 50,
-   "kept": 7
+   "kept": 8
   },
   {
    "id": "hn-agents",
@@ -49,24 +49,153 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 11
   },
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 5
+   "kept": 15
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 10
+   "kept": 12
   }
  ],
  "items": [
+  {
+   "id": "14xuetj",
+   "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
+   "summary": "",
+   "url": "https://github.com/evergreen-it-dev/folio",
+   "discussion": "https://news.ycombinator.com/item?id=50835397",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "2 pts",
+   "date": "2026-12-10T08:43:11Z",
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "tetgi9",
+   "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+   "summary": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic pri…",
+   "url": "http://arxiv.org/abs/2612.15364v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T17:44:29Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "7zm6ap",
+   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+   "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a g…",
+   "url": "http://arxiv.org/abs/2612.15329v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T17:17:39Z",
+   "nodes": [
+    "s-cost"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "klwtwm",
+   "title": "Authorizing Agent Tool Calls on Clean Model State",
+   "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses bu…",
+   "url": "http://arxiv.org/abs/2612.15274v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T16:39:27Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "hwxl3d",
+   "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+   "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other…",
+   "url": "http://arxiv.org/abs/2612.15271v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T16:37:57Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1p8a424",
+   "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+   "summary": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even…",
+   "url": "http://arxiv.org/abs/2612.15113v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T15:07:01Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "13p218d",
+   "title": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
+   "summary": "Insurance question answering often requires combining coverage clauses, exclusions, and benefit tables. Building on prior work on cross-references in legal retrieval, we construct two evidence graphs for Iranian regulations and Singaporean policy wordings and develop a 400-question benchmark, with 200 questions per co…",
+   "url": "http://arxiv.org/abs/2612.15075v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T14:38:26Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1x6gzmr",
+   "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+   "summary": "Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieval and reasoning, motivating the extension of GraphRAG to multi-turn settings. However, existing mul…",
+   "url": "http://arxiv.org/abs/2612.14996v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-09T13:47:08Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "84mb1",
    "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
@@ -85,79 +214,47 @@
    "application": true
   },
   {
-   "id": "mcqxh",
-   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-   "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process…",
-   "url": "http://arxiv.org/abs/2612.13699v1",
+   "id": "mqwgt6",
+   "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
+   "summary": "Many organizations lack affordable legal expertise to review employment contracts for compliance, and manual review is slow and error-prone. To our knowledge, no prior work has addressed automated compliance checking of Arabic employment contracts under the Saudi Labor Law, and no dataset exists for this purpose. We i…",
+   "url": "http://arxiv.org/abs/2612.14920v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-08T18:59:53Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "dyxnp2",
-   "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
-   "summary": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substant…",
-   "url": "http://arxiv.org/abs/2612.13150v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T13:18:06Z",
+   "date": "2026-12-09T12:56:23Z",
    "nodes": [
     "c-retrieval"
    ],
    "relevance": 3,
-   "application": false
+   "application": true
   },
   {
-   "id": "1fmi4hy",
-   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
-   "summary": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifa…",
-   "url": "http://arxiv.org/abs/2612.12986v1",
+   "id": "b57pz",
+   "title": "SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval",
+   "summary": "Multi-hop retrieval-augmented generation requires retrieving complementary passages within a limited top-K budget. A single-vector dense retriever ranks all passages from one query direction, even when the required evidence lies far apart in embedding space. We quantify this dispersion using evidence spread, the minim…",
+   "url": "http://arxiv.org/abs/2612.14861v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-08T11:39:00Z",
+   "date": "2026-12-09T12:07:57Z",
    "nodes": [
-    "s-models"
+    "c-retrieval"
    ],
-   "relevance": 3,
+   "relevance": 5,
    "application": false
   },
   {
-   "id": "y06x7y",
-   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-   "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails…",
-   "url": "http://arxiv.org/abs/2612.12838v1",
+   "id": "sl4nq5",
+   "title": "GRIPS: Evidence-grounded RAG for Sustainable Public Procurement",
+   "summary": "Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS (Grounded Retrieval In Procurement Sustainability), an accessible retrieval-augmented generation framework…",
+   "url": "http://arxiv.org/abs/2612.14742v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-08T09:56:35Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "du555u",
-   "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
-   "summary": "Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as manipulated captions or text embedded in images, and reports aggreg…",
-   "url": "http://arxiv.org/abs/2612.12639v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T07:36:08Z",
+   "date": "2026-12-09T10:33:34Z",
    "nodes": [
     "c-retrieval"
    ],
@@ -562,6 +659,23 @@
    "date": "2026-10-06T13:29:38Z",
    "nodes": [
     "a-mcp"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "1maeyx6",
+   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
+   "summary": "",
+   "url": "https://vibivibi.com/",
+   "discussion": "https://news.ycombinator.com/item?id=49965199",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "5 pts",
+   "date": "2026-10-05T14:16:09Z",
+   "nodes": [
+    "a-managed"
    ],
    "relevance": 3,
    "application": true
@@ -1220,6 +1334,7 @@
  ],
  "byNode": {
   "a-mcp": [
+   "14xuetj",
    "84mb1",
    "1tlnnxf",
    "1du89qm",
@@ -1244,16 +1359,30 @@
    "1sj8lup",
    "12ldc4x"
   ],
-  "s-models": [
-   "mcqxh",
-   "1fmi4hy",
-   "y06x7y",
-   "l5f9wm"
-  ],
   "c-retrieval": [
-   "dyxnp2",
-   "du555u",
+   "tetgi9",
+   "13p218d",
+   "1x6gzmr",
+   "mqwgt6",
+   "b57pz",
+   "sl4nq5",
    "9dy9m3"
+  ],
+  "s-cost": [
+   "7zm6ap"
+  ],
+  "s-guardrails": [
+   "klwtwm",
+   "1p8a424",
+   "1dxor1w",
+   "120nyfy",
+   "iphunu",
+   "qthrlj",
+   "1al1xkz"
+  ],
+  "s-models": [
+   "hwxl3d",
+   "l5f9wm"
   ],
   "c-longctx": [
    "159bu81",
@@ -1266,13 +1395,6 @@
   ],
   "a-teams": [
    "mnl8jh"
-  ],
-  "s-guardrails": [
-   "1dxor1w",
-   "120nyfy",
-   "iphunu",
-   "qthrlj",
-   "1al1xkz"
   ],
   "k-cli": [
    "yu6vi1",
@@ -1295,6 +1417,7 @@
   ],
   "a-managed": [
    "1u1z3v2",
+   "1maeyx6",
    "1uqlio2",
    "zlwsz7",
    "1n20tdh",
@@ -1341,12 +1464,28 @@
  },
  "applications": [
   {
+   "id": "14xuetj",
+   "node": "a-mcp",
+   "nodeTitle": "MCP",
+   "discipline": "agents",
+   "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
+   "url": "https://github.com/evergreen-it-dev/folio"
+  },
+  {
    "id": "84mb1",
    "node": "a-mcp",
    "nodeTitle": "MCP",
    "discipline": "agents",
    "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
    "url": "https://github.com/mroops0111/openapi-mcp-gateway"
+  },
+  {
+   "id": "mqwgt6",
+   "node": "c-retrieval",
+   "nodeTitle": "Retrieval vs. Context",
+   "discipline": "context",
+   "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
+   "url": "http://arxiv.org/abs/2612.14920v1"
   },
   {
    "id": "yu6vi1",
@@ -1443,6 +1582,14 @@
    "discipline": "agents",
    "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
    "url": "https://azurade.com/developers/"
+  },
+  {
+   "id": "1maeyx6",
+   "node": "a-managed",
+   "nodeTitle": "Managed Agents",
+   "discipline": "agents",
+   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
+   "url": "https://vibivibi.com/"
   },
   {
    "id": "ybnl3j",
