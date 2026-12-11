@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-10T14:24:51.687Z",
- "itemCount": 77,
+ "generated": "2026-12-11T09:12:46.998Z",
+ "itemCount": 74,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1266,
-   "kept": 436
+   "fetched": 1103,
+   "kept": 412
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 125,
-   "kept": 22
+   "fetched": 130,
+   "kept": 21
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 107,
-   "kept": 21
+   "fetched": 118,
+   "kept": 20
   },
   {
    "id": "hn-mcp",
@@ -49,24 +49,123 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 11
+   "kept": 10
   },
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 15
+   "kept": 8
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 12
+   "kept": 10
   }
  ],
  "items": [
+  {
+   "id": "10qgk08",
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed lar…",
+   "url": "http://arxiv.org/abs/2612.17347v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T18:59:59Z",
+   "nodes": [
+    "c-files",
+    "c-retrieval",
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "14eaoy4",
+   "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+   "summary": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output for…",
+   "url": "http://arxiv.org/abs/2612.17109v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T17:02:58Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1x4msay",
+   "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+   "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a langu…",
+   "url": "http://arxiv.org/abs/2612.16706v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T13:03:37Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "svexpa",
+   "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+   "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented graspin…",
+   "url": "http://arxiv.org/abs/2612.16579v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T11:38:35Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "8xpv5w",
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead age…",
+   "url": "http://arxiv.org/abs/2612.16400v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T09:19:34Z",
+   "nodes": [
+    "c-retrieval",
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "15pdmck",
+   "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+   "summary": "Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate target poses one token at a time. These interfaces make it difficult to update motion quickly from visual feedback. We introduce Unified-RUA, a pretrained VLM that…",
+   "url": "http://arxiv.org/abs/2612.16356v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T08:44:36Z",
+   "nodes": [
+    "c-files"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "14xuetj",
    "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
@@ -85,111 +184,47 @@
    "application": true
   },
   {
+   "id": "1f8dcfc",
+   "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+   "summary": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through…",
+   "url": "http://arxiv.org/abs/2612.16328v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T08:21:01Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "zymuq2",
+   "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+   "summary": "Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language knowledge base introduces a new attack surface. To examine the security vulnerabilities of…",
+   "url": "http://arxiv.org/abs/2612.16247v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-10T07:08:13Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
    "id": "tetgi9",
    "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
    "summary": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic pri…",
    "url": "http://arxiv.org/abs/2612.15364v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-09T17:44:29Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "7zm6ap",
-   "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
-   "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a g…",
-   "url": "http://arxiv.org/abs/2612.15329v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T17:17:39Z",
-   "nodes": [
-    "s-cost"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "klwtwm",
-   "title": "Authorizing Agent Tool Calls on Clean Model State",
-   "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses bu…",
-   "url": "http://arxiv.org/abs/2612.15274v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T16:39:27Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "hwxl3d",
-   "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-   "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other…",
-   "url": "http://arxiv.org/abs/2612.15271v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T16:37:57Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1p8a424",
-   "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
-   "summary": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even…",
-   "url": "http://arxiv.org/abs/2612.15113v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T15:07:01Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "13p218d",
-   "title": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
-   "summary": "Insurance question answering often requires combining coverage clauses, exclusions, and benefit tables. Building on prior work on cross-references in legal retrieval, we construct two evidence graphs for Iranian regulations and Singaporean policy wordings and develop a 400-question benchmark, with 200 questions per co…",
-   "url": "http://arxiv.org/abs/2612.15075v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T14:38:26Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1x6gzmr",
-   "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
-   "summary": "Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieval and reasoning, motivating the extension of GraphRAG to multi-turn settings. However, existing mul…",
-   "url": "http://arxiv.org/abs/2612.14996v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T13:47:08Z",
    "nodes": [
     "c-retrieval"
    ],
@@ -214,44 +249,12 @@
    "application": true
   },
   {
-   "id": "mqwgt6",
-   "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
-   "summary": "Many organizations lack affordable legal expertise to review employment contracts for compliance, and manual review is slow and error-prone. To our knowledge, no prior work has addressed automated compliance checking of Arabic employment contracts under the Saudi Labor Law, and no dataset exists for this purpose. We i…",
-   "url": "http://arxiv.org/abs/2612.14920v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T12:56:23Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "b57pz",
-   "title": "SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval",
-   "summary": "Multi-hop retrieval-augmented generation requires retrieving complementary passages within a limited top-K budget. A single-vector dense retriever ranks all passages from one query direction, even when the required evidence lies far apart in embedding space. We quantify this dispersion using evidence spread, the minim…",
-   "url": "http://arxiv.org/abs/2612.14861v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-09T12:07:57Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 5,
-   "application": false
-  },
-  {
    "id": "sl4nq5",
    "title": "GRIPS: Evidence-grounded RAG for Sustainable Public Procurement",
    "summary": "Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS (Grounded Retrieval In Procurement Sustainability), an accessible retrieval-augmented generation framework…",
    "url": "http://arxiv.org/abs/2612.14742v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-09T10:33:34Z",
@@ -310,10 +313,10 @@
    "application": false
   },
   {
-   "id": "mnl8jh",
+   "id": "1gdpcb4",
    "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
-   "summary": "Large Language Model (LLM)-based agents struggle with complex, long-horizon tasks due to bounded context windows, narrow reasoning trajectories, and limited self-correction. Multi-agent systems address these limitations through collaborative intelligence, defined as the system-level capability to solve complex tasks v…",
-   "url": "http://arxiv.org/abs/2612.11426v1",
+   "summary": "Large Language Model (LLM)-based agents face persistent limitations on complex, long-horizon tasks, including bounded context windows, narrow reasoning trajectories, and limited self-correction. Multi-agent systems address these limitations through collaborative intelligence, defined as the system-level capability to…",
+   "url": "http://arxiv.org/abs/2612.11426v2",
    "source": "arXiv · evaluation & prompting",
    "sourceId": "arxiv-eval",
    "category": "research",
@@ -352,38 +355,6 @@
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-07T13:16:19Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1dxor1w",
-   "title": "NXDirection: Bringing the NX-bit to the Residual Stream",
-   "summary": "Indirect prompt injection attacks exploit the absence of any enforced boundary between instructions and data in the shared token stream of a language model. We show that such a boundary is nevertheless encoded as a linear direction in the residual stream, recoverable by per-token difference-in-means on hidden states.…",
-   "url": "http://arxiv.org/abs/2612.11013v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T13:06:17Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1snx2ng",
-   "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
-   "summary": "Long-term memory enables language agents to retain information beyond a bounded context window. Existing systems typically transform interaction histories through consolidation, augmentation, or relational structuring, applying a fixed transformation across queries. We show that these transformations offer complementa…",
-   "url": "http://arxiv.org/abs/2612.10320v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T04:33:57Z",
    "nodes": [
     "c-longctx"
    ],
@@ -664,23 +635,6 @@
    "application": true
   },
   {
-   "id": "1maeyx6",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "summary": "",
-   "url": "https://vibivibi.com/",
-   "discussion": "https://news.ycombinator.com/item?id=49965199",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "5 pts",
-   "date": "2026-10-05T14:16:09Z",
-   "nodes": [
-    "a-managed"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
    "id": "ubbfer",
    "title": "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
    "summary": "",
@@ -713,19 +667,103 @@
    "application": false
   },
   {
-   "id": "7v1mnp",
-   "title": "[VSCode] Fixed the MCP servers dialog missing claude.ai connectors when opened right as Claude starts, and taking the keyboard from the editor after a slow load",
+   "id": "7p2072",
+   "title": "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep",
    "summary": "",
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
    "source": "Claude Code changelog",
    "sourceId": "claude-code-changelog",
    "category": "tooling",
-   "badge": "2.1.333",
+   "badge": "2.1.345",
    "date": null,
    "nodes": [
     "a-mcp"
    ],
-   "relevance": 21,
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "fn5uwl",
+   "title": "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.345",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-cli"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1ivs6jh",
+   "title": "Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.345",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "xztfbk",
+   "title": "[VSCode] Fixed the session list starting your MCP servers and running your session hooks each time a window opens",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.345",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "bbi9cb",
+   "title": "[VSCode] Fixed sign-in to your company's organization being refused while you're signed in to another one, and an MCP server's \"Reopen sign-in page\" leading to a dead page",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.345",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "ixceo8",
+   "title": "[Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.345",
+   "date": null,
+   "nodes": [
+    "k-remote",
+    "k-cli",
+    "a-subagents"
+   ],
+   "relevance": 18,
    "application": false
   },
   {
@@ -1024,90 +1062,6 @@
    "application": false
   },
   {
-   "id": "cv63fd",
-   "title": "Changed managed hooks, managed MCP servers and credential helpers to no longer get an ANTHROPIC_BASE_URL that an Enterprise Admin Console organization sets",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-hooks"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1sj8lup",
-   "title": "[VSCode] Fixed Manage plugins showing a newly added MCP server as not loaded after a plugin update",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "12ldc4x",
-   "title": "[VSCode] Fixed dialogs: text typed in /feedback comes back after Escape or the X, Export says that compacted turns are left out, and Status no longer counts the extension's own MCP server",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "ap8o3d",
-   "title": "[Claude Code on the web] Improved Outputs: a Show earlier files button looks for older files in long cloud and Remote Control sessions, and published artifacts appear above files",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "k-remote",
-    "f-artifacts",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1azavdf",
-   "title": "[Claude Code on the web] Improved cloud and Remote Control sessions showing \"Some messages may be missing\": the page now usually keeps trying to load them without a click",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "k-remote",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1333,12 +1287,42 @@
   }
  ],
  "byNode": {
+  "c-files": [
+   "10qgk08",
+   "15pdmck"
+  ],
+  "c-retrieval": [
+   "10qgk08",
+   "14eaoy4",
+   "8xpv5w",
+   "zymuq2",
+   "tetgi9",
+   "sl4nq5",
+   "9dy9m3"
+  ],
+  "s-models": [
+   "10qgk08",
+   "l5f9wm"
+  ],
+  "k-skills": [
+   "1x4msay",
+   "8xpv5w",
+   "ybnl3j"
+  ],
+  "a-tools": [
+   "svexpa",
+   "1f8dcfc",
+   "2ap5ej"
+  ],
   "a-mcp": [
    "14xuetj",
    "84mb1",
    "1tlnnxf",
    "1du89qm",
-   "7v1mnp",
+   "7p2072",
+   "fn5uwl",
+   "xztfbk",
+   "bbi9cb",
    "1qdgjfs",
    "148asm3",
    "1xkjai9",
@@ -1354,47 +1338,18 @@
    "1ekhhkk",
    "sm9dr6",
    "11vsixy",
-   "1yi9hqb",
-   "cv63fd",
-   "1sj8lup",
-   "12ldc4x"
-  ],
-  "c-retrieval": [
-   "tetgi9",
-   "13p218d",
-   "1x6gzmr",
-   "mqwgt6",
-   "b57pz",
-   "sl4nq5",
-   "9dy9m3"
-  ],
-  "s-cost": [
-   "7zm6ap"
-  ],
-  "s-guardrails": [
-   "klwtwm",
-   "1p8a424",
-   "1dxor1w",
-   "120nyfy",
-   "iphunu",
-   "qthrlj",
-   "1al1xkz"
-  ],
-  "s-models": [
-   "hwxl3d",
-   "l5f9wm"
+   "1yi9hqb"
   ],
   "c-longctx": [
    "159bu81",
    "jfgv3x",
    "r079gm",
-   "mnl8jh",
+   "1gdpcb4",
    "1jl6jhk",
-   "19qnzcp",
-   "1snx2ng"
+   "19qnzcp"
   ],
   "a-teams": [
-   "mnl8jh"
+   "1gdpcb4"
   ],
   "k-cli": [
    "yu6vi1",
@@ -1410,45 +1365,41 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
+   "fn5uwl",
+   "ixceo8",
    "1681x26",
-   "9ihdb8",
-   "ap8o3d",
-   "1azavdf"
+   "9ihdb8"
   ],
   "a-managed": [
    "1u1z3v2",
-   "1maeyx6",
    "1uqlio2",
    "zlwsz7",
    "1n20tdh",
    "aixx8"
   ],
   "k-plugins": [
-   "ouarcq"
+   "ouarcq",
+   "1ivs6jh"
   ],
   "s-deploy": [
    "ubbfer"
   ],
+  "k-hooks": [
+   "xztfbk",
+   "2s3m56"
+  ],
   "k-remote": [
+   "ixceo8",
    "1681x26",
    "9ihdb8",
    "7zvmfs",
-   "1yi9hqb",
-   "ap8o3d",
-   "1azavdf"
+   "1yi9hqb"
   ],
-  "k-hooks": [
-   "2s3m56",
-   "cv63fd"
-  ],
-  "k-skills": [
-   "ybnl3j"
+  "a-subagents": [
+   "ixceo8"
   ],
   "a-sdk": [
    "1yi9hqb"
-  ],
-  "f-artifacts": [
-   "ap8o3d"
   ],
   "s-structured": [
    "1cv12u0",
@@ -1458,8 +1409,11 @@
    "1accpwi",
    "kctpgf"
   ],
-  "a-tools": [
-   "2ap5ej"
+  "s-guardrails": [
+   "120nyfy",
+   "iphunu",
+   "qthrlj",
+   "1al1xkz"
   ]
  },
  "applications": [
@@ -1478,14 +1432,6 @@
    "discipline": "agents",
    "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
    "url": "https://github.com/mroops0111/openapi-mcp-gateway"
-  },
-  {
-   "id": "mqwgt6",
-   "node": "c-retrieval",
-   "nodeTitle": "Retrieval vs. Context",
-   "discipline": "context",
-   "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
-   "url": "http://arxiv.org/abs/2612.14920v1"
   },
   {
    "id": "yu6vi1",
@@ -1582,14 +1528,6 @@
    "discipline": "agents",
    "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
    "url": "https://azurade.com/developers/"
-  },
-  {
-   "id": "1maeyx6",
-   "node": "a-managed",
-   "nodeTitle": "Managed Agents",
-   "discipline": "agents",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "url": "https://vibivibi.com/"
   },
   {
    "id": "ybnl3j",
