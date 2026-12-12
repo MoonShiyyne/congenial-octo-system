@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-11T09:12:46.998Z",
+ "generated": "2026-12-12T05:51:05.215Z",
  "itemCount": 74,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 1103,
-   "kept": 412
+   "fetched": 903,
+   "kept": 317
   },
   {
    "id": "python-sdk-changelog",
@@ -175,7 +175,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "2 pts",
+   "badge": "3 pts",
    "date": "2026-12-10T08:43:11Z",
    "nodes": [
     "a-mcp"
@@ -667,6 +667,134 @@
    "application": false
   },
   {
+   "id": "12m7bx2",
+   "title": "Fixed Claude not seeing changes to an MCP server's tools until it reconnects, when the server doesn't declare tools.listChanged",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "14a8rtj",
+   "title": "Fixed the cursor jumping out of the prompt while you type when an MCP server's form is waiting",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1e74q5p",
+   "title": "Fixed plugin marketplaces on Bitbucket failing over SSH on a computer that trusts only one of bitbucket.org and ssh.bitbucket.org",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "o5edjf",
+   "title": "Fixed the error for adding an Anthropic web address as a plugin marketplace, which now names the official marketplace to add instead (anthropics/claude-code#64795)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "4p592l",
+   "title": "macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": true
+  },
+  {
+   "id": "1kaizk",
+   "title": "Windows: Fixed MCP servers added in a terminal missing in VS Code for the same folder, and the other way round",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "9o3ufm",
+   "title": "Changed auto mode to check Claude's edits to scripts that your PreToolUse and PermissionRequest hooks run",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "muvm91",
+   "title": "[VSCode] Added support for MCP servers that ask you to open a link, such as a sign-in page, and for their forms in the panel's old look",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.346",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
    "id": "7p2072",
    "title": "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep",
    "summary": "",
@@ -930,138 +1058,6 @@
    "application": false
   },
   {
-   "id": "7zvmfs",
-   "title": "Fixed signing in to an MCP server from VS Code, Claude Desktop or Remote Control deleting a still-working sign-in that another session had stored",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.337",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-remote"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1j57ih9",
-   "title": "Fixed Enable, Disable and Clear authentication in /mcp and /plugin going wrong when the MCP server had changed since the screen was drawn",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.337",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "ybnl3j",
-   "title": "Fixed skills from MCP servers (beta) disappearing when the server rate-limited a second request for them at startup",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.337",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-skills"
-   ],
-   "relevance": 18,
-   "application": true
-  },
-  {
-   "id": "97rgst",
-   "title": "Changed sign-in to an Enterprise Admin Console organization to keep the computer's managed allow rules and default mode, and its status line and MCP server list unless the console has its own",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.337",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1ekhhkk",
-   "title": "[VSCode] Fixed many cases of permission cards, the message box, diff icons and dialogs such as MCP servers and Manage plugins ignoring a key or a click",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.337",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "sm9dr6",
-   "title": "Fixed a delay of up to 25 seconds before tools appear from HTTP MCP servers whose change-notification stream is never acknowledged (anthropics/claude-code#91414)",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "11vsixy",
-   "title": "Fixed /plugin showing no error when a plugin's MCP servers file can't be loaded (for example, one saved with a byte-order mark) or one of its server entries is invalid",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1yi9hqb",
-   "title": "Improved memory use in resumed terminal sessions, sessions with many MCP servers or Remote Control on, longer claude -p and Agent SDK sessions, compacted conversations and /usage",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.336",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-remote",
-    "a-sdk"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1306,8 +1302,7 @@
   ],
   "k-skills": [
    "1x4msay",
-   "8xpv5w",
-   "ybnl3j"
+   "8xpv5w"
   ],
   "a-tools": [
    "svexpa",
@@ -1319,6 +1314,11 @@
    "84mb1",
    "1tlnnxf",
    "1du89qm",
+   "12m7bx2",
+   "14a8rtj",
+   "4p592l",
+   "1kaizk",
+   "muvm91",
    "7p2072",
    "fn5uwl",
    "xztfbk",
@@ -1330,15 +1330,7 @@
    "1kr5fhx",
    "k0j3ud",
    "19rip72",
-   "2s3m56",
-   "7zvmfs",
-   "1j57ih9",
-   "ybnl3j",
-   "97rgst",
-   "1ekhhkk",
-   "sm9dr6",
-   "11vsixy",
-   "1yi9hqb"
+   "2s3m56"
   ],
   "c-longctx": [
    "159bu81",
@@ -1379,27 +1371,25 @@
   ],
   "k-plugins": [
    "ouarcq",
+   "1e74q5p",
+   "o5edjf",
    "1ivs6jh"
   ],
   "s-deploy": [
    "ubbfer"
   ],
   "k-hooks": [
+   "9o3ufm",
    "xztfbk",
    "2s3m56"
   ],
   "k-remote": [
    "ixceo8",
    "1681x26",
-   "9ihdb8",
-   "7zvmfs",
-   "1yi9hqb"
+   "9ihdb8"
   ],
   "a-subagents": [
    "ixceo8"
-  ],
-  "a-sdk": [
-   "1yi9hqb"
   ],
   "s-structured": [
    "1cv12u0",
@@ -1530,11 +1520,11 @@
    "url": "https://azurade.com/developers/"
   },
   {
-   "id": "ybnl3j",
+   "id": "4p592l",
    "node": "a-mcp",
    "nodeTitle": "MCP",
    "discipline": "agents",
-   "title": "Fixed skills from MCP servers (beta) disappearing when the server rate-limited a second request for them at startup",
+   "title": "macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password",
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
   }
  ]
