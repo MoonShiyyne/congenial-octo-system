@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T13:22:46.606Z",
- "itemCount": 74,
+ "generated": "2026-12-14T07:49:28.974Z",
+ "itemCount": 73,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -56,17 +56,129 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 8
+   "kept": 7
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 10
+   "kept": 11
   }
  ],
  "items": [
+  {
+   "id": "jj44jg",
+   "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+   "summary": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts tha…",
+   "url": "http://arxiv.org/abs/2612.18862v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T17:15:46Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "3x298w",
+   "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+   "summary": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models a…",
+   "url": "http://arxiv.org/abs/2612.18774v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T16:22:05Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "yz3sn7",
+   "title": "Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing",
+   "summary": "Tool-integrated reasoning (TIR) augments language models with retrieval and computation, but models often use tools even when their parametric knowledge is sufficient, increasing cost and sometimes coinciding with correct-to-incorrect answer flips relative to Tool-Free execution. We study selective tool use as a routi…",
+   "url": "http://arxiv.org/abs/2612.18312v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T10:44:37Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 4,
+   "application": false
+  },
+  {
+   "id": "lil7jh",
+   "title": "Management-Driven AI Agent Teams for Accelerating Computational Engineering Research",
+   "summary": "Computational engineering problems are often multi-physics and described by data from several sensing and interpretation methods. Finding a method for such a problem is an optimisation over a large space of methods and still relies on expert judgement and manual experimentation. This exploratory study investigates how…",
+   "url": "http://arxiv.org/abs/2612.18238v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T09:42:56Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "11r3qpb",
+   "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+   "summary": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abi…",
+   "url": "http://arxiv.org/abs/2612.18117v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T07:56:48Z",
+   "nodes": [
+    "c-memory"
+   ],
+   "relevance": 4,
+   "application": false
+  },
+  {
+   "id": "17lobzh",
+   "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
+   "summary": "Fileless malware executes in memory by leveraging legitimate binaries, making it mostly invisible to traditional signature-based detection tools. Recent work focuses on applying machine learning to detect fileless malware through system behavioral events and achieves strong performance, but at the cost of requiring a…",
+   "url": "http://arxiv.org/abs/2612.18032v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T06:20:19Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "c00dw6",
+   "title": "Ontology-Driven Agents for Industrial Asset Operations",
+   "summary": "Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat tool interfaces and intermediate results pass across steps as unstr…",
+   "url": "http://arxiv.org/abs/2612.18004v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-11T05:39:24Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "10qgk08",
    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -81,87 +193,6 @@
     "c-files",
     "c-retrieval",
     "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "14eaoy4",
-   "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
-   "summary": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output for…",
-   "url": "http://arxiv.org/abs/2612.17109v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T17:02:58Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1x4msay",
-   "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
-   "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a langu…",
-   "url": "http://arxiv.org/abs/2612.16706v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T13:03:37Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "svexpa",
-   "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
-   "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented graspin…",
-   "url": "http://arxiv.org/abs/2612.16579v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T11:38:35Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "8xpv5w",
-   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-   "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead age…",
-   "url": "http://arxiv.org/abs/2612.16400v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T09:19:34Z",
-   "nodes": [
-    "c-retrieval",
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "15pdmck",
-   "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
-   "summary": "Robot-use agents (RUAs) let general-purpose vision-language models (VLMs) operate physical robots. Many RUAs express motion through tool calls or generate target poses one token at a time. These interfaces make it difficult to update motion quickly from visual feedback. We introduce Unified-RUA, a pretrained VLM that…",
-   "url": "http://arxiv.org/abs/2612.16356v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T08:44:36Z",
-   "nodes": [
-    "c-files"
    ],
    "relevance": 3,
    "application": false
@@ -182,38 +213,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "1f8dcfc",
-   "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
-   "summary": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through…",
-   "url": "http://arxiv.org/abs/2612.16328v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T08:21:01Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "zymuq2",
-   "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
-   "summary": "Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language knowledge base introduces a new attack surface. To examine the security vulnerabilities of…",
-   "url": "http://arxiv.org/abs/2612.16247v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-10T07:08:13Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "tetgi9",
@@ -339,22 +338,6 @@
    "category": "research",
    "badge": "preprint",
    "date": "2026-12-07T14:08:42Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "19qnzcp",
-   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-   "summary": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files. Whether held state stays correct is hard to study: in existing long…",
-   "url": "http://arxiv.org/abs/2612.11030v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-07T13:16:19Z",
    "nodes": [
     "c-longctx"
    ],
@@ -1283,31 +1266,40 @@
   }
  ],
  "byNode": {
-  "c-files": [
+  "s-models": [
+   "jj44jg",
    "10qgk08",
-   "15pdmck"
+   "l5f9wm"
+  ],
+  "c-longctx": [
+   "3x298w",
+   "159bu81",
+   "jfgv3x",
+   "r079gm",
+   "1gdpcb4",
+   "1jl6jhk"
+  ],
+  "a-tools": [
+   "yz3sn7",
+   "2ap5ej"
+  ],
+  "a-teams": [
+   "lil7jh",
+   "1gdpcb4"
+  ],
+  "c-memory": [
+   "11r3qpb"
   ],
   "c-retrieval": [
+   "17lobzh",
+   "c00dw6",
    "10qgk08",
-   "14eaoy4",
-   "8xpv5w",
-   "zymuq2",
    "tetgi9",
    "sl4nq5",
    "9dy9m3"
   ],
-  "s-models": [
-   "10qgk08",
-   "l5f9wm"
-  ],
-  "k-skills": [
-   "1x4msay",
-   "8xpv5w"
-  ],
-  "a-tools": [
-   "svexpa",
-   "1f8dcfc",
-   "2ap5ej"
+  "c-files": [
+   "10qgk08"
   ],
   "a-mcp": [
    "14xuetj",
@@ -1331,17 +1323,6 @@
    "k0j3ud",
    "19rip72",
    "2s3m56"
-  ],
-  "c-longctx": [
-   "159bu81",
-   "jfgv3x",
-   "r079gm",
-   "1gdpcb4",
-   "1jl6jhk",
-   "19qnzcp"
-  ],
-  "a-teams": [
-   "1gdpcb4"
   ],
   "k-cli": [
    "yu6vi1",
