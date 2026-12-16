@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-15T10:02:54.851Z",
- "itemCount": 74,
+ "generated": "2026-12-16T05:55:00.576Z",
+ "itemCount": 72,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 887,
-   "kept": 333
+   "fetched": 809,
+   "kept": 311
   },
   {
    "id": "python-sdk-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 50,
-   "kept": 8
+   "kept": 9
   },
   {
    "id": "hn-agents",
@@ -56,44 +56,27 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 9
+   "kept": 6
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 10
+   "kept": 8
   }
  ],
  "items": [
   {
-   "id": "169u72a",
-   "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
-   "summary": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target sel…",
-   "url": "http://arxiv.org/abs/2612.22756v1",
+   "id": "e5l90i",
+   "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+   "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device…",
+   "url": "http://arxiv.org/abs/2612.25038v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-14T17:31:57Z",
-   "nodes": [
-    "k-skills",
-    "a-mcp"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "1jixn05",
-   "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
-   "summary": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Data…",
-   "url": "http://arxiv.org/abs/2612.22690v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T17:00:15Z",
+   "date": "2026-12-15T18:20:46Z",
    "nodes": [
     "a-teams"
    ],
@@ -101,116 +84,101 @@
    "application": false
   },
   {
-   "id": "1yezc4k",
-   "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-   "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, fl…",
-   "url": "http://arxiv.org/abs/2612.22670v1",
+   "id": "plxgl1",
+   "title": "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges",
+   "summary": "Retrievers decide which documents reach a user or a language model in search and retrieval-augmented generation (RAG). A growing body of work shows that retrievers also score documents by how they are written or presented, a tendency we call form bias. They may favor model-generated text over human text, short passage…",
+   "url": "http://arxiv.org/abs/2612.24877v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-14T16:49:03Z",
+   "date": "2026-12-15T16:55:28Z",
    "nodes": [
-    "s-models"
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1t0ijys",
+   "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+   "summary": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work ass…",
+   "url": "http://arxiv.org/abs/2612.24761v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-15T16:05:29Z",
+   "nodes": [
+    "a-teams",
+    "a-scheduled"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1pariuj",
+   "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+   "summary": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domai…",
+   "url": "http://arxiv.org/abs/2612.24641v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-15T15:11:50Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "uvjmcf",
+   "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+   "summary": "",
+   "url": "https://github.com/Tibab222/cvMaker",
+   "discussion": "https://news.ycombinator.com/item?id=50905802",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "6 pts",
+   "date": "2026-12-15T15:03:55Z",
+   "nodes": [
+    "a-mcp"
    ],
    "relevance": 3,
    "application": true
   },
   {
-   "id": "1cvr7jm",
-   "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
-   "summary": "Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial research and produce a pipeline that g…",
-   "url": "http://arxiv.org/abs/2612.22068v1",
+   "id": "1plsl7b",
+   "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+   "summary": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root c…",
+   "url": "http://arxiv.org/abs/2612.24182v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-14T11:58:26Z",
+   "date": "2026-12-15T10:34:52Z",
+   "nodes": [
+    "a-servertools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "873zqw",
+   "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+   "summary": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly establis…",
+   "url": "http://arxiv.org/abs/2612.24169v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-15T10:25:47Z",
    "nodes": [
     "s-models"
    ],
    "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "cppx5s",
-   "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
-   "summary": "Conceptual design of a free-flying dual-arm space robot for tumbling-target capture requires multibody dynamics (MBD) simulations across diverse mission conditions. High solver cost restricts the number of design of experiments (DOE) cases evaluated at the early design stage. Conventional surrogate models and key perf…",
-   "url": "http://arxiv.org/abs/2612.22023v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T11:26:56Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "9i30gd",
-   "title": "What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination",
-   "summary": "LLM agents coordinating for users hold private constraints and costs, yet avoiding literal private disclosures can hide that one feasible choice is far costlier than another. We test whether qualitative burden, expressed as coarse non-numeric disruption levels, bridges binary feasibility and exact private displacement…",
-   "url": "http://arxiv.org/abs/2612.21786v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T08:55:32Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "u6c5sd",
-   "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
-   "summary": "Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from leftover related memories. We frame forge…",
-   "url": "http://arxiv.org/abs/2612.21492v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T04:54:33Z",
-   "nodes": [
-    "c-memory"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "g7egup",
-   "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
-   "summary": "Operating large-scale online services is costly and knowledge-intensive: failures cascade along service dependencies and across regions, often surfacing far from their cause, and diagnosing them requires correlating metrics, logs, and continuous code and configuration changes across fragmented tools. Large language mo…",
-   "url": "http://arxiv.org/abs/2612.21445v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T04:01:34Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1dzjo39",
-   "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
-   "summary": "AIRun is a production data-access server exposing observability capabilities for eBay's messaging infrastructure through the Model Context Protocol (MCP), used by an existing LLM-based incident investigation agent operated by on-call engineers. We report six months of production experience building and operating AIRun…",
-   "url": "http://arxiv.org/abs/2612.21382v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T02:52:52Z",
-   "nodes": [
-    "a-mcp",
-    "s-observability"
-   ],
-   "relevance": 6,
    "application": false
   },
   {
@@ -633,19 +601,116 @@
    "application": true
   },
   {
-   "id": "ubbfer",
-   "title": "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+   "id": "1emkwzq",
+   "title": "Fixed a claude.ai connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to",
    "summary": "",
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
    "source": "Claude Code changelog",
    "sourceId": "claude-code-changelog",
    "category": "tooling",
-   "badge": "2.1.336",
+   "badge": "2.1.348",
    "date": null,
    "nodes": [
-    "s-deploy"
+    "a-mcp"
    ],
    "relevance": 21,
+   "application": false
+  },
+  {
+   "id": "1t42zte",
+   "title": "Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "x3awag",
+   "title": "Fixed auto mode refusing Claude's first edit to common project files, such as package.json, just because your PreToolUse or PermissionRequest hooks mention them (regression in 2.1.346)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "ssgmra",
+   "title": "Fixed plugin marketplace updates deleting your own unpushed changes in the marketplace's folder; they now go to ~/.claude/plugins/.trash for a while",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "k-plugins"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "19xpddh",
+   "title": "Fixed forms from MCP servers: some were cancelled after a sign-in or reconnect, the first stayed open after the server cancelled it, and HTTP tool calls timed out after 60 seconds while one was open",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1fqyfx7",
+   "title": "Remote Control: Fixed deleting a background session sometimes signing you out when your login had expired (regression in 2.1.347)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "k-remote"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1hvnvj5",
+   "title": "[Claude Code on the web] Added a Copy conversation button to some cloud and Remote Control sessions, offered when copying a long one misses some messages",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.348",
+   "date": null,
+   "nodes": [
+    "k-remote",
+    "k-cli"
+   ],
+   "relevance": 18,
    "application": false
   },
   {
@@ -961,103 +1026,6 @@
    "application": false
   },
   {
-   "id": "1qdgjfs",
-   "title": "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.341",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "148asm3",
-   "title": "Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a FileChanged hook watches",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.341",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1xkjai9",
-   "title": "Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.340",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "14ldh8n",
-   "title": "Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.340",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1681x26",
-   "title": "[Claude Code on the web] Fixed /output-style being refused in cloud and Remote Control sessions",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.340",
-   "date": null,
-   "nodes": [
-    "k-remote",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1kr5fhx",
-   "title": "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in claude setup-token: pressed twice, they now cancel or exit",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.339",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1283,15 +1251,27 @@
   }
  ],
  "byNode": {
-  "k-skills": [
-   "169u72a",
-   "z7mox1"
+  "a-teams": [
+   "e5l90i",
+   "1t0ijys"
+  ],
+  "c-retrieval": [
+   "plxgl1",
+   "1pariuj",
+   "olcig9",
+   "tetgi9",
+   "sl4nq5"
+  ],
+  "a-scheduled": [
+   "1t0ijys"
   ],
   "a-mcp": [
-   "169u72a",
-   "1dzjo39",
+   "uvjmcf",
    "14xuetj",
    "84mb1",
+   "1emkwzq",
+   "1t42zte",
+   "19xpddh",
    "z7mox1",
    "u2cgyy",
    "ci4513",
@@ -1305,39 +1285,14 @@
    "fn5uwl",
    "xztfbk",
    "bbi9cb",
-   "1qdgjfs",
-   "148asm3",
-   "1xkjai9",
-   "14ldh8n",
-   "1kr5fhx",
    "1v9bq56"
   ],
-  "a-teams": [
-   "1jixn05",
-   "9i30gd"
+  "a-servertools": [
+   "1plsl7b"
   ],
   "s-models": [
-   "1yezc4k",
-   "1cvr7jm",
+   "873zqw",
    "l5f9wm"
-  ],
-  "c-retrieval": [
-   "cppx5s",
-   "g7egup",
-   "olcig9",
-   "tetgi9",
-   "sl4nq5"
-  ],
-  "c-memory": [
-   "u6c5sd",
-   "9bhdm7",
-   "1cb86tn",
-   "gx3dhu",
-   "17rhgjv",
-   "ywfdp5"
-  ],
-  "s-observability": [
-   "1dzjo39"
   ],
   "c-files": [
    "olcig9"
@@ -1366,16 +1321,17 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
+   "1hvnvj5",
    "fndunr",
    "fn5uwl",
-   "ixceo8",
-   "1681x26"
+   "ixceo8"
   ],
   "a-managed": [
    "1u1z3v2"
   ],
   "k-plugins": [
    "ouarcq",
+   "ssgmra",
    "1ozq3f8",
    "1e74q5p",
    "o5edjf",
@@ -1383,18 +1339,22 @@
    "1swlyrv",
    "1wsog76"
   ],
-  "s-deploy": [
-   "ubbfer",
-   "z7mox1"
-  ],
-  "k-remote": [
-   "fndunr",
-   "ixceo8",
-   "1681x26"
-  ],
   "k-hooks": [
+   "x3awag",
    "9o3ufm",
    "xztfbk"
+  ],
+  "k-remote": [
+   "1fqyfx7",
+   "1hvnvj5",
+   "fndunr",
+   "ixceo8"
+  ],
+  "k-skills": [
+   "z7mox1"
+  ],
+  "s-deploy": [
+   "z7mox1"
   ],
   "a-subagents": [
    "ixceo8"
@@ -1404,6 +1364,13 @@
    "jkdhkx",
    "1v827mc"
   ],
+  "c-memory": [
+   "9bhdm7",
+   "1cb86tn",
+   "gx3dhu",
+   "17rhgjv",
+   "ywfdp5"
+  ],
   "s-batch": [
    "1accpwi",
    "kctpgf"
@@ -1411,12 +1378,12 @@
  },
  "applications": [
   {
-   "id": "1yezc4k",
-   "node": "s-models",
-   "nodeTitle": "Choosing a Model",
-   "discipline": "scale",
-   "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-   "url": "http://arxiv.org/abs/2612.22670v1"
+   "id": "uvjmcf",
+   "node": "a-mcp",
+   "nodeTitle": "MCP",
+   "discipline": "agents",
+   "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+   "url": "https://github.com/Tibab222/cvMaker"
   },
   {
    "id": "14xuetj",
