@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T05:55:00.576Z",
- "itemCount": 72,
+ "generated": "2026-12-16T17:09:54.657Z",
+ "itemCount": 74,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -13,15 +13,15 @@
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 155,
-   "kept": 30
+   "fetched": 167,
+   "kept": 31
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 153,
-   "kept": 29
+   "fetched": 167,
+   "kept": 30
   },
   {
    "id": "hn-mcp",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 9
+   "kept": 11
   },
   {
    "id": "arxiv-agents",
@@ -601,6 +601,40 @@
    "application": true
   },
   {
+   "id": "1tlnnxf",
+   "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
+   "summary": "",
+   "url": "https://azurade.com/developers/",
+   "discussion": "https://news.ycombinator.com/item?id=49978155",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "2 pts",
+   "date": "2026-10-06T13:29:38Z",
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "1maeyx6",
+   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
+   "summary": "",
+   "url": "https://vibivibi.com/",
+   "discussion": "https://news.ycombinator.com/item?id=49965199",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "5 pts",
+   "date": "2026-10-05T14:16:09Z",
+   "nodes": [
+    "a-managed"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
    "id": "1emkwzq",
    "title": "Fixed a claude.ai connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to",
    "summary": "",
@@ -1042,22 +1076,6 @@
    "application": false
   },
   {
-   "id": "jkdhkx",
-   "title": "**structured outputs:** generate a model's JSON schema once in transform_schema()",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.16.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.15.0...v2.16.0)",
-   "date": null,
-   "nodes": [
-    "s-structured"
-   ],
-   "relevance": 14,
-   "application": false
-  },
-  {
    "id": "1swlyrv",
    "title": "**api:** add support for plugins and plugin marketplaces outside beta",
    "summary": "",
@@ -1218,33 +1236,49 @@
    "application": false
   },
   {
-   "id": "1v9bq56",
-   "title": "**api:** add the mcp_server_name_invalid error code",
+   "id": "120lsn",
+   "title": "**api:** add IAM user and root user caller types for Amazon Bedrock",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.21.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.20.0...v2.21.0)",
+   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
    "date": null,
    "nodes": [
-    "a-mcp"
+    "s-deploy"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "ufrnrn",
-   "title": "**client:** add the refusal category to OpenTelemetry spans",
+   "id": "1ej8an3",
+   "title": "**bedrock:** support token counting on the Bedrock client",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.21.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.20.0...v2.21.0)",
+   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
    "date": null,
    "nodes": [
-    "s-guardrails"
+    "s-deploy"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "1b1dnuj",
+   "title": "**docs:** update field descriptions for Amazon Bedrock",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
+   "date": null,
+   "nodes": [
+    "s-deploy"
    ],
    "relevance": 6,
    "application": false
@@ -1269,6 +1303,7 @@
    "uvjmcf",
    "14xuetj",
    "84mb1",
+   "1tlnnxf",
    "1emkwzq",
    "1t42zte",
    "19xpddh",
@@ -1284,8 +1319,7 @@
    "7p2072",
    "fn5uwl",
    "xztfbk",
-   "bbi9cb",
-   "1v9bq56"
+   "bbi9cb"
   ],
   "a-servertools": [
    "1plsl7b"
@@ -1298,8 +1332,7 @@
    "olcig9"
   ],
   "s-guardrails": [
-   "1abj72k",
-   "ufrnrn"
+   "1abj72k"
   ],
   "c-longctx": [
    "58psfu",
@@ -1327,7 +1360,8 @@
    "ixceo8"
   ],
   "a-managed": [
-   "1u1z3v2"
+   "1u1z3v2",
+   "1maeyx6"
   ],
   "k-plugins": [
    "ouarcq",
@@ -1354,14 +1388,16 @@
    "z7mox1"
   ],
   "s-deploy": [
-   "z7mox1"
+   "z7mox1",
+   "120lsn",
+   "1ej8an3",
+   "1b1dnuj"
   ],
   "a-subagents": [
    "ixceo8"
   ],
   "s-structured": [
    "1cv12u0",
-   "jkdhkx",
    "1v827mc"
   ],
   "c-memory": [
@@ -1488,6 +1524,22 @@
    "discipline": "code",
    "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
    "url": "https://usemerlin.ai"
+  },
+  {
+   "id": "1tlnnxf",
+   "node": "a-mcp",
+   "nodeTitle": "MCP",
+   "discipline": "agents",
+   "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
+   "url": "https://azurade.com/developers/"
+  },
+  {
+   "id": "1maeyx6",
+   "node": "a-managed",
+   "nodeTitle": "Managed Agents",
+   "discipline": "agents",
+   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
+   "url": "https://vibivibi.com/"
   },
   {
    "id": "4p592l",
