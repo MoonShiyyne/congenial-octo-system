@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T05:46:56.249Z",
- "itemCount": 70,
+ "generated": "2026-12-17T12:57:24.416Z",
+ "itemCount": 69,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 9
   },
   {
    "id": "arxiv-agents",
@@ -547,23 +547,6 @@
    "date": "2026-10-14T14:13:33Z",
    "nodes": [
     "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "1tlnnxf",
-   "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
-   "summary": "",
-   "url": "https://azurade.com/developers/",
-   "discussion": "https://news.ycombinator.com/item?id=49978155",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "2 pts",
-   "date": "2026-10-06T13:29:38Z",
-   "nodes": [
-    "a-mcp"
    ],
    "relevance": 3,
    "application": true
@@ -1236,7 +1219,6 @@
    "uvjmcf",
    "14xuetj",
    "84mb1",
-   "1tlnnxf",
    "h6fdzh",
    "1emkwzq",
    "pjata7",
@@ -1451,14 +1433,6 @@
    "discipline": "code",
    "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
    "url": "https://usemerlin.ai"
-  },
-  {
-   "id": "1tlnnxf",
-   "node": "a-mcp",
-   "nodeTitle": "MCP",
-   "discipline": "agents",
-   "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
-   "url": "https://azurade.com/developers/"
   },
   {
    "id": "4p592l",
