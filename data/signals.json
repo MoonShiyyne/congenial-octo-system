@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-16T17:09:54.657Z",
- "itemCount": 74,
+ "generated": "2026-12-17T00:03:22.787Z",
+ "itemCount": 68,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 809,
-   "kept": 311
+   "fetched": 580,
+   "kept": 230
   },
   {
    "id": "python-sdk-changelog",
@@ -54,9 +54,8 @@
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": true,
-   "fetched": 25,
-   "kept": 6
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "id": "arxiv-eval",
@@ -67,71 +66,6 @@
   }
  ],
  "items": [
-  {
-   "id": "e5l90i",
-   "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
-   "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device…",
-   "url": "http://arxiv.org/abs/2612.25038v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T18:20:46Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "plxgl1",
-   "title": "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges",
-   "summary": "Retrievers decide which documents reach a user or a language model in search and retrieval-augmented generation (RAG). A growing body of work shows that retrievers also score documents by how they are written or presented, a tendency we call form bias. They may favor model-generated text over human text, short passage…",
-   "url": "http://arxiv.org/abs/2612.24877v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T16:55:28Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1t0ijys",
-   "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
-   "summary": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work ass…",
-   "url": "http://arxiv.org/abs/2612.24761v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T16:05:29Z",
-   "nodes": [
-    "a-teams",
-    "a-scheduled"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1pariuj",
-   "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
-   "summary": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domai…",
-   "url": "http://arxiv.org/abs/2612.24641v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T15:11:50Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
   {
    "id": "uvjmcf",
    "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
@@ -148,38 +82,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "1plsl7b",
-   "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
-   "summary": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root c…",
-   "url": "http://arxiv.org/abs/2612.24182v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T10:34:52Z",
-   "nodes": [
-    "a-servertools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "873zqw",
-   "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
-   "summary": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly establis…",
-   "url": "http://arxiv.org/abs/2612.24169v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-15T10:25:47Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "olcig9",
@@ -343,23 +245,6 @@
    ],
    "relevance": 3,
    "application": false
-  },
-  {
-   "id": "yu6vi1",
-   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
-   "summary": "",
-   "url": "https://github.com/CeriumHQ/cerium",
-   "discussion": "https://news.ycombinator.com/item?id=50721462",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "1 pts",
-   "date": "2026-12-01T21:44:21Z",
-   "nodes": [
-    "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
   },
   {
    "id": "10vad12",
@@ -532,23 +417,6 @@
    "application": true
   },
   {
-   "id": "kginxy",
-   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
-   "summary": "",
-   "url": "https://github.com/wangjohn/agent-archive",
-   "discussion": "https://news.ycombinator.com/item?id=50168300",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "2 pts",
-   "date": "2026-10-20T15:54:31Z",
-   "nodes": [
-    "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
    "id": "ouarcq",
    "title": "Show HN: Krites, Claude Code Plugin that forces your tests to run",
    "summary": "",
@@ -635,6 +503,56 @@
    "application": true
   },
   {
+   "id": "hzvm6i",
+   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
+   "summary": "",
+   "url": "https://github.com/charlesabarnes/gangway",
+   "discussion": "https://news.ycombinator.com/item?id=49892708",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "1 pts",
+   "date": "2026-09-29T13:14:52Z",
+   "nodes": [
+    "f-artifacts"
+   ],
+   "relevance": 5,
+   "application": true
+  },
+  {
+   "id": "bkmagq",
+   "title": "Show HN: Open-source skills for end-to-end video ad campaigns",
+   "summary": "",
+   "url": "https://github.com/SupercmoHQ/superCMO-skills",
+   "discussion": "https://news.ycombinator.com/item?id=49888905",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "7 pts",
+   "date": "2026-09-29T06:11:45Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "h6fdzh",
+   "title": "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 21,
+   "application": false
+  },
+  {
    "id": "1emkwzq",
    "title": "Fixed a claude.ai connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to",
    "summary": "",
@@ -648,6 +566,103 @@
     "a-mcp"
    ],
    "relevance": 21,
+   "application": false
+  },
+  {
+   "id": "pjata7",
+   "title": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "5vet9d",
+   "title": "Fixed the IDE's open file or selected lines disappearing from the prompt when MCP servers reloaded in the background",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "u8vq6w",
+   "title": "Fixed an MCP server losing all its tools when one tool is malformed, on Bedrock, Vertex and Foundry, with API keys, and with servers on the newest MCP protocol",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "s-deploy"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "xef2lk",
+   "title": "Fixed a plugin's .mcpb or .dxt MCP server failing to start when its manifest leaves out args",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1iodqin",
+   "title": "Changed PostToolUse hooks to get little or no output from a command with sleep that moves to the background; CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1 avoids this but turns off all background tasks",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1gt1ukv",
+   "title": "[VSCode] Fixed the MCP servers dialog giving no reason when a server didn't load because of a mistake in its config, such as a missing type or invalid JSON in .mcp.json",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.349",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
    "application": false
   },
   {
@@ -944,122 +959,6 @@
    "application": false
   },
   {
-   "id": "muvm91",
-   "title": "[VSCode] Added support for MCP servers that ask you to open a link, such as a sign-in page, and for their forms in the panel's old look",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "7p2072",
-   "title": "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "fn5uwl",
-   "title": "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-cli"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1ivs6jh",
-   "title": "Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "xztfbk",
-   "title": "[VSCode] Fixed the session list starting your MCP servers and running your session hooks each time a window opens",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-hooks"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "bbi9cb",
-   "title": "[VSCode] Fixed sign-in to your company's organization being refused while you're signed in to another one, and an MCP server's \"Reopen sign-in page\" leading to a dead page",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "ixceo8",
-   "title": "[Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.345",
-   "date": null,
-   "nodes": [
-    "k-remote",
-    "k-cli",
-    "a-subagents"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1285,26 +1184,18 @@
   }
  ],
  "byNode": {
-  "a-teams": [
-   "e5l90i",
-   "1t0ijys"
-  ],
-  "c-retrieval": [
-   "plxgl1",
-   "1pariuj",
-   "olcig9",
-   "tetgi9",
-   "sl4nq5"
-  ],
-  "a-scheduled": [
-   "1t0ijys"
-  ],
   "a-mcp": [
    "uvjmcf",
    "14xuetj",
    "84mb1",
    "1tlnnxf",
+   "h6fdzh",
    "1emkwzq",
+   "pjata7",
+   "5vet9d",
+   "u8vq6w",
+   "xef2lk",
+   "1gt1ukv",
    "1t42zte",
    "19xpddh",
    "z7mox1",
@@ -1314,22 +1205,15 @@
    "12m7bx2",
    "14a8rtj",
    "4p592l",
-   "1kaizk",
-   "muvm91",
-   "7p2072",
-   "fn5uwl",
-   "xztfbk",
-   "bbi9cb"
-  ],
-  "a-servertools": [
-   "1plsl7b"
-  ],
-  "s-models": [
-   "873zqw",
-   "l5f9wm"
+   "1kaizk"
   ],
   "c-files": [
    "olcig9"
+  ],
+  "c-retrieval": [
+   "olcig9",
+   "tetgi9",
+   "sl4nq5"
   ],
   "s-guardrails": [
    "1abj72k"
@@ -1341,7 +1225,6 @@
    "jfgv3x"
   ],
   "k-cli": [
-   "yu6vi1",
    "10vad12",
    "1azp3ne",
    "1hcvipd",
@@ -1350,14 +1233,14 @@
    "1ynpj63",
    "1rvlid5",
    "16jzqx9",
-   "kginxy",
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
    "1hvnvj5",
-   "fndunr",
-   "fn5uwl",
-   "ixceo8"
+   "fndunr"
+  ],
+  "s-models": [
+   "l5f9wm"
   ],
   "a-managed": [
    "1u1z3v2",
@@ -1369,32 +1252,32 @@
    "1ozq3f8",
    "1e74q5p",
    "o5edjf",
-   "1ivs6jh",
    "1swlyrv",
    "1wsog76"
   ],
-  "k-hooks": [
-   "x3awag",
-   "9o3ufm",
-   "xztfbk"
-  ],
-  "k-remote": [
-   "1fqyfx7",
-   "1hvnvj5",
-   "fndunr",
-   "ixceo8"
+  "f-artifacts": [
+   "hzvm6i"
   ],
   "k-skills": [
+   "bkmagq",
    "z7mox1"
   ],
   "s-deploy": [
+   "u8vq6w",
    "z7mox1",
    "120lsn",
    "1ej8an3",
    "1b1dnuj"
   ],
-  "a-subagents": [
-   "ixceo8"
+  "k-hooks": [
+   "1iodqin",
+   "x3awag",
+   "9o3ufm"
+  ],
+  "k-remote": [
+   "1fqyfx7",
+   "1hvnvj5",
+   "fndunr"
   ],
   "s-structured": [
    "1cv12u0",
@@ -1436,14 +1319,6 @@
    "discipline": "agents",
    "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
    "url": "https://github.com/mroops0111/openapi-mcp-gateway"
-  },
-  {
-   "id": "yu6vi1",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
-   "url": "https://github.com/CeriumHQ/cerium"
   },
   {
    "id": "1azp3ne",
@@ -1494,14 +1369,6 @@
    "url": "https://peras.vertias.eu/"
   },
   {
-   "id": "kginxy",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
-   "url": "https://github.com/wangjohn/agent-archive"
-  },
-  {
    "id": "ouarcq",
    "node": "k-plugins",
    "nodeTitle": "Plugins & Marketplaces",
@@ -1540,6 +1407,22 @@
    "discipline": "agents",
    "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
    "url": "https://vibivibi.com/"
+  },
+  {
+   "id": "hzvm6i",
+   "node": "f-artifacts",
+   "nodeTitle": "Artifacts",
+   "discipline": "craft",
+   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
+   "url": "https://github.com/charlesabarnes/gangway"
+  },
+  {
+   "id": "bkmagq",
+   "node": "k-skills",
+   "nodeTitle": "Skills",
+   "discipline": "code",
+   "title": "Show HN: Open-source skills for end-to-end video ad campaigns",
+   "url": "https://github.com/SupercmoHQ/superCMO-skills"
   },
   {
    "id": "4p592l",
