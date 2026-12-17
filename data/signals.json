@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T12:57:24.416Z",
+ "generated": "2026-12-17T22:01:28.077Z",
  "itemCount": 69,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 580,
-   "kept": 230
+   "fetched": 602,
+   "kept": 245
   },
   {
    "id": "python-sdk-changelog",
@@ -584,6 +584,138 @@
    "application": false
   },
   {
+   "id": "p60p47",
+   "title": "Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "6gqk1e",
+   "title": "Fixed plugins enabled by server-managed settings loading without their MCP servers, skills or agents in VS Code and the desktop app when those settings weren't cached",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-skills"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "svkj9c",
+   "title": "Fixed /reload-plugins not restarting a plugin's local MCP server that had failed to start, and mouse clicks not moving the cursor in a plugin's input field (anthropics/claude-code#116701)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1wou2a7",
+   "title": "Changed PostToolUse hooks to see an empty success, with no output, for a command moved this way; CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1 avoids this but turns off all background tasks",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "b09r43",
+   "title": "Changed subscriptions to events from MCP servers to no longer end after 30 minutes in Remote Control, VS Code and Claude Desktop sessions",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-remote"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "149oo0q",
+   "title": "Removed the experimental CLAUDE_CODE_ENABLE_XAA sign-in for MCP servers (claude mcp xaa, --xaa, oauth.xaa, xaaIdp); these servers now use normal OAuth sign-in in /mcp",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "yz9gum",
+   "title": "Self-hosted runner: Added log warnings for a broken managed-mcp.json, invalid managed settings, mcpServers in settings.json (ignored there), and a host's MCP server that fails or needs a sign-in",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "b0dkpt",
+   "title": "[Claude Code on the web] Fixed an MCP server's form, which asks for your input, disappearing when you reload a cloud session's page, or not showing if you open the session while it waits",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-cli",
+    "k-remote"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
    "id": "pjata7",
    "title": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
    "summary": "",
@@ -844,136 +976,6 @@
    "application": false
   },
   {
-   "id": "fndunr",
-   "title": "[Claude Code on the web] Fixed an MCP server's form or link request not appearing in your sessions on self-hosted runners, which could leave Claude waiting until it timed out",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.347",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-cli",
-    "k-remote"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "12m7bx2",
-   "title": "Fixed Claude not seeing changes to an MCP server's tools until it reconnects, when the server doesn't declare tools.listChanged",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "14a8rtj",
-   "title": "Fixed the cursor jumping out of the prompt while you type when an MCP server's form is waiting",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1e74q5p",
-   "title": "Fixed plugin marketplaces on Bitbucket failing over SSH on a computer that trusts only one of bitbucket.org and ssh.bitbucket.org",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "o5edjf",
-   "title": "Fixed the error for adding an Anthropic web address as a plugin marketplace, which now names the official marketplace to add instead (anthropics/claude-code#64795)",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "4p592l",
-   "title": "macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": true
-  },
-  {
-   "id": "1kaizk",
-   "title": "Windows: Fixed MCP servers added in a terminal missing in VS Code for the same folder, and the other way round",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "9o3ufm",
-   "title": "Changed auto mode to check Claude's edits to scripts that your PreToolUse and PermissionRequest hooks run",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.346",
-   "date": null,
-   "nodes": [
-    "k-hooks"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
    "id": "1cv12u0",
    "title": "**structured outputs:** transform an output_format type's JSON schema once",
    "summary": "",
@@ -1213,7 +1215,8 @@
   ],
   "s-models": [
    "cnr5hf",
-   "l5f9wm"
+   "l5f9wm",
+   "p60p47"
   ],
   "a-mcp": [
    "uvjmcf",
@@ -1221,6 +1224,12 @@
    "84mb1",
    "h6fdzh",
    "1emkwzq",
+   "6gqk1e",
+   "svkj9c",
+   "b09r43",
+   "149oo0q",
+   "yz9gum",
+   "b0dkpt",
    "pjata7",
    "5vet9d",
    "u8vq6w",
@@ -1230,12 +1239,7 @@
    "19xpddh",
    "z7mox1",
    "u2cgyy",
-   "ci4513",
-   "fndunr",
-   "12m7bx2",
-   "14a8rtj",
-   "4p592l",
-   "1kaizk"
+   "ci4513"
   ],
   "c-files": [
    "olcig9"
@@ -1262,8 +1266,8 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
-   "1hvnvj5",
-   "fndunr"
+   "b0dkpt",
+   "1hvnvj5"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1272,10 +1276,23 @@
    "ouarcq",
    "ssgmra",
    "1ozq3f8",
-   "1e74q5p",
-   "o5edjf",
    "1swlyrv",
    "1wsog76"
+  ],
+  "k-skills": [
+   "6gqk1e",
+   "z7mox1"
+  ],
+  "k-hooks": [
+   "1wou2a7",
+   "1iodqin",
+   "x3awag"
+  ],
+  "k-remote": [
+   "b09r43",
+   "b0dkpt",
+   "1fqyfx7",
+   "1hvnvj5"
   ],
   "s-deploy": [
    "u8vq6w",
@@ -1283,19 +1300,6 @@
    "120lsn",
    "1ej8an3",
    "1b1dnuj"
-  ],
-  "k-hooks": [
-   "1iodqin",
-   "x3awag",
-   "9o3ufm"
-  ],
-  "k-remote": [
-   "1fqyfx7",
-   "1hvnvj5",
-   "fndunr"
-  ],
-  "k-skills": [
-   "z7mox1"
   ],
   "s-structured": [
    "1cv12u0",
@@ -1433,14 +1437,6 @@
    "discipline": "code",
    "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
    "url": "https://usemerlin.ai"
-  },
-  {
-   "id": "4p592l",
-   "node": "a-mcp",
-   "nodeTitle": "MCP",
-   "discipline": "agents",
-   "title": "macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
   }
  ]
 }
