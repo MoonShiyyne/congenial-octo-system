@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T00:03:22.787Z",
- "itemCount": 68,
+ "generated": "2026-12-17T05:46:56.249Z",
+ "itemCount": 70,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,23 +49,88 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 11
+   "kept": 10
   },
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "fetched": 25,
+   "kept": 4
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 8
+   "kept": 7
   }
  ],
  "items": [
+  {
+   "id": "1utw177",
+   "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+   "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, w…",
+   "url": "http://arxiv.org/abs/2612.27115v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-16T18:20:35Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1f1kg1v",
+   "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+   "summary": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discuss…",
+   "url": "http://arxiv.org/abs/2612.26870v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-16T16:12:01Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1rt08yq",
+   "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
+   "summary": "Retrieval-Augmented Generation (RAG) systems combine information retrieval with large language models to improve grounding, factual consistency, and domain adaptation. In practice, RAG performance depends on a heterogeneous set of interacting design choices, including chunking strategy, embedding models, retrieval met…",
+   "url": "http://arxiv.org/abs/2612.26285v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-16T10:13:02Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 6,
+   "application": false
+  },
+  {
+   "id": "cnr5hf",
+   "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+   "summary": "A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-…",
+   "url": "http://arxiv.org/abs/2612.25837v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-16T03:46:35Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": true
+  },
   {
    "id": "uvjmcf",
    "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
@@ -231,20 +296,21 @@
    "application": false
   },
   {
-   "id": "jfgv3x",
-   "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
-   "summary": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented methods retain past messages in an extern…",
-   "url": "http://arxiv.org/abs/2612.12493v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-08T05:21:06Z",
+   "id": "yu6vi1",
+   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
+   "summary": "",
+   "url": "https://github.com/CeriumHQ/cerium",
+   "discussion": "https://news.ycombinator.com/item?id=50721462",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "1 pts",
+   "date": "2026-12-01T21:44:21Z",
    "nodes": [
-    "c-longctx"
+    "k-cli"
    ],
    "relevance": 3,
-   "application": false
+   "application": true
   },
   {
    "id": "10vad12",
@@ -417,6 +483,23 @@
    "application": true
   },
   {
+   "id": "kginxy",
+   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
+   "summary": "",
+   "url": "https://github.com/wangjohn/agent-archive",
+   "discussion": "https://news.ycombinator.com/item?id=50168300",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "2 pts",
+   "date": "2026-10-20T15:54:31Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
    "id": "ouarcq",
    "title": "Show HN: Krites, Claude Code Plugin that forces your tests to run",
    "summary": "",
@@ -481,57 +564,6 @@
    "date": "2026-10-06T13:29:38Z",
    "nodes": [
     "a-mcp"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "1maeyx6",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "summary": "",
-   "url": "https://vibivibi.com/",
-   "discussion": "https://news.ycombinator.com/item?id=49965199",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "5 pts",
-   "date": "2026-10-05T14:16:09Z",
-   "nodes": [
-    "a-managed"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "hzvm6i",
-   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
-   "summary": "",
-   "url": "https://github.com/charlesabarnes/gangway",
-   "discussion": "https://news.ycombinator.com/item?id=49892708",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "1 pts",
-   "date": "2026-09-29T13:14:52Z",
-   "nodes": [
-    "f-artifacts"
-   ],
-   "relevance": 5,
-   "application": true
-  },
-  {
-   "id": "bkmagq",
-   "title": "Show HN: Open-source skills for end-to-end video ad campaigns",
-   "summary": "",
-   "url": "https://github.com/SupercmoHQ/superCMO-skills",
-   "discussion": "https://news.ycombinator.com/item?id=49888905",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "7 pts",
-   "date": "2026-09-29T06:11:45Z",
-   "nodes": [
-    "k-skills"
    ],
    "relevance": 3,
    "application": true
@@ -1184,6 +1216,22 @@
   }
  ],
  "byNode": {
+  "a-tools": [
+   "1utw177"
+  ],
+  "a-teams": [
+   "1f1kg1v"
+  ],
+  "c-retrieval": [
+   "1rt08yq",
+   "olcig9",
+   "tetgi9",
+   "sl4nq5"
+  ],
+  "s-models": [
+   "cnr5hf",
+   "l5f9wm"
+  ],
   "a-mcp": [
    "uvjmcf",
    "14xuetj",
@@ -1210,21 +1258,16 @@
   "c-files": [
    "olcig9"
   ],
-  "c-retrieval": [
-   "olcig9",
-   "tetgi9",
-   "sl4nq5"
-  ],
   "s-guardrails": [
    "1abj72k"
   ],
   "c-longctx": [
    "58psfu",
    "3x298w",
-   "159bu81",
-   "jfgv3x"
+   "159bu81"
   ],
   "k-cli": [
+   "yu6vi1",
    "10vad12",
    "1azp3ne",
    "1hcvipd",
@@ -1233,18 +1276,15 @@
    "1ynpj63",
    "1rvlid5",
    "16jzqx9",
+   "kginxy",
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
    "1hvnvj5",
    "fndunr"
   ],
-  "s-models": [
-   "l5f9wm"
-  ],
   "a-managed": [
-   "1u1z3v2",
-   "1maeyx6"
+   "1u1z3v2"
   ],
   "k-plugins": [
    "ouarcq",
@@ -1254,13 +1294,6 @@
    "o5edjf",
    "1swlyrv",
    "1wsog76"
-  ],
-  "f-artifacts": [
-   "hzvm6i"
-  ],
-  "k-skills": [
-   "bkmagq",
-   "z7mox1"
   ],
   "s-deploy": [
    "u8vq6w",
@@ -1279,6 +1312,9 @@
    "1hvnvj5",
    "fndunr"
   ],
+  "k-skills": [
+   "z7mox1"
+  ],
   "s-structured": [
    "1cv12u0",
    "1v827mc"
@@ -1296,6 +1332,14 @@
   ]
  },
  "applications": [
+  {
+   "id": "cnr5hf",
+   "node": "s-models",
+   "nodeTitle": "Choosing a Model",
+   "discipline": "scale",
+   "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+   "url": "http://arxiv.org/abs/2612.25837v1"
+  },
   {
    "id": "uvjmcf",
    "node": "a-mcp",
@@ -1319,6 +1363,14 @@
    "discipline": "agents",
    "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
    "url": "https://github.com/mroops0111/openapi-mcp-gateway"
+  },
+  {
+   "id": "yu6vi1",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
+   "url": "https://github.com/CeriumHQ/cerium"
   },
   {
    "id": "1azp3ne",
@@ -1369,6 +1421,14 @@
    "url": "https://peras.vertias.eu/"
   },
   {
+   "id": "kginxy",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
+   "url": "https://github.com/wangjohn/agent-archive"
+  },
+  {
    "id": "ouarcq",
    "node": "k-plugins",
    "nodeTitle": "Plugins & Marketplaces",
@@ -1399,30 +1459,6 @@
    "discipline": "agents",
    "title": "Show HN: Azurade, image and video generation with MCP, credits never expire",
    "url": "https://azurade.com/developers/"
-  },
-  {
-   "id": "1maeyx6",
-   "node": "a-managed",
-   "nodeTitle": "Managed Agents",
-   "discipline": "agents",
-   "title": "Show HN: Vibivibi – End-to-end encrypted sharing of Coding Agent sessions",
-   "url": "https://vibivibi.com/"
-  },
-  {
-   "id": "hzvm6i",
-   "node": "f-artifacts",
-   "nodeTitle": "Artifacts",
-   "discipline": "craft",
-   "title": "Show HN: Gangway, self-hosted artifacts and apps from folders, PRs, and agents",
-   "url": "https://github.com/charlesabarnes/gangway"
-  },
-  {
-   "id": "bkmagq",
-   "node": "k-skills",
-   "nodeTitle": "Skills",
-   "discipline": "code",
-   "title": "Show HN: Open-source skills for end-to-end video ad campaigns",
-   "url": "https://github.com/SupercmoHQ/superCMO-skills"
   },
   {
    "id": "4p592l",
