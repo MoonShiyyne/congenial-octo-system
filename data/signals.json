@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-18T12:38:50.724Z",
+ "generated": "2026-12-18T21:55:51.607Z",
  "itemCount": 73,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 602,
-   "kept": 245
+   "fetched": 634,
+   "kept": 250
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 167,
-   "kept": 31
+   "fetched": 166,
+   "kept": 38
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 167,
-   "kept": 30
+   "fetched": 166,
+   "kept": 35
   },
   {
    "id": "hn-mcp",
@@ -651,6 +651,73 @@
    "application": false
   },
   {
+   "id": "1f2htf7",
+   "title": "Skills from MCP servers are now generally available",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.353",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-skills"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "yq1ofg",
+   "title": "Fixed Claude Code not reconnecting to HTTP MCP servers that answer with errors such as \"Invalid session ID\" after a restart",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.353",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-cli"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "1pl4kcf",
+   "title": "Fixed the debug log missing stderr from connected local (stdio) MCP servers",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.353",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "zzvvdu",
+   "title": "[VSCode] Fixed an open window starting your MCP servers and running SessionStart hooks as often as once a minute after your login expired",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.353",
+   "date": null,
+   "nodes": [
+    "a-mcp",
+    "k-hooks"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
    "id": "p60p47",
    "title": "Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused",
    "summary": "",
@@ -977,88 +1044,6 @@
    "application": false
   },
   {
-   "id": "z7mox1",
-   "title": "Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in claude -p, if an admin sets disableDirectMcpSkills to false in managed settings",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.347",
-   "date": null,
-   "nodes": [
-    "a-mcp",
-    "k-skills",
-    "s-deploy"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1ozq3f8",
-   "title": "Added a warning when removing a plugin marketplace or running claude plugin prune can't delete a plugin's saved options or secrets",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.347",
-   "date": null,
-   "nodes": [
-    "k-plugins"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "u2cgyy",
-   "title": "Added a warning to /logout and claude auth logout that names the MCP server logins that could not be revoked",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.347",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "ci4513",
-   "title": "Changed /logout and claude auth logout to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.347",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 18,
-   "application": false
-  },
-  {
-   "id": "1cv12u0",
-   "title": "**structured outputs:** transform an output_format type's JSON schema once",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.17.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.16.0...v2.17.0)",
-   "date": null,
-   "nodes": [
-    "s-structured"
-   ],
-   "relevance": 14,
-   "application": false
-  },
-  {
    "id": "1swlyrv",
    "title": "**api:** add support for plugins and plugin marketplaces outside beta",
    "summary": "",
@@ -1091,6 +1076,22 @@
    "application": false
   },
   {
+   "id": "1hg2sl0",
+   "title": "**tools:** keep the memory tool and the memory sync inside their folders",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.23.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.22.0...v2.23.0)",
+   "date": null,
+   "nodes": [
+    "c-memory"
+   ],
+   "relevance": 8,
+   "application": false
+  },
+  {
    "id": "1v827mc",
    "title": "**parsing:** accept a JSON schema whose type is a list of types",
    "summary": "",
@@ -1115,6 +1116,22 @@
    "sourceId": "python-sdk-changelog",
    "category": "model",
    "badge": "[2.21.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.20.0...v2.21.0)",
+   "date": null,
+   "nodes": [
+    "c-memory"
+   ],
+   "relevance": 8,
+   "application": false
+  },
+  {
+   "id": "19jds1f",
+   "title": "**tools:** keep the memory tool and the memory sync inside their folders",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
+   "category": "model",
+   "badge": "[1.23.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.22.0...sdk-v1.23.0)",
    "date": null,
    "nodes": [
     "c-memory"
@@ -1203,65 +1220,49 @@
    "application": false
   },
   {
-   "id": "kctpgf",
-   "title": "**client:** read Message Batches results faster",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.16.0...sdk-v1.17.0)",
-   "date": null,
-   "nodes": [
-    "s-batch"
-   ],
-   "relevance": 8,
-   "application": false
-  },
-  {
-   "id": "120lsn",
-   "title": "**api:** add IAM user and root user caller types for Amazon Bedrock",
+   "id": "hnj47f",
+   "title": "**api:** add images in MCP tool results",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
+   "badge": "[2.23.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.22.0...v2.23.0)",
    "date": null,
    "nodes": [
-    "s-deploy"
+    "a-mcp"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1ej8an3",
-   "title": "**bedrock:** support token counting on the Bedrock client",
+   "id": "k80wok",
+   "title": "**api:** add none to Workspace safeguards_storage for zero data retention",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
+   "badge": "[2.23.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.22.0...v2.23.0)",
    "date": null,
    "nodes": [
-    "s-deploy"
+    "c-retrieval"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "1b1dnuj",
-   "title": "**docs:** update field descriptions for Amazon Bedrock",
+   "id": "55244z",
+   "title": "**api:** add organization_mcp_servers_disabled and organization_media_urls_disabled error codes",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.22.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.21.0...v2.22.0)",
+   "badge": "[2.23.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.22.0...v2.23.0)",
    "date": null,
    "nodes": [
-    "s-deploy"
+    "a-mcp"
    ],
    "relevance": 6,
    "application": false
@@ -1288,6 +1289,7 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
+   "yq1ofg",
    "b0dkpt",
    "1hvnvj5"
   ],
@@ -1322,6 +1324,10 @@
    "84mb1",
    "h6fdzh",
    "1emkwzq",
+   "1f2htf7",
+   "yq1ofg",
+   "1pl4kcf",
+   "zzvvdu",
    "6gqk1e",
    "svkj9c",
    "b09r43",
@@ -1335,15 +1341,15 @@
    "1gt1ukv",
    "1t42zte",
    "19xpddh",
-   "z7mox1",
-   "u2cgyy",
-   "ci4513"
+   "hnj47f",
+   "55244z"
   ],
   "c-files": [
    "olcig9"
   ],
   "c-retrieval": [
-   "olcig9"
+   "olcig9",
+   "k80wok"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1351,15 +1357,15 @@
   "k-plugins": [
    "ouarcq",
    "ssgmra",
-   "1ozq3f8",
    "1swlyrv",
    "1wsog76"
   ],
   "k-skills": [
-   "6gqk1e",
-   "z7mox1"
+   "1f2htf7",
+   "6gqk1e"
   ],
   "k-hooks": [
+   "zzvvdu",
    "1wou2a7",
    "1iodqin",
    "x3awag"
@@ -1371,26 +1377,22 @@
    "1hvnvj5"
   ],
   "s-deploy": [
-   "u8vq6w",
-   "z7mox1",
-   "120lsn",
-   "1ej8an3",
-   "1b1dnuj"
-  ],
-  "s-structured": [
-   "1cv12u0",
-   "1v827mc"
+   "u8vq6w"
   ],
   "c-memory": [
+   "1hg2sl0",
    "9bhdm7",
+   "19jds1f",
    "1cb86tn",
    "gx3dhu",
    "17rhgjv",
    "ywfdp5"
   ],
+  "s-structured": [
+   "1v827mc"
+  ],
   "s-batch": [
-   "1accpwi",
-   "kctpgf"
+   "1accpwi"
   ]
  },
  "applications": [
