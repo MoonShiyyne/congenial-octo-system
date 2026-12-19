@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:05:26.042Z",
- "itemCount": 75,
+ "generated": "2026-12-19T11:58:26.509Z",
+ "itemCount": 74,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 51,
-   "kept": 11
+   "kept": 10
   },
   {
    "id": "hn-agents",
@@ -76,7 +76,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "7 pts",
+   "badge": "8 pts",
    "date": "2026-12-18T21:42:52Z",
    "nodes": [
     "k-cli"
@@ -629,23 +629,6 @@
    "category": "market",
    "badge": "1 pts",
    "date": "2026-10-14T14:13:33Z",
-   "nodes": [
-    "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "hzhlbu",
-   "title": "Show HN: Self-hosted company OS, Claude Code and Codex agents in departments",
-   "summary": "",
-   "url": "https://github.com/OtoDock/oto-dock",
-   "discussion": "https://news.ycombinator.com/item?id=49630606",
-   "source": "Hacker News · Claude",
-   "sourceId": "hn-claude",
-   "category": "market",
-   "badge": "50 pts",
-   "date": "2026-09-09T17:57:55Z",
    "nodes": [
     "k-cli"
    ],
@@ -1319,7 +1302,6 @@
    "ouarcq",
    "1ktme1w",
    "1wgt1b8",
-   "hzhlbu",
    "yq1ofg",
    "b0dkpt",
    "1hvnvj5"
@@ -1551,14 +1533,6 @@
    "discipline": "code",
    "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
    "url": "https://usemerlin.ai"
-  },
-  {
-   "id": "hzhlbu",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: Self-hosted company OS, Claude Code and Codex agents in departments",
-   "url": "https://github.com/OtoDock/oto-dock"
   }
  ]
 }
