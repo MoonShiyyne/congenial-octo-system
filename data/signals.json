@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T21:32:46.739Z",
- "itemCount": 74,
+ "generated": "2026-12-21T05:32:25.025Z",
+ "itemCount": 70,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 10
   },
   {
@@ -49,24 +49,41 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 9
+   "kept": 10
   },
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 8
+   "kept": 6
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 7
+   "kept": 4
   }
  ],
  "items": [
+  {
+   "id": "14mxdmy",
+   "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+   "summary": "",
+   "url": "https://github.com/simoneamico-ux-dev/allowance",
+   "discussion": "https://news.ycombinator.com/item?id=50982926",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "1 pts",
+   "date": "2026-12-20T23:09:01Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": true
+  },
   {
    "id": "1r0mk8w",
    "title": "Claude Code is killing the Clean Code star",
@@ -85,52 +102,100 @@
    "application": false
   },
   {
-   "id": "634cm9",
-   "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
-   "summary": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-…",
-   "url": "http://arxiv.org/abs/2612.29183v1",
+   "id": "awzf95",
+   "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+   "summary": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous…",
+   "url": "http://arxiv.org/abs/2612.31068v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-17T17:18:16Z",
+   "date": "2026-12-18T16:13:48Z",
    "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "15niayj",
-   "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-   "summary": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the…",
-   "url": "http://arxiv.org/abs/2612.28911v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T15:24:26Z",
-   "nodes": [
-    "k-cli",
-    "a-tools"
+    "k-skills"
    ],
    "relevance": 3,
    "application": false
   },
   {
-   "id": "1y67tp1",
-   "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
-   "summary": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intui…",
-   "url": "http://arxiv.org/abs/2612.28783v1",
+   "id": "1dpq9wy",
+   "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+   "summary": "Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and deci…",
+   "url": "http://arxiv.org/abs/2612.30988v1",
    "source": "arXiv · agents & LLM systems",
    "sourceId": "arxiv-agents",
    "category": "research",
    "badge": "preprint",
-   "date": "2026-12-17T14:29:36Z",
+   "date": "2026-12-18T15:37:46Z",
    "nodes": [
     "a-teams"
    ],
    "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "y6hby4",
+   "title": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use",
+   "summary": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require…",
+   "url": "http://arxiv.org/abs/2612.30865v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-18T14:35:29Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1sujtz8",
+   "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
+   "summary": "Retrieval-augmented generation (RAG) leverages external knowledge bases to enhance the quality of answers produced by large language models (LLMs). However, retrieving relevant documents from large-scale databases can be time-consuming, and existing RAG methods primarily focus on improving accuracy while often overloo…",
+   "url": "http://arxiv.org/abs/2612.30830v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-18T14:15:41Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1mlfmpo",
+   "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+   "summary": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly…",
+   "url": "http://arxiv.org/abs/2612.30761v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-18T13:38:44Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "39w3p1",
+   "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
+   "summary": "Iterative retrieval-augmented generation (RAG) powers modern Web services including search engines and AI-driven platforms that operate over Web-scale corpora, incurring costs for both token generation and retrieval operations. However, iterative RAG relies on model-generated outputs to determine when to terminate ret…",
+   "url": "http://arxiv.org/abs/2612.30341v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-18T09:09:55Z",
+   "nodes": [
+    "s-evals",
+    "c-retrieval"
+   ],
+   "relevance": 4,
    "application": false
   },
   {
@@ -146,86 +211,6 @@
    "nodes": [
     "c-longctx",
     "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "uvobdh",
-   "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
-   "summary": "Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcement learning, the predominant training paradigm for such agents, typically provides no intermediate rewards and reveals success only through a terminal reward. Learning fr…",
-   "url": "http://arxiv.org/abs/2612.28717v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T13:59:19Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "b14c55",
-   "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
-   "summary": "As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone (https://github.com/lexmount/webstone), an open evaluation framework supportin…",
-   "url": "http://arxiv.org/abs/2612.28703v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T13:52:23Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "1eq5r4d",
-   "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
-   "summary": "Accurate vulnerability detection often requires a detailed understanding of program context. Many existing approaches gather context using predefined static analysis rules or a fixed set of retrieval tools. Yet the evidence needed to assess a potential vulnerability varies from case to case and can change as the analy…",
-   "url": "http://arxiv.org/abs/2612.28403v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T11:04:57Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "at544c",
-   "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
-   "summary": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B no…",
-   "url": "http://arxiv.org/abs/2612.28037v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T06:48:19Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "181khug",
-   "title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
-   "summary": "Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-specific intent. This gap is hard to close. User requests often leave critical parameters u…",
-   "url": "http://arxiv.org/abs/2612.28020v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-17T06:38:12Z",
-   "nodes": [
-    "s-guardrails"
    ],
    "relevance": 3,
    "application": false
@@ -293,54 +278,6 @@
    "nodes": [
     "c-files",
     "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1abj72k",
-   "title": "AI Agent Governance with Formal Verification",
-   "summary": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue t…",
-   "url": "http://arxiv.org/abs/2612.19882v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-12T11:43:30Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 5,
-   "application": false
-  },
-  {
-   "id": "58psfu",
-   "title": "Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding",
-   "summary": "Video content is highly redundant over time, yet existing Omni models encode frames uniformly, causing visual and audio token sequences to grow linearly with video length. This burdens the language-model context window and, in long-video inference, incurs substantial ViT latency that can even exceed LLM latency, a cos…",
-   "url": "http://arxiv.org/abs/2612.19628v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-12T04:13:39Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "3x298w",
-   "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
-   "summary": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models a…",
-   "url": "http://arxiv.org/abs/2612.18774v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-11T16:22:05Z",
-   "nodes": [
-    "c-longctx"
    ],
    "relevance": 3,
    "application": false
@@ -1287,8 +1224,8 @@
  ],
  "byNode": {
   "k-cli": [
+   "14mxdmy",
    "1r0mk8w",
-   "15niayj",
    "yu6vi1",
    "10vad12",
    "1azp3ne",
@@ -1306,32 +1243,30 @@
    "b0dkpt",
    "1hvnvj5"
   ],
-  "s-models": [
-   "634cm9",
-   "l5f9wm",
-   "p60p47"
-  ],
-  "a-tools": [
-   "15niayj",
-   "uvobdh",
-   "b14c55",
-   "at544c"
+  "k-skills": [
+   "awzf95",
+   "y6hby4",
+   "1f2htf7",
+   "6gqk1e"
   ],
   "a-teams": [
-   "1y67tp1",
-   "1gtib42",
-   "1eq5r4d"
+   "1dpq9wy",
+   "1mlfmpo",
+   "1gtib42"
+  ],
+  "c-retrieval": [
+   "1sujtz8",
+   "39w3p1",
+   "olcig9",
+   "k80wok"
+  ],
+  "s-evals": [
+   "39w3p1"
   ],
   "c-longctx": [
    "1gtib42",
    "1p7j4jk",
-   "8kmu84",
-   "58psfu",
-   "3x298w"
-  ],
-  "s-guardrails": [
-   "181khug",
-   "1abj72k"
+   "8kmu84"
   ],
   "a-runner": [
    "8kmu84"
@@ -1365,9 +1300,9 @@
   "c-files": [
    "olcig9"
   ],
-  "c-retrieval": [
-   "olcig9",
-   "k80wok"
+  "s-models": [
+   "l5f9wm",
+   "p60p47"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1377,10 +1312,6 @@
    "ssgmra",
    "1swlyrv",
    "1wsog76"
-  ],
-  "k-skills": [
-   "1f2htf7",
-   "6gqk1e"
   ],
   "k-hooks": [
    "zzvvdu",
@@ -1415,12 +1346,20 @@
  },
  "applications": [
   {
-   "id": "634cm9",
-   "node": "s-models",
-   "nodeTitle": "Choosing a Model",
-   "discipline": "scale",
-   "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
-   "url": "http://arxiv.org/abs/2612.29183v1"
+   "id": "14mxdmy",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+   "url": "https://github.com/simoneamico-ux-dev/allowance"
+  },
+  {
+   "id": "1mlfmpo",
+   "node": "a-teams",
+   "nodeTitle": "Agent Teams & Orchestration",
+   "discipline": "agents",
+   "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+   "url": "http://arxiv.org/abs/2612.30761v1"
   },
   {
    "id": "uvjmcf",
