@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T05:32:25.025Z",
- "itemCount": 70,
+ "generated": "2026-12-21T15:07:25.630Z",
+ "itemCount": 71,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 11
   },
   {
    "id": "arxiv-agents",
@@ -67,6 +67,23 @@
   }
  ],
  "items": [
+  {
+   "id": "mfaha",
+   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "summary": "",
+   "url": "https://github.com/NoyceDev/noyce",
+   "discussion": "https://news.ycombinator.com/item?id=50989640",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "6 pts",
+   "date": "2026-12-21T12:26:22Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": true
+  },
   {
    "id": "14mxdmy",
    "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
@@ -1224,6 +1241,7 @@
  ],
  "byNode": {
   "k-cli": [
+   "mfaha",
    "14mxdmy",
    "1r0mk8w",
    "yu6vi1",
@@ -1345,6 +1363,14 @@
   ]
  },
  "applications": [
+  {
+   "id": "mfaha",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "url": "https://github.com/NoyceDev/noyce"
+  },
   {
    "id": "14mxdmy",
    "node": "k-cli",
