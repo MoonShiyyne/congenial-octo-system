@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T00:29:28.912Z",
- "itemCount": 70,
+ "generated": "2026-12-22T13:55:49.278Z",
+ "itemCount": 78,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 711,
-   "kept": 297
+   "fetched": 603,
+   "kept": 247
   },
   {
    "id": "python-sdk-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 11
   },
   {
    "id": "hn-agents",
@@ -49,24 +49,187 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 11
   },
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 6
+   "kept": 10
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 4
+   "kept": 6
   }
  ],
  "items": [
+  {
+   "id": "be6bec",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "summary": "",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "discussion": "https://news.ycombinator.com/item?id=51002896",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "649 pts",
+   "date": "2026-12-22T07:21:28Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "dhvq28",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reve…",
+   "url": "http://arxiv.org/abs/2612.35514v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T18:59:02Z",
+   "nodes": [
+    "c-retrieval",
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1e0lsn",
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role…",
+   "url": "http://arxiv.org/abs/2612.35473v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T18:49:04Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1kqgksr",
+   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+   "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to it…",
+   "url": "http://arxiv.org/abs/2612.35420v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T18:29:26Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "6x4uqe",
+   "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+   "summary": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-…",
+   "url": "http://arxiv.org/abs/2612.35317v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T17:41:56Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1yr2owg",
+   "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+   "summary": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, a…",
+   "url": "http://arxiv.org/abs/2612.35226v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T17:03:15Z",
+   "nodes": [
+    "f-artifacts",
+    "c-retrieval"
+   ],
+   "relevance": 5,
+   "application": false
+  },
+  {
+   "id": "1u059ct",
+   "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+   "summary": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer re…",
+   "url": "http://arxiv.org/abs/2612.35121v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T16:21:45Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1cbcdn0",
+   "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
+   "summary": "Retrieval-Augmented Generation (RAG) grounds Large Language Models in external documents, and RAG evaluation accordingly asks whether models reproduce retrieved information faithfully. We ask a different question: whether they should. When retrieved sources are biased, pseudoscientific, or misleading, a faithful answe…",
+   "url": "http://arxiv.org/abs/2612.34833v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T14:01:47Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "17sn5vk",
+   "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+   "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian c…",
+   "url": "http://arxiv.org/abs/2612.34804v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T13:47:39Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1rqhpgf",
+   "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+   "summary": "Scientific research requires agents to retrieve literature, interpret multimodal content, and synthesize evidence across papers. However, we observe three main challenges in developing such agents: (1) the scarcity of high-quality multimodal tasks requiring cross-paper and cross-figure evidence integration, (2) the la…",
+   "url": "http://arxiv.org/abs/2612.34765v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T13:27:25Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "mfaha",
    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
@@ -83,6 +246,22 @@
    ],
    "relevance": 3,
    "application": true
+  },
+  {
+   "id": "kk3r7h",
+   "title": "KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces",
+   "summary": "Large language model (LLM) tutors can reduce learners' opportunities to explain and correct ideas when they disclose answers too early. We present KMAP-E, an evidence-reporting extension of the KMAP multi-agent peer-learning architecture. KMAP-E controls the educational context supplied to LLM agents with a prerequisi…",
+   "url": "http://arxiv.org/abs/2612.34283v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-21T08:30:49Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
   },
   {
    "id": "14mxdmy",
@@ -102,6 +281,56 @@
    "application": true
   },
   {
+   "id": "1rlnycd",
+   "title": "NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage",
+   "summary": "As the large language model (LLM) inference has been increasing its context window to improve the service quality, it causes context memory explosion. To overcome this challenge, the industry recently proposed a context memory storage architecture upon SmartNIC-managed JBOF (S-JBOF), which expands the memory of comput…",
+   "url": "http://arxiv.org/abs/2612.33383v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-20T15:19:41Z",
+   "nodes": [
+    "c-longctx",
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "epew10",
+   "title": "Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs",
+   "summary": "Assistants with long-term memory keep facts about a user in the context window or in the weights. We ask whether a stored fact is used when a later request depends on it only through commonsense and the user does not mention it, such as a tree-nut allergy and a later request for a macaron recipe. Measuring this requir…",
+   "url": "http://arxiv.org/abs/2612.33143v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-20T11:19:23Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "v6bkg2",
+   "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use",
+   "summary": "As a robot-use agent (RUA) moves between tasks, new observations and earlier instructions compete for space in its context window. Waiting for a summary can delay the next action. We present InfiniRUA, a runtime that separates active working memory from completed-task history. It summarizes older records in the backgr…",
+   "url": "http://arxiv.org/abs/2612.32891v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-20T05:42:57Z",
+   "nodes": [
+    "c-longctx",
+    "c-editing"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
    "id": "1r0mk8w",
    "title": "Claude Code is killing the Clean Code star",
    "summary": "",
@@ -116,103 +345,6 @@
     "k-cli"
    ],
    "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "awzf95",
-   "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
-   "summary": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous…",
-   "url": "http://arxiv.org/abs/2612.31068v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T16:13:48Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1dpq9wy",
-   "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
-   "summary": "Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and deci…",
-   "url": "http://arxiv.org/abs/2612.30988v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T15:37:46Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "y6hby4",
-   "title": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use",
-   "summary": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require…",
-   "url": "http://arxiv.org/abs/2612.30865v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T14:35:29Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1sujtz8",
-   "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
-   "summary": "Retrieval-augmented generation (RAG) leverages external knowledge bases to enhance the quality of answers produced by large language models (LLMs). However, retrieving relevant documents from large-scale databases can be time-consuming, and existing RAG methods primarily focus on improving accuracy while often overloo…",
-   "url": "http://arxiv.org/abs/2612.30830v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T14:15:41Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1mlfmpo",
-   "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
-   "summary": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly…",
-   "url": "http://arxiv.org/abs/2612.30761v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T13:38:44Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "39w3p1",
-   "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
-   "summary": "Iterative retrieval-augmented generation (RAG) powers modern Web services including search engines and AI-driven platforms that operate over Web-scale corpora, incurring costs for both token generation and retrieval operations. However, iterative RAG relies on model-generated outputs to determine when to terminate ret…",
-   "url": "http://arxiv.org/abs/2612.30341v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-18T09:09:55Z",
-   "nodes": [
-    "s-evals",
-    "c-retrieval"
-   ],
-   "relevance": 4,
    "application": false
   },
   {
@@ -281,23 +413,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "olcig9",
-   "title": "ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education",
-   "summary": "Project ECHO (Extension for Community Healthcare Outcomes) connects specialists with community clinicians through case-based tele-education. During a live session on medications for opioid use disorder (MOUD), for example, participants may need to clarify a shared slide, recall a facilitator's earlier explanation, or…",
-   "url": "http://arxiv.org/abs/2612.21374v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-14T02:49:37Z",
-   "nodes": [
-    "c-files",
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "14xuetj",
@@ -566,6 +681,23 @@
    "category": "market",
    "badge": "2 pts",
    "date": "2026-10-14T15:42:45Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "1wgt1b8",
+   "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
+   "summary": "",
+   "url": "https://usemerlin.ai",
+   "discussion": "https://news.ycombinator.com/item?id=50088088",
+   "source": "Show HN · built with AI",
+   "sourceId": "hn-show",
+   "category": "market",
+   "badge": "1 pts",
+   "date": "2026-10-14T14:13:33Z",
    "nodes": [
     "k-cli"
    ],
@@ -1225,6 +1357,7 @@
  ],
  "byNode": {
   "k-cli": [
+   "be6bec",
    "mfaha",
    "14mxdmy",
    "1r0mk8w",
@@ -1240,33 +1373,42 @@
    "kginxy",
    "ouarcq",
    "1ktme1w",
+   "1wgt1b8",
    "1iy4vrs",
    "yq1ofg"
   ],
-  "k-skills": [
-   "awzf95",
-   "y6hby4",
-   "1rqqrka",
-   "1f2htf7",
-   "6gqk1e"
+  "c-retrieval": [
+   "dhvq28",
+   "1kqgksr",
+   "6x4uqe",
+   "1yr2owg",
+   "1u059ct",
+   "1cbcdn0",
+   "17sn5vk",
+   "1rlnycd"
+  ],
+  "a-tools": [
+   "dhvq28",
+   "1rqhpgf"
   ],
   "a-teams": [
-   "1dpq9wy",
-   "1mlfmpo",
+   "1e0lsn",
+   "kk3r7h",
    "1gtib42"
   ],
-  "c-retrieval": [
-   "1sujtz8",
-   "39w3p1",
-   "olcig9"
-  ],
-  "s-evals": [
-   "39w3p1"
+  "f-artifacts": [
+   "1yr2owg"
   ],
   "c-longctx": [
+   "1rlnycd",
+   "epew10",
+   "v6bkg2",
    "1gtib42",
    "1p7j4jk",
    "8kmu84"
+  ],
+  "c-editing": [
+   "v6bkg2"
   ],
   "a-runner": [
    "8kmu84"
@@ -1286,9 +1428,6 @@
    "1pl4kcf",
    "zzvvdu",
    "6gqk1e"
-  ],
-  "c-files": [
-   "olcig9"
   ],
   "s-models": [
    "l5f9wm",
@@ -1331,6 +1470,11 @@
    "1p683aq",
    "1v827mc"
   ],
+  "k-skills": [
+   "1rqqrka",
+   "1f2htf7",
+   "6gqk1e"
+  ],
   "c-memory": [
    "1hg2sl0",
    "9bhdm7",
@@ -1364,14 +1508,6 @@
    "discipline": "code",
    "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
    "url": "https://github.com/simoneamico-ux-dev/allowance"
-  },
-  {
-   "id": "1mlfmpo",
-   "node": "a-teams",
-   "nodeTitle": "Agent Teams & Orchestration",
-   "discipline": "agents",
-   "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
-   "url": "http://arxiv.org/abs/2612.30761v1"
   },
   {
    "id": "uvjmcf",
@@ -1476,6 +1612,14 @@
    "discipline": "code",
    "title": "Show HN: VS Code Bridge for Claude Code",
    "url": "https://github.com/Klaster1/vscode-bridge-for-claude-code"
+  },
+  {
+   "id": "1wgt1b8",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
+   "url": "https://usemerlin.ai"
   }
  ]
 }
