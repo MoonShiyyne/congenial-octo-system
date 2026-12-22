@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-22T13:55:49.278Z",
+ "generated": "2026-12-22T23:01:41.437Z",
  "itemCount": 78,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
    "label": "Claude Code changelog",
    "ok": true,
-   "fetched": 603,
-   "kept": 247
+   "fetched": 500,
+   "kept": 213
   },
   {
    "id": "python-sdk-changelog",
    "label": "Anthropic Python SDK",
    "ok": true,
-   "fetched": 140,
-   "kept": 36
+   "fetched": 123,
+   "kept": 32
   },
   {
    "id": "typescript-sdk-changelog",
    "label": "Anthropic TypeScript SDK",
    "ok": true,
-   "fetched": 148,
-   "kept": 34
+   "fetched": 123,
+   "kept": 28
   },
   {
    "id": "hn-mcp",
@@ -76,7 +76,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "649 pts",
+   "badge": "1228 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
@@ -753,22 +753,6 @@
    "application": false
   },
   {
-   "id": "1emkwzq",
-   "title": "Fixed a claude.ai connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to",
-   "summary": "",
-   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-   "source": "Claude Code changelog",
-   "sourceId": "claude-code-changelog",
-   "category": "tooling",
-   "badge": "2.1.348",
-   "date": null,
-   "nodes": [
-    "a-mcp"
-   ],
-   "relevance": 21,
-   "application": false
-  },
-  {
    "id": "47688y",
    "title": "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with /effort or /autocompact",
    "summary": "",
@@ -1131,6 +1115,38 @@
    "application": false
   },
   {
+   "id": "svkj9c",
+   "title": "Fixed /reload-plugins not restarting a plugin's local MCP server that had failed to start, and mouse clicks not moving the cursor in a plugin's input field (anthropics/claude-code#116701)",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "source": "Claude Code changelog",
+   "sourceId": "claude-code-changelog",
+   "category": "tooling",
+   "badge": "2.1.352",
+   "date": null,
+   "nodes": [
+    "a-mcp"
+   ],
+   "relevance": 18,
+   "application": false
+  },
+  {
+   "id": "96aw44",
+   "title": "**examples:** use Claude Opus 5.6 and Sonnet 5.6",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
+   "source": "Anthropic Python SDK",
+   "sourceId": "python-sdk-changelog",
+   "category": "model",
+   "badge": "[2.25.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.24.0...v2.25.0)",
+   "date": null,
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 12,
+   "application": false
+  },
+  {
    "id": "1swlyrv",
    "title": "**api:** add support for plugins and plugin marketplaces outside beta",
    "summary": "",
@@ -1142,6 +1158,22 @@
    "date": null,
    "nodes": [
     "k-plugins"
+   ],
+   "relevance": 12,
+   "application": false
+  },
+  {
+   "id": "uiix3o",
+   "title": "use Claude Opus 5.6 and Sonnet 5.6 in examples",
+   "summary": "",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
+   "source": "Anthropic TypeScript SDK",
+   "sourceId": "typescript-sdk-changelog",
+   "category": "model",
+   "badge": "[1.25.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.24.0...sdk-v1.25.0)",
+   "date": null,
+   "nodes": [
+    "s-models"
    ],
    "relevance": 12,
    "application": false
@@ -1291,65 +1323,34 @@
    "application": false
   },
   {
-   "id": "1accpwi",
-   "title": "**client:** read large Message Batches results faster",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/CHANGELOG.md",
-   "source": "Anthropic TypeScript SDK",
-   "sourceId": "typescript-sdk-changelog",
-   "category": "model",
-   "badge": "[1.19.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v1.18.0...sdk-v1.19.0)",
-   "date": null,
-   "nodes": [
-    "s-batch"
-   ],
-   "relevance": 8,
-   "application": false
-  },
-  {
-   "id": "152pra8",
-   "title": "**internal:** check every resource that the Vertex and Bedrock Mantle clients lack",
+   "id": "t1id3y",
+   "title": "**tools:** continue a paused turn before a new tool runner sends tool changes or a compaction",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.24.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.23.0...v2.24.0)",
+   "badge": "[2.25.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.24.0...v2.25.0)",
    "date": null,
    "nodes": [
-    "s-deploy"
+    "c-editing",
+    "a-runner"
    ],
    "relevance": 6,
    "application": false
   },
   {
-   "id": "daq77j",
-   "title": "**api:** note that adjacent AI research can trigger frontier_llm refusals",
+   "id": "zhtym5",
+   "title": "**api:** describe who can set Workspace safeguards_storage to none",
    "summary": "",
    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
    "source": "Anthropic Python SDK",
    "sourceId": "python-sdk-changelog",
    "category": "model",
-   "badge": "[2.24.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.23.0...v2.24.0)",
+   "badge": "[2.25.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.24.0...v2.25.0)",
    "date": null,
    "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 6,
-   "application": false
-  },
-  {
-   "id": "jdifj2",
-   "title": "**api:** update the frontier_llm refusal category description",
-   "summary": "",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/blob/main/CHANGELOG.md",
-   "source": "Anthropic Python SDK",
-   "sourceId": "python-sdk-changelog",
-   "category": "model",
-   "badge": "[2.24.0](https://github.com/anthropics/anthropic-sdk-python/compare/v2.23.0...v2.24.0)",
-   "date": null,
-   "nodes": [
-    "s-guardrails"
+    "c-retrieval"
    ],
    "relevance": 6,
    "application": false
@@ -1385,7 +1386,8 @@
    "1u059ct",
    "1cbcdn0",
    "17sn5vk",
-   "1rlnycd"
+   "1rlnycd",
+   "zhtym5"
   ],
   "a-tools": [
    "dhvq28",
@@ -1408,17 +1410,18 @@
    "8kmu84"
   ],
   "c-editing": [
-   "v6bkg2"
+   "v6bkg2",
+   "t1id3y"
   ],
   "a-runner": [
-   "8kmu84"
+   "8kmu84",
+   "t1id3y"
   ],
   "a-mcp": [
    "uvjmcf",
    "14xuetj",
    "84mb1",
    "h6fdzh",
-   "1emkwzq",
    "1iy4vrs",
    "1gwa337",
    "1qmeqwg",
@@ -1427,7 +1430,8 @@
    "yq1ofg",
    "1pl4kcf",
    "zzvvdu",
-   "6gqk1e"
+   "6gqk1e",
+   "svkj9c"
   ],
   "s-models": [
    "l5f9wm",
@@ -1439,7 +1443,9 @@
    "1r416df",
    "11iayeb",
    "u4jmf8",
-   "p60p47"
+   "p60p47",
+   "96aw44",
+   "uiix3o"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1454,8 +1460,7 @@
    "t289bh",
    "pvdvfc",
    "1mcvoij",
-   "1rqqrka",
-   "152pra8"
+   "1rqqrka"
   ],
   "k-hooks": [
    "1armza0",
@@ -1483,13 +1488,6 @@
    "gx3dhu",
    "17rhgjv",
    "ywfdp5"
-  ],
-  "s-batch": [
-   "1accpwi"
-  ],
-  "s-guardrails": [
-   "daq77j",
-   "jdifj2"
   ]
  },
  "applications": [
