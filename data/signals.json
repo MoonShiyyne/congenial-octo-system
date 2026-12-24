@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:46:52.394Z",
- "itemCount": 78,
+ "generated": "2026-12-24T22:49:51.271Z",
+ "itemCount": 77,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 11
   },
   {
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 11
+   "kept": 10
   },
   {
    "id": "arxiv-agents",
@@ -268,7 +268,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "1383 pts",
+   "badge": "1390 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
@@ -677,23 +677,6 @@
    "category": "market",
    "badge": "2 pts",
    "date": "2026-10-14T15:42:45Z",
-   "nodes": [
-    "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "1wgt1b8",
-   "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
-   "summary": "",
-   "url": "https://usemerlin.ai",
-   "discussion": "https://news.ycombinator.com/item?id=50088088",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "1 pts",
-   "date": "2026-10-14T14:13:33Z",
    "nodes": [
     "k-cli"
    ],
@@ -1414,7 +1397,6 @@
    "kginxy",
    "ouarcq",
    "1ktme1w",
-   "1wgt1b8",
    "1iy4vrs",
    "yq1ofg"
   ],
@@ -1602,14 +1584,6 @@
    "discipline": "code",
    "title": "Show HN: VS Code Bridge for Claude Code",
    "url": "https://github.com/Klaster1/vscode-bridge-for-claude-code"
-  },
-  {
-   "id": "1wgt1b8",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: Merlin, Run Your Claude Code and Codex from Slack, Linear and GitHub",
-   "url": "https://usemerlin.ai"
   }
  ]
 }
