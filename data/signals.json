@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:40:32.311Z",
+ "generated": "2026-12-25T22:50:05.743Z",
  "itemCount": 73,
  "sourceStatus": [
   {
@@ -237,7 +237,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "1407 pts",
+   "badge": "1409 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
