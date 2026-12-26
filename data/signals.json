@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T05:48:25.011Z",
- "itemCount": 73,
+ "generated": "2026-12-26T12:56:58.470Z",
+ "itemCount": 72,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 9
   },
   {
    "id": "arxiv-agents",
@@ -582,24 +582,6 @@
     "k-cli"
    ],
    "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "ouarcq",
-   "title": "Show HN: Krites, Claude Code Plugin that forces your tests to run",
-   "summary": "",
-   "url": "https://github.com/krites-dev/krites",
-   "discussion": "https://news.ycombinator.com/item?id=50156263",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "1 pts",
-   "date": "2026-10-19T18:45:47Z",
-   "nodes": [
-    "k-plugins",
-    "k-cli"
-   ],
-   "relevance": 4,
    "application": true
   },
   {
@@ -1336,7 +1318,6 @@
    "1rvlid5",
    "16jzqx9",
    "kginxy",
-   "ouarcq",
    "1ktme1w",
    "1iy4vrs",
    "yq1ofg"
@@ -1361,11 +1342,6 @@
   "a-managed": [
    "1u1z3v2"
   ],
-  "k-plugins": [
-   "ouarcq",
-   "1swlyrv",
-   "1wsog76"
-  ],
   "s-deploy": [
    "p63z4u",
    "t289bh",
@@ -1386,6 +1362,10 @@
   "s-structured": [
    "1p683aq",
    "1v827mc"
+  ],
+  "k-plugins": [
+   "1swlyrv",
+   "1wsog76"
   ],
   "c-editing": [
    "t1id3y"
@@ -1498,14 +1478,6 @@
    "discipline": "code",
    "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
    "url": "https://github.com/wangjohn/agent-archive"
-  },
-  {
-   "id": "ouarcq",
-   "node": "k-plugins",
-   "nodeTitle": "Plugins & Marketplaces",
-   "discipline": "code",
-   "title": "Show HN: Krites, Claude Code Plugin that forces your tests to run",
-   "url": "https://github.com/krites-dev/krites"
   },
   {
    "id": "1ktme1w",
