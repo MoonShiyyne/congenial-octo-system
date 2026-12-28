@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T06:19:11.594Z",
- "itemCount": 73,
+ "generated": "2026-12-28T22:23:28.548Z",
+ "itemCount": 74,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 50,
-   "kept": 11
+   "kept": 12
   },
   {
    "id": "hn-agents",
@@ -67,6 +67,23 @@
   }
  ],
  "items": [
+  {
+   "id": "429zsn",
+   "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "",
+   "url": "https://news.ycombinator.com/item?id=51083576",
+   "discussion": "https://news.ycombinator.com/item?id=51083576",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "3 pts",
+   "date": "2026-12-28T08:02:03Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "xv5ake",
    "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
@@ -1271,6 +1288,11 @@
   }
  ],
  "byNode": {
+  "s-guardrails": [
+   "429zsn",
+   "lg2ieh",
+   "1ucnjhq"
+  ],
   "k-cli": [
    "xv5ake",
    "be6bec",
@@ -1320,10 +1342,6 @@
    "inu2gl",
    "1rlnycd",
    "zhtym5"
-  ],
-  "s-guardrails": [
-   "lg2ieh",
-   "1ucnjhq"
   ],
   "c-memory": [
    "1rc3d4g",
