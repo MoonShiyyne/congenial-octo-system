@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T07:00:26.545Z",
- "itemCount": 63,
+ "generated": "2026-12-29T19:54:43.021Z",
+ "itemCount": 79,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 13
   },
   {
@@ -54,14 +54,16 @@
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "fetched": 25,
+   "kept": 9
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "fetched": 20,
+   "kept": 7
   }
  ],
  "items": [
@@ -83,6 +85,183 @@
    "application": true
   },
   {
+   "id": "3tfjjs",
+   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+   "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not…",
+   "url": "http://arxiv.org/abs/2612.45342v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T18:43:22Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "abczuz",
+   "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+   "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent…",
+   "url": "http://arxiv.org/abs/2612.45269v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T18:00:38Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "qfzqcj",
+   "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+   "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, f…",
+   "url": "http://arxiv.org/abs/2612.45247v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T17:49:44Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1pu3lvd",
+   "title": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
+   "summary": "Reusable skills enhance LLM agents by supplying external procedures distilled from prior executions. However, most existing methods inject skills globally before execution, failing to adapt to changing observations during agent-environment interaction. Several recent methods retrieve skills at each step, but rely on p…",
+   "url": "http://arxiv.org/abs/2612.44826v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T13:17:17Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "110o2lk",
+   "title": "Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning",
+   "summary": "Multilingual retrieval-augmented generation (RAG) integrates Web evidence across languages, but rerankers can prioritize passages written in the same language as the query. We investigate whether the same misinformation can exploit this preference to exert greater influence on RAG answers when distributed differently…",
+   "url": "http://arxiv.org/abs/2612.44789v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T12:52:25Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "wkdxrt",
+   "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+   "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured an…",
+   "url": "http://arxiv.org/abs/2612.44623v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T10:41:20Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "yy63j3",
+   "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+   "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given…",
+   "url": "http://arxiv.org/abs/2612.44616v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T10:34:10Z",
+   "nodes": [
+    "k-skills"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "7c99j2",
+   "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+   "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial infe…",
+   "url": "http://arxiv.org/abs/2612.44590v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T10:09:54Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1o50jsm",
+   "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+   "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking r…",
+   "url": "http://arxiv.org/abs/2612.44536v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T09:27:25Z",
+   "nodes": [
+    "c-memory",
+    "c-retrieval"
+   ],
+   "relevance": 4,
+   "application": false
+  },
+  {
+   "id": "125hlpw",
+   "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+   "summary": "The rapid development of large language models (LLMs) has raised widespread concerns about their potential misuse, making reliable discrimination between AI-generated and human-written text a pressing challenge. Existing methods output only a classification label, lacking user-friendly explanations and failing to leve…",
+   "url": "http://arxiv.org/abs/2612.44501v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T08:46:38Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": true
+  },
+  {
+   "id": "44tgz8",
+   "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
+   "summary": "Language model applications commonly require handling massive amounts of external information such as when querying internal documentation, reasoning over codebases, or personalizing responses based on past user interaction history. Retrieval-augmented generation (RAG) is the dominant mechanism for grounding models in…",
+   "url": "http://arxiv.org/abs/2612.44477v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T08:31:00Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
    "id": "429zsn",
    "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
    "summary": "",
@@ -100,6 +279,22 @@
    "application": false
   },
   {
+   "id": "10das5b",
+   "title": "Don't Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent",
+   "summary": "Long-horizon search agents must synthesize evidence across documents within bounded context windows, where eviction can remove decisioncritical details. Revisiting trajectories across existing paradigms, we find that agents can answer correctly while losing supporting evidence or retrieve the correct documents while a…",
+   "url": "http://arxiv.org/abs/2612.44278v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-28T05:34:07Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
    "id": "xv5ake",
    "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
    "summary": "",
@@ -108,13 +303,77 @@
    "source": "Show HN · built with AI",
    "sourceId": "hn-show",
    "category": "market",
-   "badge": "1 pts",
+   "badge": "2 pts",
    "date": "2026-12-27T07:31:46Z",
    "nodes": [
     "k-cli"
    ],
    "relevance": 3,
    "application": true
+  },
+  {
+   "id": "s4vrm6",
+   "title": "EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
+   "summary": "Deploying generalist robots across hospitals, offices, campuses, and warehouses from natural language demands vision-language-action (VLA) policies that operate without facility retraining. However, short visual context windows trap reactive VLA controllers in spatial amnesia once landmarks leave view and decision amn…",
+   "url": "http://arxiv.org/abs/2612.42242v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-25T15:55:10Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "4zmfe8",
+   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+   "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agen…",
+   "url": "http://arxiv.org/abs/2612.39690v2",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-23T18:30:34Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "ty575t",
+   "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+   "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-…",
+   "url": "http://arxiv.org/abs/2612.38955v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-23T12:11:58Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1ifkaom",
+   "title": "Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency",
+   "summary": "The proliferation of large language models as cross-domain foundation models is fueled by aggressive scaling in both parameter counts and inference-time computation. The emergence of sophisticated reasoning models further accelerates this trend, demanding longer context windows and escalating the computational and mem…",
+   "url": "http://arxiv.org/abs/2612.38093v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-23T00:37:00Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
   },
   {
    "id": "be6bec",
@@ -125,7 +384,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "1418 pts",
+   "badge": "1419 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
@@ -1130,6 +1389,46 @@
    "1iy4vrs",
    "yq1ofg"
   ],
+  "c-longctx": [
+   "3tfjjs",
+   "10das5b",
+   "s4vrm6",
+   "4zmfe8",
+   "1ifkaom"
+  ],
+  "a-teams": [
+   "abczuz",
+   "125hlpw"
+  ],
+  "c-retrieval": [
+   "qfzqcj",
+   "110o2lk",
+   "1o50jsm",
+   "44tgz8",
+   "ty575t",
+   "zhtym5"
+  ],
+  "k-skills": [
+   "1pu3lvd",
+   "wkdxrt",
+   "yy63j3",
+   "1rqqrka",
+   "1f2htf7",
+   "6gqk1e"
+  ],
+  "a-tools": [
+   "7c99j2"
+  ],
+  "c-memory": [
+   "1o50jsm",
+   "1hg2sl0",
+   "9bhdm7",
+   "19jds1f",
+   "1cb86tn",
+   "gx3dhu",
+   "17rhgjv",
+   "ywfdp5"
+  ],
   "s-guardrails": [
    "429zsn"
   ],
@@ -1186,32 +1485,15 @@
    "1p683aq",
    "1v827mc"
   ],
-  "k-skills": [
-   "1rqqrka",
-   "1f2htf7",
-   "6gqk1e"
-  ],
   "k-plugins": [
    "1swlyrv",
    "1wsog76"
-  ],
-  "c-memory": [
-   "1hg2sl0",
-   "9bhdm7",
-   "19jds1f",
-   "1cb86tn",
-   "gx3dhu",
-   "17rhgjv",
-   "ywfdp5"
   ],
   "c-editing": [
    "t1id3y"
   ],
   "a-runner": [
    "t1id3y"
-  ],
-  "c-retrieval": [
-   "zhtym5"
   ]
  },
  "applications": [
@@ -1222,6 +1504,22 @@
    "discipline": "code",
    "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
    "url": "https://noricli.dev"
+  },
+  {
+   "id": "abczuz",
+   "node": "a-teams",
+   "nodeTitle": "Agent Teams & Orchestration",
+   "discipline": "agents",
+   "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+   "url": "http://arxiv.org/abs/2612.45269v1"
+  },
+  {
+   "id": "125hlpw",
+   "node": "a-teams",
+   "nodeTitle": "Agent Teams & Orchestration",
+   "discipline": "agents",
+   "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+   "url": "http://arxiv.org/abs/2612.44501v1"
   },
   {
    "id": "xv5ake",
