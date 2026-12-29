@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T22:23:28.548Z",
- "itemCount": 74,
+ "generated": "2026-12-29T07:00:26.545Z",
+ "itemCount": 63,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -35,7 +35,7 @@
    "label": "Hacker News · Claude",
    "ok": true,
    "fetched": 50,
-   "kept": 12
+   "kept": 13
   },
   {
    "id": "hn-agents",
@@ -54,19 +54,34 @@
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": true,
-   "fetched": 25,
-   "kept": 6
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
-   "ok": true,
-   "fetched": 20,
-   "kept": 6
+   "ok": false,
+   "error": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "id": "1807q5p",
+   "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+   "summary": "",
+   "url": "https://noricli.dev",
+   "discussion": "https://news.ycombinator.com/item?id=51095488",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "4 pts",
+   "date": "2026-12-28T22:26:21Z",
+   "nodes": [
+    "k-cli"
+   ],
+   "relevance": 3,
+   "application": true
+  },
   {
    "id": "429zsn",
    "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
@@ -102,167 +117,6 @@
    "application": true
   },
   {
-   "id": "10gy6ox",
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats…",
-   "url": "http://arxiv.org/abs/2612.41397v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T18:37:23Z",
-   "nodes": [
-    "k-skills",
-    "a-mcp"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1208bod",
-   "title": "REFINE: RAG-based LLM Framework for Network Configuration",
-   "summary": "Large Language Models (LLMs) trained primarily on general-purpose knowledge have demonstrated limited effectiveness in generating error-free responses for specialized application domains. Their broad training objectives prioritize general knowledge across diverse topics, leaving domain-specific tasks such as network c…",
-   "url": "http://arxiv.org/abs/2612.41101v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T15:11:43Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "13ks6pd",
-   "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
-   "summary": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in…",
-   "url": "http://arxiv.org/abs/2612.40836v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T11:46:06Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "lg2ieh",
-   "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
-   "summary": "Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calib…",
-   "url": "http://arxiv.org/abs/2612.40753v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T10:54:28Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1rc3d4g",
-   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
-   "summary": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic pe…",
-   "url": "http://arxiv.org/abs/2612.40465v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T07:16:44Z",
-   "nodes": [
-    "c-memory"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "1ucnjhq",
-   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
-   "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alter…",
-   "url": "http://arxiv.org/abs/2612.40396v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-24T06:12:51Z",
-   "nodes": [
-    "s-guardrails"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "xecml5",
-   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-   "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agen…",
-   "url": "http://arxiv.org/abs/2612.39690v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-23T18:30:34Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "ty575t",
-   "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
-   "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-…",
-   "url": "http://arxiv.org/abs/2612.38955v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-23T12:11:58Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1ifkaom",
-   "title": "Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency",
-   "summary": "The proliferation of large language models as cross-domain foundation models is fueled by aggressive scaling in both parameter counts and inference-time computation. The emergence of sophisticated reasoning models further accelerates this trend, demanding longer context windows and escalating the computational and mem…",
-   "url": "http://arxiv.org/abs/2612.38093v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-23T00:37:00Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "inu2gl",
-   "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
-   "summary": "Increasing token entropy is a common way to encourage exploration in on-policy reinforcement learning. The intuition is that more randomness at each step should lead to more diverse responses. Yet higher token entropy can coincide with more similar token frequencies across responses. The key is how long a random choic…",
-   "url": "http://arxiv.org/abs/2612.36575v2",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-22T08:56:45Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
    "id": "be6bec",
    "title": "Ask HN: Where did you move to from Claude Code",
    "summary": "",
@@ -271,26 +125,10 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "1417 pts",
+   "badge": "1418 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "93xlh5",
-   "title": "Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems",
-   "summary": "LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment. When failures happen, whether an agent lacks resources, a protocol executes incorrectly, or a handoff fails, locating the root cause is difficult because different faults can produ…",
-   "url": "http://arxiv.org/abs/2612.36100v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-22T01:39:02Z",
-   "nodes": [
-    "a-teams"
    ],
    "relevance": 3,
    "application": false
@@ -328,23 +166,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "1rlnycd",
-   "title": "NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage",
-   "summary": "As the large language model (LLM) inference has been increasing its context window to improve the service quality, it causes context memory explosion. To overcome this challenge, the industry recently proposed a context memory storage architecture upon SmartNIC-managed JBOF (S-JBOF), which expands the memory of comput…",
-   "url": "http://arxiv.org/abs/2612.33383v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-20T15:19:41Z",
-   "nodes": [
-    "c-longctx",
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "1r0mk8w",
@@ -1288,12 +1109,8 @@
   }
  ],
  "byNode": {
-  "s-guardrails": [
-   "429zsn",
-   "lg2ieh",
-   "1ucnjhq"
-  ],
   "k-cli": [
+   "1807q5p",
    "xv5ake",
    "be6bec",
    "mfaha",
@@ -1313,14 +1130,10 @@
    "1iy4vrs",
    "yq1ofg"
   ],
-  "k-skills": [
-   "10gy6ox",
-   "1rqqrka",
-   "1f2htf7",
-   "6gqk1e"
+  "s-guardrails": [
+   "429zsn"
   ],
   "a-mcp": [
-   "10gy6ox",
    "uvjmcf",
    "14xuetj",
    "84mb1",
@@ -1334,32 +1147,6 @@
    "zzvvdu",
    "6gqk1e",
    "svkj9c"
-  ],
-  "c-retrieval": [
-   "1208bod",
-   "13ks6pd",
-   "ty575t",
-   "inu2gl",
-   "1rlnycd",
-   "zhtym5"
-  ],
-  "c-memory": [
-   "1rc3d4g",
-   "1hg2sl0",
-   "9bhdm7",
-   "19jds1f",
-   "1cb86tn",
-   "gx3dhu",
-   "17rhgjv",
-   "ywfdp5"
-  ],
-  "c-longctx": [
-   "xecml5",
-   "1ifkaom",
-   "1rlnycd"
-  ],
-  "a-teams": [
-   "93xlh5"
   ],
   "s-models": [
    "l5f9wm",
@@ -1399,18 +1186,43 @@
    "1p683aq",
    "1v827mc"
   ],
+  "k-skills": [
+   "1rqqrka",
+   "1f2htf7",
+   "6gqk1e"
+  ],
   "k-plugins": [
    "1swlyrv",
    "1wsog76"
+  ],
+  "c-memory": [
+   "1hg2sl0",
+   "9bhdm7",
+   "19jds1f",
+   "1cb86tn",
+   "gx3dhu",
+   "17rhgjv",
+   "ywfdp5"
   ],
   "c-editing": [
    "t1id3y"
   ],
   "a-runner": [
    "t1id3y"
+  ],
+  "c-retrieval": [
+   "zhtym5"
   ]
  },
  "applications": [
+  {
+   "id": "1807q5p",
+   "node": "k-cli",
+   "nodeTitle": "Claude Code",
+   "discipline": "code",
+   "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+   "url": "https://noricli.dev"
+  },
   {
    "id": "xv5ake",
    "node": "k-cli",
