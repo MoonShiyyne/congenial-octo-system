@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:19:30.250Z",
- "itemCount": 81,
+ "generated": "2026-12-30T23:35:53.812Z",
+ "itemCount": 80,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -49,7 +49,7 @@
    "label": "Show HN · built with AI",
    "ok": true,
    "fetched": 50,
-   "kept": 10
+   "kept": 9
   },
   {
    "id": "arxiv-agents",
@@ -707,23 +707,6 @@
    "category": "market",
    "badge": "1 pts",
    "date": "2026-10-21T13:01:26Z",
-   "nodes": [
-    "k-cli"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "kginxy",
-   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
-   "summary": "",
-   "url": "https://github.com/wangjohn/agent-archive",
-   "discussion": "https://news.ycombinator.com/item?id=50168300",
-   "source": "Show HN · built with AI",
-   "sourceId": "hn-show",
-   "category": "market",
-   "badge": "2 pts",
-   "date": "2026-10-20T15:54:31Z",
    "nodes": [
     "k-cli"
    ],
@@ -1470,7 +1453,6 @@
    "1ynpj63",
    "1rvlid5",
    "16jzqx9",
-   "kginxy",
    "1ktme1w",
    "1iy4vrs",
    "yq1ofg"
@@ -1650,14 +1632,6 @@
    "discipline": "code",
    "title": "Show HN: Peras – Pause Claude Code and Codex before they burn your weekly limit",
    "url": "https://peras.vertias.eu/"
-  },
-  {
-   "id": "kginxy",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: Agent Archive – Session Handoffs and Backups for Claude Code and Codex",
-   "url": "https://github.com/wangjohn/agent-archive"
   },
   {
    "id": "1ktme1w",
