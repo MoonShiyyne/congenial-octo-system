@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:54:43.021Z",
- "itemCount": 79,
+ "generated": "2026-12-30T06:14:28.782Z",
+ "itemCount": 81,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "kept": 13
   },
   {
@@ -56,17 +56,210 @@
    "label": "arXiv · agents & LLM systems",
    "ok": true,
    "fetched": 25,
-   "kept": 9
+   "kept": 10
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
    "ok": true,
    "fetched": 20,
-   "kept": 7
+   "kept": 8
   }
  ],
  "items": [
+  {
+   "id": "t5rvnf",
+   "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+   "summary": "Agents are increasingly given control over our lives, from answering our emails and writing our code to posting on social networks on our behalf. Yet, multi-agent LLM research measures coordination only in what agents do, rarely in when they act. The same action can be harmless at one moment and harmful at another. Vi…",
+   "url": "http://arxiv.org/abs/2612.46851v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T16:00:26Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "bdy7df",
+   "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+   "summary": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce…",
+   "url": "http://arxiv.org/abs/2612.46665v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T14:20:03Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1x7zto2",
+   "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+   "summary": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it safe, using Vayl, an open-source memory layer whose rule and schema can…",
+   "url": "http://arxiv.org/abs/2612.46553v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T13:14:13Z",
+   "nodes": [
+    "c-memory"
+   ],
+   "relevance": 4,
+   "application": false
+  },
+  {
+   "id": "2tod1t",
+   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+   "summary": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unautho…",
+   "url": "http://arxiv.org/abs/2612.46545v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T13:09:14Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "oi5oxt",
+   "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+   "summary": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device en…",
+   "url": "http://arxiv.org/abs/2612.46468v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T12:05:00Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1woyn16",
+   "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+   "summary": "When several large language model (LLM) agents solve different parts of a planning problem, locally acceptable decisions may conflict under shared constraints. We propose HYPER-MACNET, a task-aware hypergraph framework that coordinates these decisions through higher-order collaboration. Each executable hyperedge assoc…",
+   "url": "http://arxiv.org/abs/2612.46302v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T09:47:03Z",
+   "nodes": [
+    "a-teams"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1foh1qd",
+   "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+   "summary": "Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Com…",
+   "url": "http://arxiv.org/abs/2612.46110v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T07:26:05Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "qihmep",
+   "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+   "summary": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specifi…",
+   "url": "http://arxiv.org/abs/2612.46070v1",
+   "source": "arXiv · evaluation & prompting",
+   "sourceId": "arxiv-eval",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T06:59:07Z",
+   "nodes": [
+    "c-longctx"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "2285hn",
+   "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+   "summary": "Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to sear…",
+   "url": "http://arxiv.org/abs/2612.46021v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T06:20:35Z",
+   "nodes": [
+    "a-tools",
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "c4sexz",
+   "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+   "summary": "Large language model (LLM) agents increasingly generate complete applications from natural-language requirements, and multi-dimensional benchmarks rank these agents by aggregating scores over success, quality, experience, stability, aesthetics, and backend completeness. However, the actual measurement of each dimensio…",
+   "url": "http://arxiv.org/abs/2612.45996v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T06:00:51Z",
+   "nodes": [
+    "s-models"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "4c4p9u",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that thi…",
+   "url": "http://arxiv.org/abs/2612.45911v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T04:27:27Z",
+   "nodes": [
+    "c-retrieval"
+   ],
+   "relevance": 3,
+   "application": false
+  },
+  {
+   "id": "1axv0i9",
+   "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+   "summary": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from…",
+   "url": "http://arxiv.org/abs/2612.45903v1",
+   "source": "arXiv · agents & LLM systems",
+   "sourceId": "arxiv-agents",
+   "category": "research",
+   "badge": "preprint",
+   "date": "2026-12-29T04:17:34Z",
+   "nodes": [
+    "a-tools"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "1807q5p",
    "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
@@ -101,135 +294,6 @@
    "application": false
   },
   {
-   "id": "abczuz",
-   "title": "Decorum: Rule Evolution in Multi-Agent Forums",
-   "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent…",
-   "url": "http://arxiv.org/abs/2612.45269v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T18:00:38Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "qfzqcj",
-   "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
-   "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, f…",
-   "url": "http://arxiv.org/abs/2612.45247v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T17:49:44Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1pu3lvd",
-   "title": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
-   "summary": "Reusable skills enhance LLM agents by supplying external procedures distilled from prior executions. However, most existing methods inject skills globally before execution, failing to adapt to changing observations during agent-environment interaction. Several recent methods retrieve skills at each step, but rely on p…",
-   "url": "http://arxiv.org/abs/2612.44826v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T13:17:17Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "110o2lk",
-   "title": "Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning",
-   "summary": "Multilingual retrieval-augmented generation (RAG) integrates Web evidence across languages, but rerankers can prioritize passages written in the same language as the query. We investigate whether the same misinformation can exploit this preference to exert greater influence on RAG answers when distributed differently…",
-   "url": "http://arxiv.org/abs/2612.44789v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T12:52:25Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "wkdxrt",
-   "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-   "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured an…",
-   "url": "http://arxiv.org/abs/2612.44623v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T10:41:20Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "yy63j3",
-   "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
-   "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given…",
-   "url": "http://arxiv.org/abs/2612.44616v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T10:34:10Z",
-   "nodes": [
-    "k-skills"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "7c99j2",
-   "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
-   "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial infe…",
-   "url": "http://arxiv.org/abs/2612.44590v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T10:09:54Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1o50jsm",
-   "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
-   "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking r…",
-   "url": "http://arxiv.org/abs/2612.44536v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T09:27:25Z",
-   "nodes": [
-    "c-memory",
-    "c-retrieval"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
    "id": "125hlpw",
    "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
    "summary": "The rapid development of large language models (LLMs) has raised widespread concerns about their potential misuse, making reliable discrimination between AI-generated and human-written text a pressing challenge. Existing methods output only a classification label, lacking user-friendly explanations and failing to leve…",
@@ -244,22 +308,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "44tgz8",
-   "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
-   "summary": "Language model applications commonly require handling massive amounts of external information such as when querying internal documentation, reasoning over codebases, or personalizing responses based on past user interaction history. Retrieval-augmented generation (RAG) is the dominant mechanism for grounding models in…",
-   "url": "http://arxiv.org/abs/2612.44477v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-28T08:31:00Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "429zsn",
@@ -360,22 +408,6 @@
    "application": false
   },
   {
-   "id": "1ifkaom",
-   "title": "Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency",
-   "summary": "The proliferation of large language models as cross-domain foundation models is fueled by aggressive scaling in both parameter counts and inference-time computation. The emergence of sophisticated reasoning models further accelerates this trend, demanding longer context windows and escalating the computational and mem…",
-   "url": "http://arxiv.org/abs/2612.38093v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-23T00:37:00Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
    "id": "be6bec",
    "title": "Ask HN: Where did you move to from Claude Code",
    "summary": "",
@@ -384,7 +416,7 @@
    "source": "Hacker News · Claude",
    "sourceId": "hn-claude",
    "category": "market",
-   "badge": "1419 pts",
+   "badge": "1420 pts",
    "date": "2026-12-22T07:21:28Z",
    "nodes": [
     "k-cli"
@@ -1368,6 +1400,60 @@
   }
  ],
  "byNode": {
+  "a-teams": [
+   "t5rvnf",
+   "1woyn16",
+   "125hlpw"
+  ],
+  "a-tools": [
+   "bdy7df",
+   "2285hn",
+   "1axv0i9"
+  ],
+  "c-memory": [
+   "1x7zto2",
+   "1hg2sl0",
+   "9bhdm7",
+   "19jds1f",
+   "1cb86tn",
+   "gx3dhu",
+   "17rhgjv",
+   "ywfdp5"
+  ],
+  "s-guardrails": [
+   "2tod1t",
+   "429zsn"
+  ],
+  "s-models": [
+   "oi5oxt",
+   "1foh1qd",
+   "2285hn",
+   "c4sexz",
+   "l5f9wm",
+   "1u001qj",
+   "1ukqpoi",
+   "47688y",
+   "17trwgv",
+   "p63z4u",
+   "1r416df",
+   "11iayeb",
+   "u4jmf8",
+   "p60p47",
+   "96aw44",
+   "uiix3o"
+  ],
+  "c-longctx": [
+   "qihmep",
+   "3tfjjs",
+   "10das5b",
+   "s4vrm6",
+   "4zmfe8"
+  ],
+  "c-retrieval": [
+   "4c4p9u",
+   "ty575t",
+   "zhtym5"
+  ],
   "k-cli": [
    "1807q5p",
    "xv5ake",
@@ -1389,49 +1475,6 @@
    "1iy4vrs",
    "yq1ofg"
   ],
-  "c-longctx": [
-   "3tfjjs",
-   "10das5b",
-   "s4vrm6",
-   "4zmfe8",
-   "1ifkaom"
-  ],
-  "a-teams": [
-   "abczuz",
-   "125hlpw"
-  ],
-  "c-retrieval": [
-   "qfzqcj",
-   "110o2lk",
-   "1o50jsm",
-   "44tgz8",
-   "ty575t",
-   "zhtym5"
-  ],
-  "k-skills": [
-   "1pu3lvd",
-   "wkdxrt",
-   "yy63j3",
-   "1rqqrka",
-   "1f2htf7",
-   "6gqk1e"
-  ],
-  "a-tools": [
-   "7c99j2"
-  ],
-  "c-memory": [
-   "1o50jsm",
-   "1hg2sl0",
-   "9bhdm7",
-   "19jds1f",
-   "1cb86tn",
-   "gx3dhu",
-   "17rhgjv",
-   "ywfdp5"
-  ],
-  "s-guardrails": [
-   "429zsn"
-  ],
   "a-mcp": [
    "uvjmcf",
    "14xuetj",
@@ -1446,20 +1489,6 @@
    "zzvvdu",
    "6gqk1e",
    "svkj9c"
-  ],
-  "s-models": [
-   "l5f9wm",
-   "1u001qj",
-   "1ukqpoi",
-   "47688y",
-   "17trwgv",
-   "p63z4u",
-   "1r416df",
-   "11iayeb",
-   "u4jmf8",
-   "p60p47",
-   "96aw44",
-   "uiix3o"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1485,6 +1514,11 @@
    "1p683aq",
    "1v827mc"
   ],
+  "k-skills": [
+   "1rqqrka",
+   "1f2htf7",
+   "6gqk1e"
+  ],
   "k-plugins": [
    "1swlyrv",
    "1wsog76"
@@ -1504,14 +1538,6 @@
    "discipline": "code",
    "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
    "url": "https://noricli.dev"
-  },
-  {
-   "id": "abczuz",
-   "node": "a-teams",
-   "nodeTitle": "Agent Teams & Orchestration",
-   "discipline": "agents",
-   "title": "Decorum: Rule Evolution in Multi-Agent Forums",
-   "url": "http://arxiv.org/abs/2612.45269v1"
   },
   {
    "id": "125hlpw",
