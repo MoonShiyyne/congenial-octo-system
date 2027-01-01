@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:47:14.379Z",
+ "generated": "2027-01-01T19:48:01.166Z",
  "itemCount": 81,
  "sourceStatus": [
   {
@@ -286,7 +286,7 @@
    "source": "Show HN · built with AI",
    "sourceId": "hn-show",
    "category": "market",
-   "badge": "3 pts",
+   "badge": "5 pts",
    "date": "2026-12-31T04:04:47Z",
    "nodes": [
     "a-mcp"
