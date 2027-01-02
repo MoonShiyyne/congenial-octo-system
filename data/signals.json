@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T19:48:01.166Z",
- "itemCount": 81,
+ "generated": "2027-01-02T06:04:43.240Z",
+ "itemCount": 63,
  "sourceStatus": [
   {
    "id": "claude-code-changelog",
@@ -34,7 +34,7 @@
    "id": "hn-claude",
    "label": "Hacker News · Claude",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 13
   },
   {
@@ -54,19 +54,34 @@
   {
    "id": "arxiv-agents",
    "label": "arXiv · agents & LLM systems",
-   "ok": true,
-   "fetched": 25,
-   "kept": 10
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "arxiv-eval",
    "label": "arXiv · evaluation & prompting",
-   "ok": true,
-   "fetched": 20,
-   "kept": 12
+   "ok": false,
+   "error": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "id": "13w6qb4",
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "summary": "",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "discussion": "https://news.ycombinator.com/item?id=51153304",
+   "source": "Hacker News · Claude",
+   "sourceId": "hn-claude",
+   "category": "market",
+   "badge": "35 pts",
+   "date": "2027-01-01T22:47:43Z",
+   "nodes": [
+    "s-guardrails"
+   ],
+   "relevance": 3,
+   "application": false
+  },
   {
    "id": "1ytam84",
    "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
@@ -85,199 +100,6 @@
    "application": true
   },
   {
-   "id": "c4j7ka",
-   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
-   "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader wor…",
-   "url": "http://arxiv.org/abs/2612.51130v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T18:45:25Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "ev4303",
-   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
-   "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-m…",
-   "url": "http://arxiv.org/abs/2612.51000v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T17:52:14Z",
-   "nodes": [
-    "c-memory",
-    "c-longctx"
-   ],
-   "relevance": 4,
-   "application": false
-  },
-  {
-   "id": "2ly27o",
-   "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-   "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context com…",
-   "url": "http://arxiv.org/abs/2612.50992v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T17:49:27Z",
-   "nodes": [
-    "c-editing"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1jdjo14",
-   "title": "Cut without warning: long inputs erase safety rules in local language model programs",
-   "summary": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local programs do with an overlong prompt, and measure what the cut does to rule follo…",
-   "url": "http://arxiv.org/abs/2612.50961v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T17:28:42Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1l3mvay",
-   "title": "RAGossip: Inferring Document Membership in RAG through Target Fact Recovery",
-   "summary": "A retrieval-augmented generation (RAG) service can reveal which documents an organization has indexed. Even when these documents are publicly available, their inclusion may expose undisclosed research interests or business plans. Inferring the membership of a particular document remains challenging when several source…",
-   "url": "http://arxiv.org/abs/2612.50902v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T17:01:10Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "k3hmh5",
-   "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
-   "summary": "Language models that estimate clinical risk can name outcomes that evidence does not support. We evaluated graph-in-the-loop, in which knowledge-graph edges compatible with a patient's record define the candidate answers, an empty set triggers abstention, and code attaches the citations of the selected edge. On a synt…",
-   "url": "http://arxiv.org/abs/2612.50801v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T16:18:04Z",
-   "nodes": [
-    "c-citations"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1aarq37",
-   "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
-   "summary": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that comb…",
-   "url": "http://arxiv.org/abs/2612.50755v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T15:54:11Z",
-   "nodes": [
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1q0gcur",
-   "title": "Ontology World Models",
-   "summary": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information th…",
-   "url": "http://arxiv.org/abs/2612.50332v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T12:04:20Z",
-   "nodes": [
-    "a-tools"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1xxg678",
-   "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
-   "summary": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full response…",
-   "url": "http://arxiv.org/abs/2612.50090v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T09:02:33Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1pysajo",
-   "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
-   "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the po…",
-   "url": "http://arxiv.org/abs/2612.49995v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T07:42:43Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "p1me5r",
-   "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
-   "summary": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches st…",
-   "url": "http://arxiv.org/abs/2612.49909v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T06:41:45Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "zrgd6o",
-   "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
-   "summary": "Retrieval-augmented generation (RAG) is increasingly explored for high-level synthesis (HLS) optimization, but existing approaches typically rely on fixed RAG pipelines without systematically examining how retrieval, generation, and synthesis feedback jointly affect downstream quality-of-results (QoR). This raises a f…",
-   "url": "http://arxiv.org/abs/2612.49805v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T05:08:38Z",
-   "nodes": [
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
    "id": "1ypmlg4",
    "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
    "summary": "",
@@ -293,104 +115,6 @@
    ],
    "relevance": 3,
    "application": true
-  },
-  {
-   "id": "1365eks",
-   "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
-   "summary": "Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agents discover vulnerabilities in practice. We present VulnCage-Web, a platform for evalua…",
-   "url": "http://arxiv.org/abs/2612.49728v1",
-   "source": "arXiv · agents & LLM systems",
-   "sourceId": "arxiv-agents",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-31T04:02:43Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "q5gehh",
-   "title": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
-   "summary": "Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree,…",
-   "url": "http://arxiv.org/abs/2612.49497v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-30T23:50:02Z",
-   "nodes": [
-    "c-longctx",
-    "a-teams"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1tr1ixn",
-   "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-   "summary": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finite context windows. Here we introduce Fr…",
-   "url": "http://arxiv.org/abs/2612.48820v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-30T16:40:34Z",
-   "nodes": [
-    "c-longctx",
-    "c-retrieval"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1d7q3o5",
-   "title": "Learning Robust Long-Context Reasoning from Competitive Evidence",
-   "summary": "Advances in attention mechanisms and systems optimization have enabled million-token context windows, yet the length a model can use reliably remains far shorter than the length it can accept. Efforts to close this gap mainly scale training sequence length or the number of question-answer instances, leaving the eviden…",
-   "url": "http://arxiv.org/abs/2612.48128v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-30T09:55:04Z",
-   "nodes": [
-    "c-longctx"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "b4xare",
-   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-   "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot rev…",
-   "url": "http://arxiv.org/abs/2612.47348v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-29T20:48:12Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
-  },
-  {
-   "id": "1foh1qd",
-   "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
-   "summary": "Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Com…",
-   "url": "http://arxiv.org/abs/2612.46110v1",
-   "source": "arXiv · evaluation & prompting",
-   "sourceId": "arxiv-eval",
-   "category": "research",
-   "badge": "preprint",
-   "date": "2026-12-29T07:26:05Z",
-   "nodes": [
-    "s-models"
-   ],
-   "relevance": 3,
-   "application": false
   },
   {
    "id": "1807q5p",
@@ -728,23 +452,6 @@
    "date": "2026-10-21T16:44:53Z",
    "nodes": [
     "a-managed"
-   ],
-   "relevance": 3,
-   "application": true
-  },
-  {
-   "id": "1ktme1w",
-   "title": "Show HN: VS Code Bridge for Claude Code",
-   "summary": "",
-   "url": "https://github.com/Klaster1/vscode-bridge-for-claude-code",
-   "discussion": "https://news.ycombinator.com/item?id=50089454",
-   "source": "Hacker News · Claude",
-   "sourceId": "hn-claude",
-   "category": "market",
-   "badge": "2 pts",
-   "date": "2026-10-14T15:42:45Z",
-   "nodes": [
-    "k-cli"
    ],
    "relevance": 3,
    "application": true
@@ -1402,69 +1109,15 @@
   }
  ],
  "byNode": {
+  "s-guardrails": [
+   "13w6qb4",
+   "429zsn"
+  ],
   "k-skills": [
    "1ytam84",
    "1rqqrka",
    "1f2htf7",
    "6gqk1e"
-  ],
-  "c-longctx": [
-   "c4j7ka",
-   "ev4303",
-   "1jdjo14",
-   "q5gehh",
-   "1tr1ixn",
-   "1d7q3o5"
-  ],
-  "c-memory": [
-   "ev4303",
-   "1hg2sl0",
-   "9bhdm7",
-   "19jds1f",
-   "1cb86tn",
-   "gx3dhu",
-   "17rhgjv",
-   "ywfdp5"
-  ],
-  "c-editing": [
-   "2ly27o",
-   "t1id3y"
-  ],
-  "c-retrieval": [
-   "1l3mvay",
-   "1xxg678",
-   "1pysajo",
-   "zrgd6o",
-   "1tr1ixn",
-   "zhtym5"
-  ],
-  "c-citations": [
-   "k3hmh5"
-  ],
-  "a-teams": [
-   "1aarq37",
-   "q5gehh"
-  ],
-  "a-tools": [
-   "1q0gcur"
-  ],
-  "s-models": [
-   "p1me5r",
-   "1365eks",
-   "b4xare",
-   "1foh1qd",
-   "l5f9wm",
-   "1u001qj",
-   "1ukqpoi",
-   "47688y",
-   "17trwgv",
-   "p63z4u",
-   "1r416df",
-   "11iayeb",
-   "u4jmf8",
-   "p60p47",
-   "96aw44",
-   "uiix3o"
   ],
   "a-mcp": [
    "1ypmlg4",
@@ -1497,12 +1150,22 @@
    "10sfy2b",
    "1ynpj63",
    "1rvlid5",
-   "1ktme1w",
    "1iy4vrs",
    "yq1ofg"
   ],
-  "s-guardrails": [
-   "429zsn"
+  "s-models": [
+   "l5f9wm",
+   "1u001qj",
+   "1ukqpoi",
+   "47688y",
+   "17trwgv",
+   "p63z4u",
+   "1r416df",
+   "11iayeb",
+   "u4jmf8",
+   "p60p47",
+   "96aw44",
+   "uiix3o"
   ],
   "a-managed": [
    "1u1z3v2"
@@ -1532,8 +1195,23 @@
    "1swlyrv",
    "1wsog76"
   ],
+  "c-memory": [
+   "1hg2sl0",
+   "9bhdm7",
+   "19jds1f",
+   "1cb86tn",
+   "gx3dhu",
+   "17rhgjv",
+   "ywfdp5"
+  ],
+  "c-editing": [
+   "t1id3y"
+  ],
   "a-runner": [
    "t1id3y"
+  ],
+  "c-retrieval": [
+   "zhtym5"
   ]
  },
  "applications": [
@@ -1552,14 +1230,6 @@
    "discipline": "agents",
    "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
    "url": "https://realdetector.ai/agents"
-  },
-  {
-   "id": "1365eks",
-   "node": "s-models",
-   "nodeTitle": "Choosing a Model",
-   "discipline": "scale",
-   "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
-   "url": "http://arxiv.org/abs/2612.49728v1"
   },
   {
    "id": "1807q5p",
@@ -1664,14 +1334,6 @@
    "discipline": "agents",
    "title": "Show HN: Omnara – Open-source alternative to Claude Managed Agents",
    "url": "https://github.com/omnara-ai/omnara"
-  },
-  {
-   "id": "1ktme1w",
-   "node": "k-cli",
-   "nodeTitle": "Claude Code",
-   "discipline": "code",
-   "title": "Show HN: VS Code Bridge for Claude Code",
-   "url": "https://github.com/Klaster1/vscode-bridge-for-claude-code"
   }
  ]
 }
